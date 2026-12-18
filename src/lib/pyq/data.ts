@@ -152,6 +152,21 @@ const COURSES: SemesterMeta[] = [
         name: "Artificial Intelligence",
         title: "21CSC206T: Artificial Intelligence",
       },
+      {
+        code: "21CSE251T",
+        name: "Digital Image Processing",
+        title: "21CSE251T: Digital Image Processing",
+      },
+      {
+        code: "21CSE253T",
+        name: "Internet of Things",
+        title: "21CSE253T: Internet of Things",
+      },
+      {
+        code: "21CSE255T",
+        name: "Computer Graphics and Animation",
+        title: "21CSE255T: Computer Graphics and Animation",
+      },
     ],
   },
 ];

@@ -1,0 +1,403 @@
+{
+  "formal_filename": "2025-12_ET_QP.json",
+  "paper_title": "B.Tech. / M.Tech. (Integrated) DEGREE EXAMINATION, DECEMBER 2025 - 21CSE253T - INTERNET OF THINGS",
+  "source": "2025-12 ET",
+  "questions": [
+    {
+      "question_number": "1",
+      "question_text": "Which layer in the simplified IoT functional stack is responsible for sensing and initial data collection?",
+      "options": [
+        "Perception (or sensing) layer",
+        "Application layer",
+        "Network layer",
+        "Business layer"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "The perception (sensing) layer holds the sensors, actuators and smart objects that measure the physical world and collect the raw data; the other layers transport, process or use that data.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "2",
+      "question_text": "Which of the following best describes Fog computing in IoT?",
+      "options": [
+        "Centralized processing only in remote cloud datacenters",
+        "Decentralized processing and storage closer to edge devices to reduce latency",
+        "A hardware-only solution replacing cloud services",
+        "A proprietary protocol for device identity"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Fog computing places compute, storage and networking between the devices and the cloud (for example in gateways and routers), reducing latency and upstream bandwidth.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "3",
+      "question_text": "Which device is typically classified as an actuator (not a sensor)?",
+      "options": [
+        "Temperature sensor",
+        "Humidity sensor",
+        "Servo motor that opens a valve",
+        "Ambient light sensor"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "An actuator converts a control signal into physical action. A servo motor opening a valve acts on the environment, whereas the other three only measure it.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "4",
+      "question_text": "Which computing reduces delay by processing data near the source?",
+      "options": [
+        "Cloud",
+        "Edge",
+        "Virtual",
+        "Remote"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Edge computing processes data on or near the device that generates it, avoiding the round trip to a distant data centre and so reducing latency.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "5",
+      "question_text": "LoRaWAN is best suited for which scenario?",
+      "options": [
+        "High-bandwidth video streaming",
+        "Real-time control requiring microsecond latency",
+        "Short-range, high-throughput LAN",
+        "Long-range, low-power sensor telemetry"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "LoRaWAN is a LPWAN technology offering kilometres of range, very low power and low data rates, so it suits infrequent small sensor reports, not video or real-time control.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "6",
+      "question_text": "6LoWPAN’s main purpose is to:",
+      "options": [
+        "Replace TCP with a new transport protocol",
+        "Provide encryption for wireless sensor data",
+        "Compress and adapt IPv6 for low-power lossy networks",
+        "Act as a routing protocol for Wi-Fi networks"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "6LoWPAN defines header compression and fragmentation so that IPv6 packets (1280-byte minimum MTU) fit in small IEEE 802.15.4 frames (127 bytes).",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "7",
+      "question_text": "MQTT uses which messaging pattern?",
+      "options": [
+        "Request/response",
+        "Peer-to-peer file sharing",
+        "Broadcast only",
+        "Publish/subscribe"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "MQTT clients publish messages to topics on a broker, and the broker forwards them to clients subscribed to those topics, decoupling publishers from subscribers.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "8",
+      "question_text": "Which protocol is RESTful, lightweight and designed for constrained devices?",
+      "options": [
+        "CoAP",
+        "FTP",
+        "SNMP",
+        "SMTP"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "CoAP (Constrained Application Protocol) uses a REST model (GET, POST, PUT, DELETE on URIs) over UDP with a compact binary header, designed for constrained nodes.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "9",
+      "question_text": "Which component in a microcontroller executes instructions?",
+      "options": [
+        "ADC",
+        "CPU (core)",
+        "GPIO header",
+        "UART peripheral"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "The CPU core fetches, decodes and executes instructions. The ADC, GPIO and UART are peripherals that the CPU controls.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "10",
+      "question_text": "Arduino sketches are written in a language based on:",
+      "options": [
+        "Python",
+        "C / C++",
+        "JavaScript",
+        "Ruby"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "The Arduino IDE uses a simplified C/C++ dialect (with setup() and loop() functions) compiled with avr-gcc or a similar toolchain.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "11",
+      "question_text": "A System on Chip (SoC) differs from a microcontroller mainly because:",
+      "options": [
+        "SoC integrates CPU, memory, and many peripherals (sometimes GPUs, radios) on a single silicon die, targeting higher integration and performance.",
+        "Microcontrollers always contain GPUs.",
+        "SoCs are only used in cloud servers",
+        "Microcontrollers always include an OS"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "An SoC integrates a more powerful CPU, memory controllers, GPU, radios and many other blocks on one die and typically runs a full OS (e.g. Raspberry Pi's Broadcom SoC); a microcontroller is a simpler, self-contained controller.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "12",
+      "question_text": "Which bus is commonly used for communication with many small sensors on the same two-wire bus in IoT prototypes?",
+      "options": [
+        "HDMI",
+        "I²C",
+        "SATA",
+        "VGA"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "I²C uses two lines (SDA data and SCL clock) and 7-bit addressing, so many sensors can share the same two wires.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "13",
+      "question_text": "Which database is a document-oriented NoSQL store commonly used in IoT?",
+      "options": [
+        "MySQL",
+        "MongoDB",
+        "Oracle RDBMS",
+        "MS Access"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "MongoDB stores flexible JSON-like (BSON) documents, which fits varied, evolving IoT sensor payloads. The others are relational databases.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "14",
+      "question_text": "Apache Kafka is primarily used for:",
+      "options": [
+        "Distributed streaming and event buffering",
+        "Relational transactions",
+        "Model training only",
+        "Front-end UI rendering"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Kafka is a distributed, partitioned, replicated log that ingests, buffers and streams high-volume event data between producers and consumers.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "15",
+      "question_text": "Edge analytics in IoT mainly helps to:",
+      "options": [
+        "Reduce the amount of data sent to the cloud",
+        "Increase the number of sensors required",
+        "Lower device battery capacity",
+        "Replace all cloud services"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Analysing, filtering and aggregating data near the source means only results or important events are sent upstream, saving bandwidth and latency.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "16",
+      "question_text": "NETCONF uses which modeling language for network device configuration?",
+      "options": [
+        "SQL",
+        "YANG",
+        "HTML",
+        "Protobuf"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "YANG is the data-modelling language that defines the configuration and state data, RPCs and notifications that NETCONF manipulates (encoded in XML).",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "17",
+      "question_text": "IBM Watson IoT Platform primarily offers:",
+      "options": [
+        "On-device encryption chips",
+        "Manufacture of sensors and actuators",
+        "Local PLC firmware only",
+        "Cloud device management and analytics services"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "IBM Watson IoT Platform is a cloud service for connecting and managing devices (typically over MQTT) and applying analytics and AI to their data.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "18",
+      "question_text": "CPwE stands for:",
+      "options": [
+        "Converged Plantwide Ethernet",
+        "Centralized Plant Web Engine",
+        "Cloud-Provided Wireless Ethernet",
+        "Control Protocol for Ethernet"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "CPwE (Converged Plantwide Ethernet) is the Cisco and Rockwell Automation reference architecture that converges industrial control and enterprise networks over standard Ethernet/IP.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "19",
+      "question_text": "Which sensor type is commonly used for detecting vehicle presence in smart parking?",
+      "options": [
+        "Magnetic sensor",
+        "Thermocouple",
+        "Light bulb",
+        "Barcode scanner"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Magnetometer sensors embedded in or on the parking bay detect the change in the local magnetic field caused by the metal mass of a vehicle.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "20",
+      "question_text": "The GridBlocks reference model belongs to which domain?",
+      "options": [
+        "Healthcare records",
+        "Web application frameworks",
+        "Smart grid / power systems",
+        "Agricultural sensors"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "GridBlocks is the Cisco reference model for IoT in the power utility industry (smart grid), organised in layered building blocks.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "21. a.",
+      "question_text": "Explain the evolution of IoT from M2M and describe the key enabling technologies",
+      "marks": 8,
+      "answer": "**Evolution of IoT from M2M**\n\n- **Early telemetry / SCADA (1970s-90s):** Remote monitoring using dedicated wired or serial links and proprietary protocols in closed, vertical systems.\n- **Machine-to-Machine (M2M, 1990s-2000s):** Devices communicate point-to-point (often over cellular/SMS or a private network) with a central application. Examples: ATMs, fleet tracking, smart meters. Features: closed vertical solutions, proprietary protocols, limited scale, little interoperability and little data analytics.\n- **Internet of Things (2010s onward):** Billions of heterogeneous things connect through IP and the Internet to a shared cloud platform. Features: open standards, horizontal platforms, big-data analytics, apps and services built on top of device data, and scale in the billions.\n- **Today and future:** Edge/fog intelligence, AI/ML, 5G and digital twins turn IoT into the Internet of Everything (people, process, data, things).\n\n| M2M | IoT |\n|---|---|\n| Point-to-point, closed | Many-to-many, open, via the Internet |\n| Proprietary protocols | IP-based standard protocols |\n| Hardware-centric, single application | Data and service-centric, cloud platforms |\n| Small scale | Massive scale |\n\n**Key enabling technologies**\n\n1. **Sensors and actuators:** Low-cost, small, low-power devices that sense and act on the physical world (MEMS).\n2. **Connectivity and protocols:** IEEE 802.15.4, BLE, Wi-Fi, LoRaWAN, NB-IoT, 5G, with IPv6 (6LoWPAN) for addressing billions of devices, and CoAP/MQTT at the application layer.\n3. **Embedded computing:** Microcontrollers and SoCs (Arduino, Raspberry Pi, ESP32) with low power and low cost.\n4. **Cloud, fog and edge computing:** Scalable storage and processing, with processing near the source for low latency.\n5. **Big data and analytics / AI-ML:** Turn large volumes of sensor data into insights and predictions.\n6. **Security and identity:** Encryption, authentication, secure boot and device management.\n7. **Standards and platforms:** oneM2M, IoTWF reference model, and cloud IoT platforms (AWS IoT, Watson IoT).\n",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "21. b.",
+      "question_text": "Describe sensors, actuators and smart objects and explain how smart objects are connected in an IoT ecosystem (include simple examples)",
+      "marks": 8,
+      "answer": "**Sensors**\n\nA sensor measures a physical quantity and converts it into an electrical signal (analog or digital). Examples: temperature (thermistor, DHT11), humidity, light (LDR), motion (PIR, accelerometer), gas, proximity (ultrasonic), pressure. Sensors can be active or passive, analog or digital, and scalar or vector.\n\n**Actuators**\n\nAn actuator receives a control signal and converts it into physical action that changes the environment. Examples: DC/servo/stepper motors, relays, solenoid valves, buzzers, LEDs, heaters. Types: electric, hydraulic, pneumatic, thermal.\n\n**Smart objects**\n\nA smart object is a sensor/actuator combined with processing (a microcontroller), memory, a communication interface and a power source (battery, mains, or energy harvesting). It has some local intelligence, can be identified and addressed, and communicates over a network. Characteristics: small size, limited power, low processing capability, short/medium range wireless links, and often lossy, low-bandwidth links.\n\n```\n[Sensor/Actuator] <-> [MCU + Memory] <-> [Radio] <-> network\n                          ^\n                      [Power source]\n```\n\n**Connecting smart objects**\n\n- **Communication criteria:** range (short: BLE, 802.15.4; long: LoRaWAN, NB-IoT), frequency bands (sub-GHz or 2.4 GHz), power consumption, topology (star, mesh, point-to-point), constraints on data rate and latency, and the quality-of-service requirement.\n- **Access technologies:** IEEE 802.15.4 (Zigbee, Thread), BLE, Wi-Fi/802.11ah, LoRaWAN, NB-IoT, wired (Ethernet, PLC/1901.2a).\n- **Gateway/border router:** Aggregates data from smart objects, translates protocols (e.g. 802.15.4 to IP) and forwards it to the Internet.\n- **IP adaptation:** 6LoWPAN lets constrained nodes use IPv6; CoAP/MQTT carry data to cloud applications.\n\n**Example:** Smart home. Temperature and motion sensors (smart objects) report over Zigbee to a hub (gateway), which sends data over Wi-Fi/Internet to a cloud app. The app (or a local rule) sends a command back to an actuator, such as a smart plug or thermostat relay, to switch the heater on or off.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "22. a.",
+      "question_text": "Compare MQTT and CoAP with respect to (i.e., in terms of) their architecture, resource usage, and suitable use-cases",
+      "marks": 8,
+      "answer": "**MQTT (Message Queuing Telemetry Transport)**\n\n- Publish/subscribe through a central **broker**. Clients publish to hierarchical topics (e.g. `farm/field1/temp`) and subscribers receive messages for the topics they subscribed to.\n- Runs over **TCP** (persistent connection), with TLS for security. QoS 0, 1 and 2, retained messages, last-will and testament.\n\n**CoAP (Constrained Application Protocol)**\n\n- **Client/server REST** model: GET, PUT, POST, DELETE on resources identified by URIs. It also supports **Observe** for notifications.\n- Runs over **UDP** (with DTLS), uses a compact 4-byte binary header, and offers optional reliability through confirmable (CON) messages with ACKs. It maps easily to HTTP via proxies.\n\n| Aspect | MQTT | CoAP |\n|---|---|---|\n| Architecture | Pub/sub with a broker (many-to-many) | REST client/server (one-to-one), Observe for push |\n| Transport | TCP (connection-oriented) | UDP (connectionless) with DTLS |\n| Header | 2 bytes minimum | 4 bytes fixed |\n| Reliability | QoS 0/1/2 on top of TCP | CON/NON messages, retransmission |\n| Resource usage | Needs a persistent TCP connection and a broker; moderate RAM | Very light, no connection state; suits very constrained nodes and sleeping devices |\n| Discovery | Topic-based, none built in | Built-in (`/.well-known/core`) |\n| Multicast | No | Yes (UDP) |\n\n**Suitable use-cases**\n\n- **MQTT:** Telemetry from many devices to the cloud, event distribution, mobile and chat notifications (e.g. Facebook Messenger), home automation, smart meters with a reliable link and a stable broker.\n- **CoAP:** Battery-powered nodes in lossy 6LoWPAN networks, device-to-device or gateway-to-sensor resource access (read a sensor value, switch an actuator), building and smart lighting control, where HTTP-style interaction is desired.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "22. b.",
+      "question_text": "Analyze how 6LoWPAN adapts IPv6 for low-power wireless networks",
+      "marks": 8,
+      "answer": "**Problem:** IPv6 requires a minimum MTU of 1280 bytes and has a 40-byte header, while IEEE 802.15.4 frames carry only 127 bytes (about 80-100 bytes of payload after the MAC header and security), at low data rates (250 kbps) and with a lossy medium and low-power nodes. IPv6 cannot be used directly.\n\n**6LoWPAN** (IPv6 over Low-power Wireless Personal Area Networks, RFC 4944/6282) adds an **adaptation layer** between the network (IPv6) and the data-link (802.15.4) layers:\n\n1. **Header compression (IPHC, RFC 6282):** The 40-byte IPv6 header (and UDP header via NHC) is compressed to as little as 2-7 bytes by eliding fields that can be derived from the link-layer addresses, using stateless compression (link-local) and stateful context-based compression (shared prefix contexts), plus omitting version, traffic class, flow label and payload length.\n2. **Fragmentation and reassembly:** IPv6 packets larger than one frame are split into fragments (fragment header with datagram size, tag and offset) and reassembled at the destination, which allows the 1280-byte MTU.\n3. **Address mapping:** The IPv6 interface identifier is derived from the 64-bit or 16-bit 802.15.4 address, so no separate address resolution is needed. Neighbour discovery is optimised (6LoWPAN-ND: registration of hosts with routers, no multicast-heavy ND).\n4. **Mesh addressing / mesh-under or route-over:** A mesh header supports link-layer forwarding (mesh-under). Route-over uses IP-layer routing with RPL.\n5. **Border router:** Connects the 6LoWPAN network to the IPv6 Internet, performing compression/decompression and fragmentation.\n\n```\nApp (CoAP/UDP)\nIPv6\n6LoWPAN adaptation (compress, fragment, mesh)\nIEEE 802.15.4 MAC\nIEEE 802.15.4 PHY\n```\n\n**Benefits:** End-to-end IP addressing of every sensor, use of the standard IP tools and protocols, and low power use due to small frames. **Limitations:** Fragmentation hurts reliability in lossy links, so applications should keep payloads small (e.g. CoAP). The evolution is 6Lo, which extends the idea to other low-power links (BLE, ITU-T G.9959, PLC).\n",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "23. a.",
+      "question_text": "Describe an IoT design methodology (requirements → deployment) with key steps and checks.",
+      "marks": 8,
+      "answer": "A systematic IoT design methodology (as in Bahga and Madisetti) moves from requirements to deployment in these steps:\n\n1. **Purpose and requirements specification:** Define the system's purpose, behaviour, data and management needs, security, and the users. *Check:* requirements are complete, measurable and agreed with stakeholders.\n2. **Process specification:** Draw the process model (use-case diagrams, flowcharts) of the system's workflow: sense, process, actuate.\n3. **Domain model specification:** Identify the physical entities, devices, resources and services, and their relationships, as the domain's concepts.\n4. **Information model specification:** Define the structure and attributes of the information (virtual entities, their state, data formats and relationships).\n5. **Service specifications:** Define the services (controller, web, native), their inputs and outputs, preconditions and effects, with REST/WebSocket as needed.\n6. **IoT level specification:** Select the deployment level (Level 1 single node, up to Level 6 with multiple independent nodes and cloud with centralized controller) based on scale and analytics needs.\n7. **Functional view specification:** Map the functional groups: devices, communication, services, management, security, application.\n8. **Operational view specification:** Select the technologies: devices (Arduino/Raspberry Pi), protocols (MQTT/CoAP), the cloud/database, and the deployment options.\n9. **Device and component integration:** Wire the sensors and actuators, communication modules and servers together, and set up the firmware.\n10. **Application development:** Build the firmware, the cloud services and the dashboards/mobile apps, with a REST API and a database.\n11. **Testing, deployment and maintenance:** Unit, integration, performance and security tests, field trials, then deploy, monitor, update (OTA) and maintain.\n\n**Key checks:** requirement traceability at each step, power and bandwidth budgeting, interoperability, scalability, security (authentication, encryption), privacy and cost.\n\n```\nRequirements -> Process -> Domain -> Information -> Services -> IoT level\n    -> Functional view -> Operational view -> Integration -> Application -> Test & Deploy\n```\n",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "23. b.",
+      "question_text": "Distinguish the roles of Arduino and Raspberry Pi in an IoT course lab by examining their architectures, programming approaches, power consumption, and use-case suitability.",
+      "marks": 8,
+      "answer": "**Architecture**\n\n- **Arduino** is a *microcontroller board* (e.g. ATmega328P on the Uno: 8-bit AVR, 16 MHz, 2 KB RAM, 32 KB flash). It has no OS, runs a single program (firmware) directly on the hardware, and has GPIO, ADC (analog inputs), PWM, UART, I2C and SPI. Its real-time, deterministic timing makes it ideal for direct sensor and actuator interfacing.\n- **Raspberry Pi** is a *single-board computer* built on a Broadcom SoC (64-bit ARM quad-core, 1-8 GB RAM, GPU) with an SD card, USB, HDMI, Ethernet, Wi-Fi and Bluetooth. It runs a full Linux OS (Raspberry Pi OS) with multitasking. It has digital GPIO only (no built-in ADC).\n\n**Programming approach**\n\n| | Arduino | Raspberry Pi |\n|---|---|---|\n| Language | C/C++ (Arduino sketch with `setup()` and `loop()`) | Python (RPi.GPIO, gpiozero), also C, Java, Node.js |\n| Tool | Arduino IDE, upload via USB | Edit and run on the Pi itself or remotely (SSH) |\n| Model | Bare-metal, one program | OS processes, threads, libraries, databases, web servers |\n\n**Power consumption**\n\nArduino Uno draws about 40-50 mA at 5 V (roughly 0.25 W) and can sleep in microamps, so it can run on a battery for months. Raspberry Pi draws about 400 mA-1.2 A (2-6 W) and needs a stable 5 V/3 A supply, so it is not suited to battery operation for long periods.\n\n**Use-case suitability**\n\n- **Arduino:** Reading analog sensors, controlling motors/relays/LEDs, real-time loops, battery-powered nodes (for example a soil-moisture node, a temperature logger, a light switch).\n- **Raspberry Pi:** IoT gateway, local web server, MQTT broker or dashboard, image/video processing, database and ML at the edge, protocol translation, cloud connectivity.\n\n**Role in the lab:** Use Arduino to teach sensor/actuator interfacing and embedded C, and use the Pi to teach networking, Python and cloud/IoT services. The two are often combined: Arduino nodes sense and act, and the Pi acts as the gateway forwarding to the cloud over MQTT.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "24. a.",
+      "question_text": "Explain how Hadoop, Kafka and Spark fit in an IoT data pipeline; give a short example pipeline.",
+      "marks": 8,
+      "answer": "**Roles**\n\n- **Apache Kafka (ingestion/messaging):** A distributed publish-subscribe log. IoT gateways or devices produce events to topics, and Kafka buffers them durably with high throughput and decouples producers from consumers, and several consumers can read the same stream.\n- **Apache Spark (processing/analytics):** An in-memory distributed engine. *Spark Streaming/Structured Streaming* processes data in near-real time (windowed aggregates, anomaly detection, alerts), *Spark SQL* queries data, and *MLlib* trains and applies ML models. It is much faster than MapReduce for iterative work.\n- **Hadoop (storage and batch):** *HDFS* stores very large raw and historical data cheaply and reliably (replicated), *MapReduce/YARN* runs batch jobs, and *Hive/HBase* give SQL-like or NoSQL access. It is the data lake for long-term analysis.\n\n**Example pipeline (smart factory vibration monitoring)**\n\n```\nSensors -> Gateway -> Kafka topic \"vibration\"\n                         |-> Spark Streaming -> real-time alerts / dashboard (speed layer)\n                         |-> Kafka Connect -> HDFS (data lake)\n                                                 |-> Spark/MapReduce batch jobs\n                                                       -> train ML model, reports (batch layer)\n```\n\n1. Machine sensors send readings to a gateway, which publishes them to Kafka.\n2. Spark Streaming consumes, cleans and windows the data and flags readings above a threshold in seconds, and sends alerts to the operator.\n3. The same stream is also written to HDFS, where nightly Spark/Hadoop batch jobs compute trends and train a predictive-maintenance model.\n4. The updated model is deployed back into the streaming job (a Lambda-style architecture combining speed and batch layers).\n",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "24. b.",
+      "question_text": "Describe NoSQL databases commonly used in IoT (document stores, time-series DBs, key-value stores). Explain when to prefer NoSQL over relational DBs and give examples.",
+      "marks": 8,
+      "answer": "**NoSQL databases** are non-relational stores that are schema-flexible, scale horizontally and trade strict ACID/joins for performance and availability (BASE, CAP trade-offs).\n\n**Types commonly used in IoT**\n\n1. **Document stores (MongoDB, CouchDB):** Store self-describing JSON/BSON documents. They suit heterogeneous device payloads and device metadata whose structure varies. Example: each device's reading with different fields stored as a document.\n2. **Time-series databases (InfluxDB, TimescaleDB, OpenTSDB):** Optimised for timestamped data: high write rates, compression, downsampling, retention policies and time-window queries. Example: temperature readings every second for monitoring dashboards (with Grafana).\n3. **Key-value stores (Redis, DynamoDB, Riak):** Simple key to value lookups with very low latency. Example: latest state of a device (`device42 -> {temp: 25}`), caching, session or shadow state.\n4. Also **column-family** (Cassandra, HBase: very high write throughput, wide rows for sensor logs) and **graph** (Neo4j: relations between devices).\n\n**When to prefer NoSQL over relational**\n\n- The data is **unstructured or semi-structured**, and the schema changes as new sensors are added.\n- Very **high volume and velocity** of writes, requiring horizontal scaling across commodity nodes.\n- Mostly **append-only, time-ordered** data with simple access patterns (no complex joins or multi-row transactions).\n- Need for **high availability and geo-distribution**, and eventual consistency is acceptable.\n- Prefer a relational DB (MySQL/PostgreSQL) when the data is structured, needs strong ACID transactions, joins and ad-hoc SQL, for example billing, device registry and user accounts.\n\n**Example:** A smart-city platform keeps sensor streams in InfluxDB or Cassandra, device profiles in MongoDB, live device state in Redis, and billing and users in a relational database.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "25. a.",
+      "question_text": "Explain the typical architecture of a Smart Parking system and list key benefits",
+      "marks": 8,
+      "answer": "**Architecture (layers)**\n\n1. **Sensing layer (parking-space level):** In-ground or surface magnetic sensors, ultrasonic or infrared sensors, or cameras (with ANPR/computer vision) detect whether each bay is occupied. Sensors are battery-operated, with a low-power radio.\n2. **Network/communication layer:** The nodes send status over a wireless link (IEEE 802.15.4/6LoWPAN, LoRaWAN, NB-IoT, BLE or Wi-Fi) to a **gateway/edge controller** at the parking area, which aggregates the data and forwards it to the cloud via MQTT/CoAP over cellular, Ethernet or Wi-Fi.\n3. **Data processing/cloud layer:** A cloud platform stores occupancy, processes it in real time, computes availability per lot or zone, handles reservations, payments and pricing, and runs analytics on usage patterns and predictions.\n4. **Application layer:** Mobile app, web dashboard and variable-message signs show free spaces and guide drivers, support booking and cashless payment (QR/RFID/online), and give operators and city authorities enforcement and reports.\n\n```\n[Bay sensors] -> [Gateway] -> [Internet] -> [Cloud: DB + analytics + payment]\n                                              |-> [Mobile app / LED signs / Dashboard]\n```\n\n**Key benefits**\n\n- Reduces the time spent searching for parking, so less congestion, fuel use and emissions.\n- Better utilisation of parking capacity and increased revenue (dynamic pricing).\n- Cashless payments and reservations improve convenience.\n- Real-time enforcement of violations and better planning from the analytics.\n- Fewer manual attendants, so lower operating cost.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "25. b.",
+      "question_text": "Describe the layered architecture of Smart & Connected Cities and give one practical example (smart lighting).",
+      "marks": 8,
+      "answer": "**Layered architecture of Smart and Connected Cities** (Cisco IoT reference approach)\n\n1. **Street layer (Things/Sensing):** Sensors, actuators, cameras, meters and smart objects installed on streets, poles, buildings and vehicles (lighting, parking, traffic, air quality, waste bins).\n2. **City layer (Network/Connectivity):** The communication fabric aggregating the street-layer data: wired (Ethernet, fibre, PLC) and wireless (Wi-Fi mesh, 802.15.4g RF mesh, LoRaWAN, cellular) networks, gateways and field network routers, with security and QoS.\n3. **Data center layer:** The city's data centre or cloud, where data is stored and processed, platforms and analytics operate, and security and policy are managed.\n4. **Services layer (Application):** City services built on the data: smart lighting, parking, traffic, public safety, environment, waste, with open APIs, dashboards, citizen apps and cross-domain integration.\n\n```\nServices (apps)      Smart lighting | Parking | Traffic | Safety\nData center / cloud  storage, analytics, management, security\nCity layer (network) RF mesh / LoRaWAN / cellular / fibre, gateways\nStreet layer         sensors, luminaires, cameras, meters\n```\n\n**Example: smart lighting**\n\n- Street lights have LED luminaires with a controller, a photocell (ambient light) and a motion/presence sensor, and a radio (RF mesh or LoRaWAN).\n- Controllers send status, energy use and faults via the mesh to a gateway, then over the network to the city's central management system.\n- The central system applies schedules and rules: dim the lights when there is no traffic, brighten when a pedestrian or vehicle is detected, adjust to sunrise/sunset and weather, and dispatch maintenance when a lamp fails.\n- **Benefits:** 50-70% energy saving, lower maintenance cost, improved safety and a platform for adding other sensors on the same poles.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "26",
+      "question_text": "A smart farming project uses soil-moisture and weather sensors to guide irrigation. The farm requires quick local decisions for watering, limited internet access in fields, and long-term analysis of crop data. Explain the layered IoT architecture and describe how Edge, Fog, and Cloud computing support these tasks.",
+      "marks": 15,
+      "answer": "**1. Layered IoT architecture for the smart farm**\n\n| Layer | Smart-farm content |\n|---|---|\n| **Perception / sensing and actuation layer** | Soil-moisture probes, temperature/humidity, rain gauge, wind and light sensors, and actuators: pump relays, solenoid valves, sprinklers. Low-power microcontroller nodes (Arduino/ESP32) with batteries or solar panels. |\n| **Network / connectivity layer** | Short range: Zigbee/802.15.4/6LoWPAN or BLE inside the field. Long range: LoRaWAN or NB-IoT/cellular to the farm gateway, which suits fields with weak coverage and low-power sensors. Application protocols: MQTT/CoAP. |\n| **Data processing / middleware layer** | Gateway and local servers: protocol translation, filtering, local rules and storage, then cloud storage, databases (time-series) and analytics. |\n| **Application layer** | Irrigation control dashboard, mobile app, alerts and weather forecasts, crop-yield reports. |\n| **Business layer** | Farm planning, decisions on crop, input purchases, subsidy/market reporting. |\n\nSecurity (authentication, encryption) and device management cut across all layers.\n\n```\nSensors/Valves --(LoRa/Zigbee)--> Edge node --> Fog gateway --(cellular/satellite, when available)--> Cloud\n   (field)          (milliseconds)   (seconds, farm level)                      (long term analytics)\n```\n\n**2. Role of Edge, Fog and Cloud**\n\n**Edge computing (at the sensor node or field controller)**\n\n- Each node, or a small field controller, reads soil moisture and applies a simple threshold rule: if moisture < set point and no rain is forecast, open the valve for N minutes.\n- Gives **quick local decisions** in milliseconds, and the system works even when the connection is down.\n- Does local filtering and averaging so only meaningful values or events are sent upstream, and saves battery and bandwidth.\n\n**Fog computing (farm gateway or local server in the barn)**\n\n- Aggregates data from many field nodes and coordinates them: zone-wise irrigation schedules, combining moisture with local weather station data (wind, rain, evapotranspiration), and running lightweight analytics or ML models (e.g. predicting moisture drop).\n- Acts as the gateway and protocol translator (LoRa/Zigbee to IP/MQTT), holds a local database and dashboard, and **buffers data when internet access is limited**, then uploads in batches when the link is available.\n- Gives low latency and **reduced backhaul traffic and cost**, with the local intelligence at the farm.\n\n**Cloud computing (remote data centre)**\n\n- Stores **long-term crop, soil and weather data** in a scalable data store and data lake.\n- Performs heavy **analytics and machine learning**: yield prediction, disease and pest forecasting, optimising water use across seasons, and comparison across fields or farms.\n- Trains the models and pushes updated rules/models back to the fog and edge. It also provides the mobile and web apps, remote monitoring, integration with weather and market services, and device management and OTA updates.\n\n**3. Mapping to the requirements**\n\n| Requirement | Solution |\n|---|---|\n| Quick local watering decisions | Edge rules at nodes/field controller, fog coordination |\n| Limited internet in fields | LoRa/Zigbee in the field, a fog gateway with local storage and store-and-forward uplink |\n| Long-term crop data analysis | Cloud storage and analytics/ML, with insights sent back for better irrigation policy |\n\n**4. Example flow:** A moisture node reports 18% (threshold 25%). The edge controller opens the valve immediately. The fog gateway logs the event, checks the rain forecast and adjusts the schedule. At night, the batch of readings is uploaded to the cloud, where seasonal analytics refines the threshold for each crop.\n\n**Conclusion:** The layered architecture separates sensing, networking, processing and application concerns, and the edge-fog-cloud hierarchy puts each task where it is best served: time-critical control at the edge, regional coordination and offline resilience at the fog, and heavy analytics and storage in the cloud.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "27",
+      "question_text": "A city hospital network plans a system where wearable sensors track patients’ vital signs and city-wide smart sensors monitor traffic, air quality, and streetlights. The hospital needs instant health alerts and secure record storage, while the city requires real-time traffic control and long-term pollution analysis. Explain how IoT applications can address these healthcare and smart city needs with suitable examples.",
+      "marks": 15,
+      "answer": "**1. Overall approach**\n\nBoth domains follow the same IoT pattern: sensing devices, then a network and gateway, then edge/fog processing for time-critical decisions, then a cloud platform for storage and analytics, then applications and dashboards. Security and privacy run through all of it.\n\n```\nWearables / city sensors -> Gateways (BLE, LoRa, RF mesh) -> Edge/fog -> Cloud platform -> Apps, alerts\n```\n\n**2. Healthcare (hospital network)**\n\n- **Sensing:** Wearables and patches measure heart rate (ECG/PPG), SpO2, temperature, blood pressure, glucose and fall detection (accelerometer). They connect via BLE to the patient's phone/home gateway or a ward gateway, then use Wi-Fi/cellular to the hospital platform.\n- **Instant health alerts (edge/fog):** The wearable or gateway runs threshold and simple ML rules (e.g. SpO2 < 90%, heart rate > 130 bpm, a fall), and immediately pushes an alert to the nurse station and the doctor's phone (MQTT/push/SMS), and to the ambulance dispatch if needed. Low latency is essential, so the decision is made locally and not only in the cloud.\n- **Secure record storage (cloud):** Vitals are stored in the electronic health record (EHR) in an encrypted database (private or HIPAA-compliant cloud). Security measures: device authentication and secure boot, TLS/DTLS encryption in transit, AES encryption at rest, role-based access control, audit logs, anonymisation of data used for analytics, and consent management.\n- **Analytics:** ML trends detect deterioration early, remote patient monitoring reduces hospital stays, and medication and chronic-disease management apps.\n- **Examples:** ICU remote monitoring, a smart glucose monitor, remote cardiac monitoring for discharged patients, a smart pill reminder and medicine-cabinet tracking, and asset tracking of hospital equipment.\n\n**3. Smart city**\n\n- **Smart traffic control (real-time):** Inductive loops/magnetic sensors, cameras and radar count vehicles and measure queue lengths. The edge controller at the junction adapts signal timings, gives priority to ambulances and buses (the hospital link: emergency vehicle preemption), and diverts traffic during congestion. Connected variable-message signs and navigation apps are updated. Latency must be in the sub-second range, so the processing is at the edge/fog.\n- **Air quality and pollution (long-term):** Distributed sensors (PM2.5/PM10, NO2, CO, O2, temperature) send periodic readings over LoRaWAN/NB-IoT to the cloud. A time-series database holds the years of data, and analytics produce heat maps, trends, correlation with traffic and weather, forecasts, and policy input (low-emission zones, health advisories). Alerts are triggered on threshold breaches.\n- **Smart street lighting:** LED luminaires with controllers on an RF mesh dim or brighten based on ambient light and presence, report faults and energy use to a central management system, and save 50-70% energy. The same poles host air-quality and traffic sensors.\n- **Layered city architecture:** Street layer (sensors), city network layer (mesh, fibre, cellular), data centre layer (platform, analytics), services layer (traffic, lighting, environment, public safety).\n\n**4. Mapping the requirements**\n\n| Need | IoT solution |\n|---|---|\n| Instant health alerts | Wearables + edge/gateway rules, push alerts to staff |\n| Secure record storage | Encrypted EHR in the cloud, strong authentication and access control |\n| Real-time traffic control | Junction edge controllers, adaptive signals, emergency-vehicle priority |\n| Long-term pollution analysis | Cloud time-series storage, big-data analytics and ML |\n\n**5. Integration benefits and challenges**\n\n- **Benefits:** Emergency vehicles get faster routes to the hospital, pollution data can be linked to respiratory admissions, shared infrastructure (gateways, networks, cloud) lowers cost, and open APIs let the two systems exchange data.\n- **Challenges:** Privacy and regulatory compliance for health data, interoperability of devices (standards such as oneM2M, HL7/FHIR), security of the large attack surface, reliability and battery life, scalability, and cost.\n\n**Conclusion:** IoT lets the hospital react immediately to a patient's condition while keeping records secure, and lets the city control traffic in real time and analyse pollution over the long term, using edge/fog for urgent actions and the cloud for storage and analytics.\n",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    }
+  ]
+}

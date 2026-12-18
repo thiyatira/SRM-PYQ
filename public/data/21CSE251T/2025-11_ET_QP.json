@@ -1,0 +1,403 @@
+{
+  "formal_filename": "2025-11_ET_QP.json",
+  "paper_title": "B.Tech. / M.Tech. (Integrated) DEGREE EXAMINATION, NOVEMBER 2025 - 21CSE251T - DIGITAL IMAGE PROCESSING",
+  "source": "2025-11 ET",
+  "questions": [
+    {
+      "question_number": "1",
+      "question_text": "Which of the following statements accurately describes the representation of digital images",
+      "options": [
+        "Pixel values range from 0 to 1 for grayscale images.",
+        "Colored images have a single channel representing a combination of red, green, and blue colors",
+        "Higher pixel values represent darker shades in grayscale images.",
+        "Pixel values range from 0 to 255 for grayscale images."
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "An 8-bit grayscale image has $2^8=256$ levels, from 0 (black) to 255 (white); higher values are brighter, and colour images use three channels.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "2",
+      "question_text": "The dynamic range of the imaging system is a quantitative relation where the upper limit can be determined by",
+      "options": [
+        "Brightness",
+        "Contrast",
+        "Saturation",
+        "Noise"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Dynamic range is the ratio of the saturation level (the highest intensity the sensor can record) to the noise floor (the lowest detectable intensity). Saturation sets the upper limit and noise sets the lower limit.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "3",
+      "question_text": "A pixel $p$ at $(x,y)$ has 4 neighbours at $(x+1,y+1)$, $(x+1,y-1)$, $(x-1,y+1)$ and $(x-1,y-1)$. This set of Pixel is called",
+      "options": [
+        "4-Neighbours of P",
+        "8 Neighbours",
+        "Diagonal Neighbours",
+        "Column Neighbours"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "These four pixels lie on the diagonals of $p$, so they form the diagonal neighbour set $N_D(p)$. Together with the 4-neighbours $N_4(p)$ they make up the 8-neighbours $N_8(p)$.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "4",
+      "question_text": "______ is additive color models.",
+      "options": [
+        "RGB",
+        "HIS",
+        "CMYK",
+        "CMY"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "RGB is additive: light of red, green and blue is added to produce colours. CMY and CMYK are subtractive models, and HSI is a perceptual model.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "5",
+      "question_text": "What does the expression $g(x,y)=T[f(x,y)]$ represent in spatial domain image processing",
+      "options": [
+        "Process of image segmentation using operator T.",
+        "Transformation of the input image into the output image using operator T",
+        "Calculation of gradient magnitude (T) of the image",
+        "The conversion of an image to grayscale"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "$f(x,y)$ is the input image, $g(x,y)$ the output image and $T$ an operator defined over a neighbourhood of $(x,y)$. It is the general spatial-domain model.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "6",
+      "question_text": "In general, the log transformation can be represented by ______",
+      "options": [
+        "$s=c.\\log(1-r)$",
+        "$s=c*\\log(1-r)$",
+        "$s=c.\\log(1+r)$",
+        "$s=c+\\log(1+r)$"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "The log transform is $s=c\\log(1+r)$. The $+1$ keeps the argument positive when $r=0$. It expands dark intensities and compresses bright ones.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "7",
+      "question_text": "To generate an $M \\times N$ linear spatial filter which is required",
+      "options": [
+        "MN mask coefficients",
+        "M+N coordinates",
+        "MN spatial coefficients",
+        "M-N coordinates"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "An $M\\times N$ mask has $M\\times N$ entries, so $MN$ mask coefficients must be specified. (Option C, 'MN spatial coefficients', is not standard terminology.)",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "8",
+      "question_text": "The output of a smoothing, linear spatial filtering is a ______ of the pixels contained in the neighborhood of the filter mask.",
+      "options": [
+        "Sum",
+        "Average",
+        "Dot Product",
+        "Product"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "A smoothing linear filter replaces each pixel by the (weighted) average of the pixels under the mask.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "9",
+      "question_text": "What is the primary objective of image restoration",
+      "options": [
+        "To intentionally degrade the quality of images",
+        "To enhance the resolution of images",
+        "To remove noise and artifacts from images",
+        "To change the color balance of images"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Restoration tries to recover the original image by modelling the degradation (blur, noise) and undoing it. Of the options, removing noise and artefacts is the closest.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "10",
+      "question_text": "What is the purpose of Wiener filtering in image restoration?",
+      "options": [
+        "To remove high-frequency noise",
+        "To sharpen edges in the image",
+        "To reduce low-frequency noise",
+        "To estimate the original image from a degraded version and noise"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "The Wiener filter is a minimum mean-square-error filter. It estimates the original image from a blurred and noisy observation using the noise-to-signal power ratio.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "11",
+      "question_text": "What type of filtering is used to restore images degraded by motion blur?",
+      "options": [
+        "Notch filtering",
+        "Band reject filtering",
+        "Wiener filtering",
+        "Adaptive filtering"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Motion blur is a known linear degradation $H(u,v)$. It is inverted with inverse filtering, or better with the Wiener filter, which avoids noise amplification. Notch and band-reject filters remove periodic noise.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "12",
+      "question_text": "What type of filter is used to reject specific frequency bands in an image?",
+      "options": [
+        "Band pass filter",
+        "Band reject filter",
+        "Notch filter",
+        "Wiener filter"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "A band-reject filter attenuates a band of frequencies and passes the rest. A notch filter rejects only small neighbourhoods about specific frequencies, so it is a special case. The band-reject filter is the best match for 'bands'.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "13",
+      "question_text": "Which of the following is NOT a commonly used variable length coding technique in image compression?",
+      "options": [
+        "Huffman coding",
+        "Arithmetic coding",
+        "Run-length encoding",
+        "Discrete cosine transform (DCT)"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "Huffman, arithmetic and run-length coding are entropy (variable-length) coders. The DCT is a transform used to decorrelate data and does not itself assign variable-length codes.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "14",
+      "question_text": "Data Compression is to",
+      "options": [
+        "To compress something by pressing it very hardly",
+        "To minimize the time taken for a file to be downloaded",
+        "To reduce the size of data to save space",
+        "To convert one file to another"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Compression removes redundancy to represent data with fewer bits, which saves storage and transmission bandwidth.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "15",
+      "question_text": "Consider an image made up of a square array of $256\\times256$ pixels requires 65,536 bytes of storage. The image is compressed and the compressed version requires 16,384 bytes. Then compression ratio is ______.",
+      "options": [
+        "1:4",
+        "2:1",
+        "1:2",
+        "4:1"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "$C_R=\\dfrac{65536}{16384}=4$, i.e. 4:1.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "16",
+      "question_text": "Identify primary purpose of selecting a Region of Interest (ROI) in Digital Image Processing?",
+      "options": [
+        "To discard irrelevant image data",
+        "To reduce image resolution",
+        "To enhance image contrast",
+        "To increase image file size"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "An ROI isolates the part of the image relevant to the task, so irrelevant background is excluded and later processing (feature extraction, compression) works only on the useful region.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "17",
+      "question_text": "Dimensionality reduction techniques are used to",
+      "options": [
+        "Increase the number of features in a dataset",
+        "Reduce the number of features in a dataset",
+        "Scale the features in a dataset",
+        "Balance the class distribution in a dataset"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Methods such as PCA and LDA project the data onto fewer dimensions while keeping most of the useful information.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Feature Extraction"
+    },
+    {
+      "question_number": "18",
+      "question_text": "What is the advantage of using convolutional layers in a CNN?",
+      "options": [
+        "They can capture local spatial patterns in the input data",
+        "They can handle sequential data",
+        "They can generate synthetic data",
+        "They can handle variable-length inputs"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Convolution kernels slide over the image with shared weights. They detect local patterns (edges, textures) wherever they occur and use few parameters.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Feature Extraction"
+    },
+    {
+      "question_number": "19",
+      "question_text": "Which of the following is a type of neural network?",
+      "options": [
+        "Decision Tree",
+        "Random Forest",
+        "Convolution Neural Network",
+        "Linear Regression"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "A CNN is a neural network. A decision tree, a random forest and linear regression are not neural networks.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Feature Extraction"
+    },
+    {
+      "question_number": "20",
+      "question_text": "Which dimensionality reduction technique is suitable for supervised learning tasks?",
+      "options": [
+        "PCA",
+        "LDA",
+        "t-SNE",
+        "Autoencoder"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "LDA uses class labels and finds the projection that maximises between-class scatter relative to within-class scatter. PCA, t-SNE and autoencoders are unsupervised.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Feature Extraction"
+    },
+    {
+      "question_number": "21. a.",
+      "question_text": "Discuss various color models used in digital imaging. Explore their unique properties, applications, and how they represent colors differently.",
+      "marks": 8,
+      "answer": "A colour model is a coordinate system in which each colour is a point. The main models are:\n\n**1. RGB (additive).** Colours are formed by adding red, green and blue light. The model is a unit cube with black at $(0,0,0)$ and white at $(1,1,1)$. Each primary has 8 bits, so 24-bit colour. It is device-dependent and is used in monitors, cameras, scanners and TVs.\n\n**2. CMY / CMYK (subtractive).** Cyan, magenta and yellow are the secondary colours of light, and each absorbs one primary: $\\begin{bmatrix}C\\\\M\\\\Y\\end{bmatrix}=\\begin{bmatrix}1\\\\1\\\\1\\end{bmatrix}-\\begin{bmatrix}R\\\\G\\\\B\\end{bmatrix}$. Pigments subtract light from white paper. A black channel K is added (CMYK) because equal C, M, Y gives a muddy black and black ink is cheaper. It is used in printing.\n\n**3. HSI / HSV (perceptual).** Hue is the dominant wavelength (the colour type), saturation is the purity or dilution by white, and intensity is the brightness. Intensity is separated from colour, so it matches how humans describe colour. Conversion: $I=\\frac{R+G+B}{3}$, $S=1-\\frac{3\\min(R,G,B)}{R+G+B}$, $H=\\theta$ if $B\\le G$, else $360^\\circ-\\theta$, where $\\theta=\\cos^{-1}\\frac{\\frac12[(R-G)+(R-B)]}{[(R-G)^2+(R-B)(G-B)]^{1/2}}$. It is used in colour-based segmentation, histogram equalisation of the intensity channel only, and colour pickers.\n\n**4. YIQ / YCbCr (luminance-chrominance).** Y is luminance and the other two channels carry colour difference. $Y=0.299R+0.587G+0.114B$. Chroma can be sub-sampled because the eye is less sensitive to it. It is used in TV broadcast (NTSC) and in JPEG/MPEG compression.\n\n**5. CIE XYZ / Lab.** These are device-independent models based on the standard observer. Lab is perceptually uniform, so Euclidean distance matches perceived colour difference. They are used in colour management and colour-difference measurement.\n\n| Model | Type | Typical use |\n|---|---|---|\n| RGB | Additive, device dependent | Displays, cameras |\n| CMY(K) | Subtractive | Printing |\n| HSI/HSV | Perceptual | Segmentation, enhancement |\n| YCbCr/YIQ | Luminance + chroma | Video, JPEG |\n| CIE Lab | Device independent | Colour matching |\n\nThe same colour has different numbers in each model. For example, pure red is $(255,0,0)$ in RGB, $(0,255,255)$ in CMY, and hue $0^\\circ$ with $S=1$ in HSI.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "21. b.",
+      "question_text": "Discuss the concept of visual perception and its role in human-computer interaction. Explain the key components of visual perception, such as image formation, Brightness Adaption and Discrimination.",
+      "marks": 8,
+      "answer": "Visual perception is how the human eye and brain acquire, organise and interpret visual information. In HCI, interfaces, displays, image-processing and compression systems must be built around its properties. This covers contrast, colour choice, resolution, and the amount of detail that is useful to show.\n\n**1. Image formation in the eye.** The cornea and lens focus light from a scene onto the retina. Unlike a camera lens, the eye lens changes its focal length (about 14 to 17 mm) by changing its shape through the ciliary muscles, to focus on near or distant objects. The image on the retina is inverted. Retinal receptors convert it into electrical signals for the brain. Cones (about 6 to 7 million, mostly in the fovea) give colour and fine detail in bright light (photopic vision). Rods (75 to 150 million) are spread over the retina and give low-light (scotopic) vision. The blind spot has no receptors. The height of the retinal image follows similar triangles: $\\frac{h}{17}=\\frac{H}{D}$, where $H$ is object height and $D$ is distance.\n\n**2. Brightness adaptation.** The eye can handle a huge range of intensities, about $10^{10}$, from the scotopic threshold to the glare limit. It cannot do so at the same time. At any given adaptation level $B_a$ it perceives only a small range of brightness, and values below a level $B_b$ look black. Perceived brightness is a roughly logarithmic function of intensity. Changing the adaptation level shifts this small range up or down. In HCI this is why dark-mode screens, auto-brightness and gamma correction are used.\n\n**3. Brightness discrimination.** This is the ability to tell two intensities apart. In Weber's experiment a spot of increment $\\Delta I_c$ is added to a uniform field of intensity $I$. The Weber ratio $\\Delta I_c/I$ is small (good discrimination) at high illumination and large (poor) at low illumination. This is why false contours appear when too few gray levels are used.\n\n**4. Other effects.** Mach bands (the eye overshoots near edges), simultaneous contrast (a patch looks darker on a lighter background) and optical illusions show that perceived brightness is not simply a function of actual intensity.\n\n**Role in HCI.** The choice of display contrast and colour palettes, the number of gray levels, the size of icons, and the design of image and video compression all use these properties. Compression, for example, discards details that the eye cannot discriminate.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "22. a.",
+      "question_text": "Apply the Averaging Filter and Weighted Averaging Filter to the given $3\\times3$ image matrix and explain its effect with a mathematical formulation.\n\n$$\\begin{bmatrix}120&100&80\\\\90&150&60\\\\50&200&130\\end{bmatrix}$$",
+      "marks": 8,
+      "answer": "(The scraped matrix was flattened as 120100809015060 50200130; it is reconstructed above as 120 100 80 / 90 150 60 / 50 200 130. This reading is likely but not certain.)\n\n**Formulation.** A smoothing filter with a mask $w$ of size $3\\times3$ gives $g(x,y)=\\sum_{s=-1}^{1}\\sum_{t=-1}^{1}w(s,t)f(x+s,y+t)\\Big/\\sum w$.\n\n- Averaging (box) filter: $w=\\frac19\\begin{bmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{bmatrix}$\n- Weighted averaging filter: $w=\\frac1{16}\\begin{bmatrix}1&2&1\\\\2&4&2\\\\1&2&1\\end{bmatrix}$, which gives more weight to the centre pixel and its 4-neighbours.\n\n**Centre pixel (the only one with a full neighbourhood).**\n\nAveraging: sum of all nine values $=120+100+80+90+150+60+50+200+130=980$, so $g(1,1)=980/9\\approx108.9\\approx109$.\n\nWeighted: row 1 $=1(120)+2(100)+1(80)=400$, row 2 $=2(90)+4(150)+2(60)=900$, row 3 $=1(50)+2(200)+1(130)=580$. The total is $1880$, so $g(1,1)=1880/16=117.5\\approx118$.\n\n**Border pixels (zero padding), rounded to one decimal:**\n\nAveraging: $\\begin{bmatrix}51.1&66.7&43.3\\\\78.9&108.9&80.0\\\\54.4&75.6&60.0\\end{bmatrix}$\n\nWeighted: $\\begin{bmatrix}63.1&78.1&49.4\\\\81.2&117.5&78.8\\\\58.1&100.6&74.4\\end{bmatrix}$\n\n**Effect.** Both filters are low-pass. They replace each pixel by a local mean, so they reduce random noise and fine detail, and they blur edges. The centre value changes from 150 to about 109 (box) and 118 (weighted), so the sharp peak is smoothed. The weighted mask blurs less, because the centre pixel has weight $4/16$, and it approximates a Gaussian. The border values are lower only because of zero padding.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "22. b.",
+      "question_text": "Discuss the details of linear smoothing filters and how they affect the improvement of image quality.",
+      "marks": 8,
+      "answer": "Linear smoothing (low-pass) spatial filters replace each pixel by a weighted average of the pixels in its neighbourhood. They are used to reduce noise, blur small details, bridge small gaps in lines and curves, and prepare an image before thresholding or edge detection.\n\n**Operation.** $g(x,y)=\\dfrac{\\sum_{s=-a}^{a}\\sum_{t=-b}^{b}w(s,t)f(x+s,y+t)}{\\sum_{s}\\sum_{t}w(s,t)}$. All coefficients are positive, and the division by $\\sum w$ keeps the mean brightness unchanged. The operation is linear convolution (correlation) of the image with the mask.\n\n**Types.**\n1. Box (averaging) filter: all weights equal, $\\frac19\\begin{bmatrix}1&1&1\\\\1&1&1\\\\1&1&1\\end{bmatrix}$. Simple, but it blurs edges strongly.\n2. Weighted average filter: $\\frac1{16}\\begin{bmatrix}1&2&1\\\\2&4&2\\\\1&2&1\\end{bmatrix}$. The centre has more weight, so there is less blurring.\n3. Gaussian filter: $w(s,t)=e^{-(s^2+t^2)/2\\sigma^2}$, an isotropic low-pass filter whose smoothing is controlled by $\\sigma$.\n\n**Effect on image quality.**\n- Random (Gaussian) noise has high spatial frequency, so averaging $n$ pixels reduces noise variance by about $1/n$.\n- A larger mask gives more smoothing and more blurring. A $3\\times3$ mask removes fine noise, and larger masks (e.g. $15\\times15$) blur objects into the background.\n- Edges and fine details are blurred, because they are also high-frequency. In the frequency domain, convolution with the mask corresponds to multiplication with a low-pass transfer function $H(u,v)$.\n- Isolated impulse (salt-and-pepper) noise is only spread out, not removed, so a non-linear median filter is better for it.\n\n**Application.** Noise reduction, removal of false contours, image pre-processing, and blurring to get a rough region of interest (blur followed by thresholding).\n\nSmoothing improves quality when the main problem is noise, as long as the mask is small enough to preserve the useful edges.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "23. a.",
+      "question_text": "Describe various type of order statistics filter for image restoration",
+      "marks": 8,
+      "answer": "Order-statistics filters are non-linear spatial filters. The pixels in the neighbourhood $S_{xy}$ are sorted by value and the output is chosen from the ranking. They remove impulse noise with less blurring than linear filters.\n\n1. **Median filter**: $\\hat f(x,y)=\\operatorname{median}_{(s,t)\\in S_{xy}}\\{g(s,t)\\}$. It is effective for bipolar and unipolar impulse (salt-and-pepper) noise and preserves edges. Example: window values 10, 15, 200, 12, 14, 255, 11, 13, 16 sorted give 10, 11, 12, 13, 14, 15, 16, 200, 255, so the output is 14.\n2. **Max filter**: $\\hat f=\\max_{S_{xy}}\\{g\\}$. It finds the brightest points and reduces pepper (dark) noise, but it brightens the image.\n3. **Min filter**: $\\hat f=\\min_{S_{xy}}\\{g\\}$. It finds the darkest points and reduces salt (white) noise, but it darkens the image.\n4. **Midpoint filter**: $\\hat f=\\tfrac12[\\max+\\min]$. It combines order statistics with averaging and works well for randomly distributed noise such as Gaussian or uniform noise.\n5. **Alpha-trimmed mean filter**: delete the $d/2$ lowest and $d/2$ highest values and average the remaining $mn-d$: $\\hat f=\\frac1{mn-d}\\sum g_r(s,t)$. With $d=0$ it is the arithmetic mean, and with $d=mn-1$ it is the median. It is good for a mix of impulse and Gaussian noise.\n\n**Summary.** Use median for salt-and-pepper noise, min for salt only, max for pepper only, midpoint or alpha-trimmed for Gaussian or mixed noise. These filters work in the spatial domain and need no knowledge of the degradation function.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "23. b.",
+      "question_text": "Write a short note on:\na) Notch Filter\nb) Wiener Filter",
+      "marks": 8,
+      "answer": "**a) Notch filter.** A notch filter rejects (or passes) frequencies in small neighbourhoods about a chosen centre frequency $(u_0,v_0)$. The Fourier transform is symmetric, so notches appear in symmetric pairs about the origin, $(u_0,v_0)$ and $(-u_0,-v_0)$. It is used for periodic noise (for example sinusoidal interference or scan-line patterns), which appears as isolated bright spikes in the spectrum.\n\n- Ideal notch reject: $H(u,v)=0$ if $D_1\\le D_0$ or $D_2\\le D_0$, otherwise 1, where $D_{1,2}=[(u\\mp u_0)^2+(v\\mp v_0)^2]^{1/2}$ (centred on shifted coordinates).\n- Butterworth notch: $H=\\frac{1}{1+[D_0^2/(D_1D_2)]^n}$. Gaussian: $H=1-e^{-\\frac12\\frac{D_1D_2}{D_0^2}}$.\n- A notch pass filter is $H_{NP}=1-H_{NR}$ and keeps only the noise pattern. Subtracting this pattern (optimum notch filtering) from the image gives the restored result.\n- Unlike a band-reject filter, which removes a full ring, a notch removes only the noisy frequency and preserves more of the image.\n\n**b) Wiener filter.** The Wiener (minimum mean-square-error) filter restores an image degraded by a linear blur $H(u,v)$ and additive noise $\\eta$: $g=h*f+\\eta$. It finds an estimate $\\hat f$ that minimises $e^2=E\\{(f-\\hat f)^2\\}$:\n\n$$\\hat F(u,v)=\\left[\\frac{H^*(u,v)}{|H(u,v)|^2+S_\\eta(u,v)/S_f(u,v)}\\right]G(u,v)=\\left[\\frac1{H}\\frac{|H|^2}{|H|^2+K}\\right]G(u,v)$$\n\nwhere $S_\\eta$ and $S_f$ are the power spectra of the noise and the undegraded image, and $K$ is a constant approximating $S_\\eta/S_f$.\n\n- With no noise ($K=0$) it becomes the inverse filter.\n- At frequencies where $H$ is small, the $K$ term prevents division by near-zero values, so noise is not amplified as it is with inverse filtering.\n- It needs knowledge (or estimates) of $H$ and of the noise and signal spectra. It is used for deblurring (e.g. motion blur) in noise.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "24. a.",
+      "question_text": "In a communication system the source transmits six different messages say A1, A2, A3, A4, A5, A6 with the probabilities [0.1, 0.4, 0.06, 0.1, 0.04 and 0.3] respectively. If the no. of symbols used to code these message is 2, then find the codeword for each message and the coding frequency by applying Huffman coding",
+      "marks": 8,
+      "answer": "(The 'coding frequency' is taken to mean the coding efficiency.)\n\n**Source reduction (binary, so the symbol count $D=2$).** Sort in descending order: A2 0.4, A6 0.3, A1 0.1, A4 0.1, A3 0.06, A5 0.04.\n\n1. Combine the two smallest: A3 + A5 = 0.10. List: 0.4, 0.3, 0.1 (A1), 0.1 (A4), 0.1 (A3A5).\n2. Combine A4 + (A3A5) = 0.2. List: 0.4, 0.3, 0.2, 0.1 (A1).\n3. Combine 0.2 + A1 (0.1) = 0.3. List: 0.4, 0.3 (A6), 0.3.\n4. Combine A6 + 0.3 = 0.6. List: 0.6, 0.4 (A2).\n5. Combine 0.6 + 0.4 = 1.0.\n\n**Code assignment (0 to the larger branch at each split, working back from the root):**\n\n| Message | Probability | Codeword | Length |\n|---|---|---|---|\n| A2 | 0.4 | 0 | 1 |\n| A6 | 0.3 | 10 | 2 |\n| A1 | 0.1 | 110 | 3 |\n| A4 | 0.1 | 1110 | 4 |\n| A3 | 0.06 | 11110 | 5 |\n| A5 | 0.04 | 11111 | 5 |\n\n(Other tie-breaks among the 0.1 entries give different but equally optimal codes with the same average length.)\n\n**Average length.** $L_{avg}=0.4(1)+0.3(2)+0.1(3)+0.1(4)+0.06(5)+0.04(5)=0.4+0.6+0.3+0.4+0.3+0.2=2.2$ bits/symbol.\n\n**Entropy.** $H=-\\sum p_i\\log_2p_i=0.4(1.322)+0.3(1.737)+0.1(3.322)+0.1(3.322)+0.06(4.059)+0.04(4.644)\\approx2.1435$ bits/symbol.\n\n**Coding efficiency.** $\\eta=H/L_{avg}=2.1435/2.2\\approx0.974\\approx97.4\\%$, and the redundancy is $1-\\eta\\approx2.6\\%$.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "24. b.",
+      "question_text": "List the different ROI selection methods with an example",
+      "marks": 8,
+      "answer": "A Region of Interest (ROI) is the part of the image on which analysis is done (for example a tumour in a scan, a face, or a licence plate). Selecting it reduces computation and removes irrelevant data. The main methods are:\n\n1. **Manual selection.** The user draws a rectangle, ellipse, polygon or freehand outline. Example: a radiologist outlines a lesion in a CT slice, or `roipoly` / `imcrop` in MATLAB.\n2. **Threshold-based selection.** Pixels above or below a global threshold (or Otsu's threshold) form the ROI. Example: bright bone pixels in an X-ray, or dark text on a white page.\n3. **Edge-based selection.** Edge detectors (Sobel, Canny) find boundaries, which are then closed and filled to form the region. Example: extracting the outline of a coin.\n4. **Region-based selection.** Region growing (start from a seed and add neighbours of similar intensity) or split-and-merge. Example: growing a region from a seed inside a tumour.\n5. **Colour-based selection.** Segment by a colour range, usually in HSV/HSI. Example: selecting red ripe tomatoes, or skin regions for face detection.\n6. **Clustering / statistical methods.** K-means or watershed segmentation groups pixels, and one cluster is taken as the ROI. Example: separating a cell nucleus.\n7. **Automatic / learning-based detection.** Object detectors (Haar cascade for faces, CNN-based detectors) give bounding boxes. Example: detecting a face in a photograph.\n8. **Fixed or geometric selection.** A predefined window or mask is used. Example: cropping the centre of a fingerprint image.\n\nOnce the ROI is chosen, a binary mask is created, and the rest of the processing (feature extraction, compression) uses only that region.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "25. a.",
+      "question_text": "Explain the process of image classification using Support Vector Machines (SVM) and Artificial Neural Networks (ANN). Discuss the key differences between these two approaches and their respective advantages and disadvantages.",
+      "marks": 8,
+      "answer": "**Common pipeline.** Pre-process the image (resize, normalise, denoise), extract features (colour histograms, texture such as GLCM or LBP, shape, HOG, or PCA-reduced pixels), and split the data into training and test sets. A classifier is trained on labelled feature vectors and evaluated on the test set with accuracy, precision/recall and a confusion matrix.\n\n**SVM.** An SVM finds the hyperplane $w^Tx+b=0$ that separates two classes with the maximum margin $2/\\|w\\|$. It minimises $\\frac12\\|w\\|^2+C\\sum\\xi_i$ subject to $y_i(w^Tx_i+b)\\ge1-\\xi_i$. The support vectors are the training points closest to the boundary. Non-linear problems use a kernel $K(x,x')$ (polynomial, RBF) to map features to a higher-dimensional space. Multi-class problems use one-vs-one or one-vs-rest. A new image is classified by $\\operatorname{sign}(w^Tx+b)$.\n\n**ANN.** A feed-forward network has an input layer (feature vector or pixels), one or more hidden layers and an output layer (softmax over classes). Each neuron computes $a=\\phi(\\sum w_ix_i+b)$. Training uses back-propagation. The forward pass gives the output, the loss $E$ (e.g. cross-entropy) is computed, errors are propagated backward, and the weights are updated by gradient descent $w\\leftarrow w-\\eta\\,\\partial E/\\partial w$. This is repeated until convergence. The test image is passed forward and the class with the highest output is chosen.\n\n| | SVM | ANN |\n|---|---|---|\n| Model | Maximum-margin hyperplane with kernel | Layers of weighted neurons |\n| Training | Convex optimisation, global optimum | Gradient descent, may reach a local minimum |\n| Data needed | Works with small and medium data | Needs more data |\n| Feature learning | Needs hand-made features | Can learn features (deeper networks) |\n| Tuning | $C$, kernel, $\\gamma$ | Layers, units, learning rate |\n\n**Advantages / disadvantages.** SVM is effective in high dimensions, has good generalisation with a small dataset, and has few hyper-parameters. It is slow on very large datasets, depends on the choice of kernel, and is natively binary. ANN is flexible, models complex non-linear relations, scales to large data and is naturally multi-class. It is prone to over-fitting, needs a lot of data and computation, has local minima, and is hard to interpret.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Feature Extraction"
+    },
+    {
+      "question_number": "25. b.",
+      "question_text": "Explain the process of extracting interest points and their descriptors using the Harris Corner Detector, Scale-Invariant Feature Transform (SIFT)?",
+      "marks": 8,
+      "answer": "An interest point is a distinctive location (corner, blob) that can be found repeatably in different images of the same scene. A descriptor is a vector that describes the neighbourhood of the point so it can be matched, for example in image pairs.\n\n**Harris corner detector.**\n1. Compute the image gradients $I_x,I_y$ (Sobel or derivative of Gaussian).\n2. For each pixel build the structure (second-moment) matrix over a Gaussian window $w$: $M=\\sum_{x,y}w(x,y)\\begin{bmatrix}I_x^2&I_xI_y\\\\I_xI_y&I_y^2\\end{bmatrix}$.\n3. Compute the corner response $R=\\det M-k(\\operatorname{trace}M)^2=\\lambda_1\\lambda_2-k(\\lambda_1+\\lambda_2)^2$, with $k\\approx0.04$ to $0.06$.\n4. Classify: both eigenvalues large gives $R\\gg0$ (corner); one large gives $R<0$ (edge); both small gives $|R|$ small (flat region).\n5. Threshold $R$ and apply non-maximum suppression to get corner points.\nHarris is rotation invariant but not scale invariant, and it gives only locations (no descriptor).\n\n**SIFT.**\n1. **Scale-space extrema.** Build a Gaussian pyramid $L(x,y,\\sigma)=G(x,y,\\sigma)*I$ and the difference of Gaussians $D=L(k\\sigma)-L(\\sigma)$. Local maxima/minima compared with 26 neighbours (in space and across adjacent scales) are candidate keypoints.\n2. **Keypoint localisation.** Refine position and scale by a Taylor expansion of $D$. Reject low-contrast points and edge responses (using the ratio of principal curvatures from the Hessian).\n3. **Orientation assignment.** Build a gradient-orientation histogram (36 bins) around the keypoint, weighted by magnitude. The peak gives the dominant orientation, which gives rotation invariance.\n4. **Descriptor.** Take a $16\\times16$ window rotated to the dominant orientation, divided into $4\\times4$ sub-blocks. Each sub-block gets an 8-bin orientation histogram, which gives a $4\\times4\\times8=128$-dimensional vector. It is normalised (clipped at 0.2 and renormalised) for illumination invariance.\n5. **Matching.** Descriptors from two images are matched by nearest Euclidean distance with Lowe's ratio test (nearest/second nearest $<0.8$).\n\nSIFT is invariant to scale, rotation and (partly) illumination and viewpoint changes, but is slower than Harris.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Feature Extraction"
+    },
+    {
+      "question_number": "26",
+      "question_text": "Imagine you're tasked with enhancing the quality of an image captured by a low-resolution camera. The image is 64 pixels wide and 64 pixels tall, with each pixel represented by 3 bits. You are provided with the following intensity distribution:\n\n| $r_k$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| $n_k$ | 900 | 870 | 760 | 680 | 400 | 300 | 120 | 66 |\n\nHow would you utilize histogram equalization to improve the visual quality of this image? Walk through the steps involved in performing histogram equalization on this image, considering the provided intensity distribution.",
+      "marks": 15,
+      "answer": "**Note on the data.** The scraped paper says '6 pixels wide' and its $n_k$ values were flattened as 90087076068040030012066. The values were reconstructed as 900, 870, 760, 680, 400, 300, 120, 66. These add up to exactly $4096=64\\times64$, so the width was read as 64 pixels (a typo). With 3 bits per pixel there are $L=2^3=8$ gray levels (0 to 7), so $L-1=7$.\n\n**Idea.** Histogram equalisation spreads the gray levels using the cumulative distribution function (CDF) as the transformation $s_k=T(r_k)=(L-1)\\sum_{j=0}^{k}p_r(r_j)$ with $p_r(r_k)=n_k/MN$. This flattens the histogram and increases contrast.\n\n**Steps.**\n1. Compute the histogram $n_k$ and $MN=4096$.\n2. Compute $p_r(r_k)=n_k/4096$.\n3. Compute the cumulative sum $\\sum p_r$.\n4. Multiply by $L-1=7$.\n5. Round to the nearest integer. This gives the mapping $r_k\\to s_k$.\n6. Replace each pixel by its new level and add up the counts of levels that map to the same value.\n\n**Computation.**\n\n| $r_k$ | $n_k$ | $p_r=n_k/4096$ | CDF | $7\\times$CDF | $s_k$ (rounded) |\n|---|---|---|---|---|---|\n| 0 | 900 | 0.2197 | 0.2197 | 1.538 | 2 |\n| 1 | 870 | 0.2124 | 0.4321 | 3.025 | 3 |\n| 2 | 760 | 0.1855 | 0.6177 | 4.324 | 4 |\n| 3 | 680 | 0.1660 | 0.7837 | 5.486 | 5 |\n| 4 | 400 | 0.0977 | 0.8813 | 6.169 | 6 |\n| 5 | 300 | 0.0732 | 0.9546 | 6.682 | 7 |\n| 6 | 120 | 0.0293 | 0.9839 | 6.887 | 7 |\n| 7 | 66 | 0.0161 | 1.0000 | 7.000 | 7 |\n\n**Mapping:** $0\\to2,\\ 1\\to3,\\ 2\\to4,\\ 3\\to5,\\ 4\\to6,\\ 5,6,7\\to7$.\n\n**New histogram.**\n\n| $s_k$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| count | 0 | 0 | 900 | 870 | 760 | 680 | 400 | 486 |\n\nThe total is $900+870+760+680+400+486=4096$, as required. The last count is $300+120+66=486$.\n\n**Observations.**\n- The original image was dark (about 79% of the pixels were in levels 0 to 3). After equalisation the pixels occupy levels 2 to 7, so the image is brighter and the dynamic range is stretched.\n- The histogram is not perfectly flat because the data is discrete (levels 5, 6 and 7 merge into 7). Equalisation of a discrete histogram is only approximate. Level 0 and level 1 are not used, since the lowest output is 2.\n- The transformation is monotonic and single-valued, so the order of gray levels is preserved. It is automatic and needs no parameters.\n\nThus, applying the mapping $T(r_k)$ to every pixel gives an image with better contrast and visual quality.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "27",
+      "question_text": "Explain the process of object detection using Convolutional Neural Networks (CNN) and Region-based Convolutional Neural Networks (R-CNN). Discuss the key differences between these two approaches and their respective advantages and disadvantages.",
+      "marks": 15,
+      "answer": "Object detection must find which objects are in an image (classification) and where they are (localisation, as bounding boxes).\n\n**1. Plain CNN-based detection (sliding window).** A CNN classifier is trained on image patches, with convolution, ReLU, pooling and fully connected layers followed by a softmax.\n- Convolution layers extract local features (edges, then textures, then parts) using shared kernels: $y(i,j)=\\sum_m\\sum_n w(m,n)x(i+m,j+n)+b$. Pooling reduces the size and gives translation tolerance.\n- For detection, a window is slid across the image at several scales and aspect ratios, and each window is classified as an object class or as background. Overlapping boxes are merged with non-maximum suppression (NMS) using IoU.\n- This is conceptually simple, but it needs thousands of CNN evaluations per image and the boxes are fixed in shape, so the result is slow and imprecise.\n\n**2. R-CNN (Girshick et al.).**\n1. *Region proposals*: about 2000 candidate regions per image are generated by Selective Search (a class-independent method that merges similar segments).\n2. *Warp and feature extraction*: each proposal is cropped and resized to a fixed size (e.g. $227\\times227$) and passed through a CNN (e.g. AlexNet) to get a feature vector (4096-d).\n3. *Classification*: class-specific SVMs score each feature vector.\n4. *Bounding-box regression*: a linear regressor refines the box coordinates.\n5. *Post-processing*: NMS removes duplicate detections.\nThe CNN is pre-trained on ImageNet and fine-tuned on the detection data.\n\n**Key differences.**\n\n| Aspect | Basic CNN / sliding window | R-CNN |\n|---|---|---|\n| Candidate locations | Exhaustive windows over scales | About 2000 selective-search proposals |\n| Localisation | Fixed windows | Learned bounding-box regression |\n| Classifier | CNN softmax | CNN features plus SVMs |\n| Cost | Very high | High (a CNN pass per proposal) |\n| Accuracy | Lower | Much higher (large mAP gain on PASCAL VOC) |\n\n**Advantages of R-CNN.** It has far fewer candidate regions than sliding windows. It uses deep features, so accuracy is much better than hand-crafted features (HOG/SIFT). It localises more precisely and uses transfer learning.\n\n**Disadvantages of R-CNN.** It is slow (about 47 s per image at test time), because the CNN is run on every proposal with no shared computation. Training is multi-stage (CNN fine-tuning, SVMs, box regressors), and it needs large disk space to cache features. Selective search is a fixed, non-learned step, and warping can distort the objects.\n\n**Improvements.** Fast R-CNN runs the CNN once on the whole image and uses RoI pooling on the shared feature map. Faster R-CNN replaces selective search with a Region Proposal Network (RPN), which makes it nearly real time. Single-shot detectors (YOLO, SSD) skip proposals and are faster but sometimes less accurate on small objects.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Feature Extraction"
+    }
+  ]
+}

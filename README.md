@@ -22,6 +22,9 @@ A modern, fast, and comprehensive web application designed for SRM Institute of 
   - `21CSC203P` — Advanced Programming Practice (APP)
   - `21MAB102T` — Advanced Calculus & Complex Analysis
   - `21MAB201T` — Transforms & Boundary Value Problems (TBVP)
+  - `21CSE251T` — Digital Image Processing (DIP, elective)
+  - `21CSE253T` — Internet of Things (IoT, elective)
+  - `21CSE255T` — Computer Graphics & Animation (CGA, elective)
   - `21PYB102J` — Semiconductor Physics
   - `21CYB101J` — Chemistry
   - `21EES101T` — Basic Electrical & Electronics Engineering (BEEE)

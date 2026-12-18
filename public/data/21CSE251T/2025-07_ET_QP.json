@@ -1,0 +1,403 @@
+{
+  "formal_filename": "2025-07_ET_QP.json",
+  "paper_title": "B.Tech. / M.Tech. (Integrated) DEGREE EXAMINATION, JULY 2025 - 21CSE251T - DIGITAL IMAGE PROCESSING",
+  "source": "2025-07 ET",
+  "questions": [
+    {
+      "question_number": "1",
+      "question_text": "Determine the file size for an image with a 512 x 512 matrix and 8 gray scale bit depth.",
+      "options": [
+        "1,048,576 bytes",
+        "262,144 bytes",
+        "32,768 bytes",
+        "4,096 bytes"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Size $=M\\times N\\times k$ bits $=512\\times512\\times8=2{,}097{,}152$ bits $=262{,}144$ bytes (256 KB).",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "2",
+      "question_text": "Which factor is responsible for determining the spatial resolution of an image?",
+      "options": [
+        "Dynamic range",
+        "Contrast",
+        "Sampling",
+        "Quantization"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Spatial resolution depends on how many samples (pixels) are taken per unit area, i.e. the sampling; quantization determines intensity (gray-level) resolution.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "3",
+      "question_text": "____ is additive color models.",
+      "options": [
+        "CMYK",
+        "RGB",
+        "CMY",
+        "HSV"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "RGB mixes light of red, green and blue primaries, so colors are formed by adding light; CMY/CMYK are subtractive models.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "4",
+      "question_text": "If a path connecting two points in a subset of pixels S, is said to be ____ if all of the pixel on the path are in S",
+      "options": [
+        "Connected",
+        "Disjoint",
+        "Continuous",
+        "Ambiguous"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Two pixels are connected in S if a path exists between them consisting entirely of pixels of S.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "5",
+      "question_text": "The sum of all components of a normalized histogram is ____.",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "Any positive value"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "A normalized histogram is $p(r_k)=n_k/MN$, so $\\sum_k p(r_k)=1$ (it behaves like a probability distribution).",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "6",
+      "question_text": "Which of the following technique is used for reversing the intensity levels of an image?",
+      "options": [
+        "Negative transformation",
+        "Contrast stretching",
+        "Bit slicing",
+        "Inverse transformation"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "The negative transformation $s=L-1-r$ reverses the intensity levels, producing the photographic negative.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "7",
+      "question_text": "What are the pros of contrast stretching?",
+      "options": [
+        "Ignores all intensity levels",
+        "Highlight the specific range of intensity",
+        "Correct the power law response",
+        "Inverse the intensity value"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Contrast stretching expands a chosen (narrow) range of input intensities over a wider output range, highlighting that range.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "8",
+      "question_text": "The output of a smoothing, linear spatial filtering is ____ of the pixels contained in the neighborhood of the filter mask.",
+      "options": [
+        "Sum",
+        "Average",
+        "Dot Product",
+        "Product"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "A smoothing (averaging/lowpass) filter outputs the (weighted) average of the pixels in the neighborhood covered by the mask.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "9",
+      "question_text": "Convolution in spatial domain is multiplication in ____.",
+      "options": [
+        "Frequency domain",
+        "Time domain",
+        "Spatial",
+        "Plane"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "By the convolution theorem, $f*h \\Leftrightarrow F(u,v)H(u,v)$: convolution in the spatial domain is multiplication in the frequency domain.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "10",
+      "question_text": "Salt and pepper noise is also referred to the term ____.",
+      "options": [
+        "Rayleigh noise",
+        "Black noise",
+        "Spike noise",
+        "Exponential noise"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Salt-and-pepper (bipolar impulse) noise appears as isolated white and black spikes, hence it is also called spike (impulse) noise.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "11",
+      "question_text": "The approximation of the second derivative states that it is nonzero at only ____.",
+      "options": [
+        "Step",
+        "Ramp",
+        "Onset",
+        "Edges"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "The second derivative is nonzero only at the onset (and end) of a step or ramp, and along the transition of a step; along a constant ramp it is zero. Among the options, onset is the closest.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "12",
+      "question_text": "Power spectra and noise of undegraded image must be known as ____.",
+      "options": [
+        "Notch filter",
+        "Band pass filter",
+        "Wiener filter",
+        "Band Reject filter"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "The Wiener filter $W=\\frac{H^*}{|H|^2+S_\\eta/S_f}$ requires the power spectra of the undegraded image and the noise.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "13",
+      "question_text": "Which of the below meaning is appropriate for the order statistic filter?",
+      "options": [
+        "The best-known order statistic filter in image processing is the median filter",
+        "Smoothing is high in order statistic filter",
+        "Intensity of the image if narrow in the filter",
+        "It is most suited in all the application"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Order-statistic filters rank the pixels in the window and pick one by rank; the best-known is the median filter.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "14",
+      "question_text": "Which technique is used to divide an image into small overlapping blocks of equal size?",
+      "options": [
+        "Noise removal",
+        "Compression",
+        "Smoothing",
+        "Segmentation"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "None of the options is exact; dividing an image into regions/blocks (patches) is closest to segmentation, so D is chosen as the closest option.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "15",
+      "question_text": "Decoder is used for ____.",
+      "options": [
+        "Image enhancement",
+        "Image compression",
+        "Image equalization",
+        "Image decompression"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "In a compression model the encoder compresses the data and the decoder reconstructs the image, i.e. decompression.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "16",
+      "question_text": "The contra harmonic filter is suitable for removing ____ noise, for positive values of 'Q' it eliminates ____ noise and for negative values of 'Q' it eliminates ____ noise.",
+      "options": [
+        "Salt and pepper, salt, pepper",
+        "Gamma, pepper, Gaussian",
+        "Rayleigh, salt, Gaussian",
+        "Gaussian, Rayleigh, pepper"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "The contraharmonic mean filter handles salt-and-pepper noise: $Q>0$ eliminates pepper noise and $Q<0$ eliminates salt noise. Option A has the first part right but the pepper/salt order reversed; all options are inexact and A is the closest.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "17",
+      "question_text": "Shape number of a chain - coded boundary is defined as ____.",
+      "options": [
+        "Number of directional line segments",
+        "Sum of convex and concave vertices",
+        "minimum perimeter polygonal approximation",
+        "First difference of smallest magnitude"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "The shape number is the first difference of the chain code (made rotation invariant) whose magnitude, read as an integer, is minimum.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "18",
+      "question_text": "In Fourier descriptor, the boundary is represented as ____.",
+      "options": [
+        "The sequence of intensity values and each intensity value is represented as a complex number",
+        "The sequence of gray levels",
+        "The sequence of coordinates and each coordinate is represented as a complex number",
+        "Concatenated sequence of directional line segments"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Boundary points $(x_k,y_k)$ are written as complex numbers $s(k)=x_k+jy_k$ and the DFT of this sequence gives the Fourier descriptors.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "19",
+      "question_text": "____ is the study of properties of a figure that are unaffected by any deformation provided that there is no tearing or joining of figure.",
+      "options": [
+        "Shape number",
+        "Polygonal approximation",
+        "Topological descriptors",
+        "Boundary segments"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "This is the definition of topology; topological descriptors (e.g. number of holes, connected components, Euler number) are invariant to such deformations.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "20",
+      "question_text": "Which of the below one is most suited for quantifying the texture?",
+      "options": [
+        "Measures the contrast of the image",
+        "Find the shape of the image",
+        "Measures the relative positions of pixels in an image",
+        "Measures deformation in an image."
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Texture is quantified statistically by the spatial arrangement of pixel intensities, e.g. the gray level co-occurrence matrix, which uses relative positions of pixel pairs.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "21. a.",
+      "question_text": "Give the mathematical formulae for log and power law transformation. Give examples.",
+      "marks": 8,
+      "answer": "**Log transformation**\n\n$$s = c\\,\\log(1+r),\\quad r\\ge 0$$\n\nThe constant $c$ scales the output to the display range (for an 8-bit image, $c=255/\\ln 256\\approx 45.99$ when $r$ is in $[0,255]$). Low input values are mapped to a wide range of output values, while high input values are compressed. The inverse log transformation does the opposite. Use: displaying the Fourier spectrum, whose values may span $0$ to $10^6$ and would otherwise show only a few bright points.\n\nExample ($c=45.99$): $r=10\\to s=45.99\\ln 11\\approx 110$, $r=100\\to s=45.99\\ln 101\\approx 212$, $r=255\\to s=255$. A range of only 0-10 is stretched over 0-110, so dark detail becomes visible.\n\n**Power-law (gamma) transformation**\n\n$$s = c\\,r^{\\gamma}$$\n\nwhere $c$ and $\\gamma$ are positive constants (with $r$ normalized to $[0,1]$, $c=1$ keeps $s$ in $[0,1]$).\n- $\\gamma<1$: maps a narrow range of dark values to a wide range of output values (brightens a dark image), like the log curve.\n- $\\gamma>1$: compresses dark values and expands bright values (darkens a washed-out image).\n- $\\gamma=1$: identity.\n\nExamples: $r=0.5$ gives $s=0.5^{0.4}=0.76$ for $\\gamma=0.4$ and $s=0.5^{3}=0.125$ for $\\gamma=3$. Gamma correction: a CRT monitor has response $s\\approx r^{2.5}$, so the image is pre-corrected with $\\gamma=1/2.5=0.4$. $\\gamma\\approx0.3$-$0.6$ is used for dark MRI/X-ray images and $\\gamma\\approx3$-$5$ for washed-out aerial images.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "21. b.",
+      "question_text": "How is an image quantized? Explain. What is the effect on the image quantization levels if it is reduced?",
+      "marks": 8,
+      "answer": "**Quantization** digitizes the amplitude (intensity) of a sampled image. After sampling, each pixel still has a continuous intensity value; quantization maps this continuous range onto a finite set of $L=2^{k}$ discrete gray levels ($k$ = bits per pixel).\n\nSteps:\n1. Divide the intensity range $[0,L_{max}]$ into $L$ equal intervals (decision levels).\n2. Assign every sample falling in an interval to one representative level (the reconstruction level, normally the interval centre or nearest integer).\n3. The error between the true value and the assigned level is the quantization error, at most half a step: $\\Delta/2$ where $\\Delta=L_{max}/L$.\n\nExample: for 3 bits, $L=8$ and input values $0$-$255$ are grouped into 8 bands of width 32; every value in $[0,31]$ becomes level 0, $[32,63]$ becomes level 1, and so on.\n\nStorage needed is $b=M\\times N\\times k$ bits.\n\n**Effect of reducing the number of quantization levels**\n- Gray-level (intensity) resolution decreases; fewer shades are available.\n- The quantization error grows and fine detail is lost.\n- In smooth regions, ridge-like artifacts called **false contouring** appear (visible below about 32-16 levels, i.e. 5 or 4 bits).\n- At very low levels (e.g. 2 levels, a binary image) the picture loses almost all tonal information.\n- Storage and bandwidth decrease: $256\\to16$ levels reduces the file to half ($8\\to4$ bits per pixel).\n- Example: $256\\to128\\to64\\to32$ levels is barely noticeable, but at 16, 8, 4 and 2 levels the contouring and loss of detail are progressively obvious.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "22. a.",
+      "question_text": "Consider the segment of the image below $V=\\{0,1,2\\}$. Calculate the Euclidean distance $D_4$ and $D_8$ between two pixels p(0,0) and q(3,3).\n$$\\begin{bmatrix}1 & 1 & 2 & 3 \\\\ 0 & 2 & 2 & 1 \\\\ 1 & 1 & 0 & 3 \\\\ 2 & 1 & 1 & 1\\end{bmatrix}$$",
+      "marks": 8,
+      "answer": "Pixels are indexed (row, column) from $(0,0)$. $p=(0,0)$ has value 1 and $q=(3,3)$ has value 1, both in $V=\\{0,1,2\\}$. Only the pixels with value 3, at $(0,3)$ and $(2,3)$, are outside $V$.\n\n**Euclidean distance**\n\n$$D_e(p,q)=\\sqrt{(0-3)^2+(0-3)^2}=\\sqrt{18}\\approx 4.24$$\n\n**City-block distance $D_4$** (straight-line formula): $D_4=|0-3|+|0-3|=6$.\n\nCheck that a 4-path through pixels of $V$ exists:\n$(0,0)\\to(1,0)\\to(2,0)\\to(3,0)\\to(3,1)\\to(3,2)\\to(3,3)$ with values $1,0,1,2,1,1,1$, all in $V$. The path has 6 steps, so the $m$-path/4-path length is 6 and $D_4=6$.\n\n**Chessboard distance $D_8$**: $D_8=\\max(|0-3|,|0-3|)=3$.\n\nCheck an 8-path through $V$: $(0,0)\\to(1,1)\\to(2,2)\\to(3,3)$ with values $1,2,0,1$, all in $V$. The path has 3 steps, so $D_8=3$.\n\nResult: $D_e\\approx4.24$, $D_4=6$, $D_8=3$.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of Digital Image Processing"
+    },
+    {
+      "question_number": "22. b.",
+      "question_text": "Write short notes on adaptive filters and order statistics filters.",
+      "marks": 8,
+      "answer": "**Order-statistics filters** are nonlinear spatial filters whose output is based on ranking (ordering) the pixels in the window $S_{xy}$ and choosing one by rank:\n- Median: $\\hat f(x,y)=\\operatorname{median}_{(s,t)\\in S_{xy}}\\{g(s,t)\\}$. It is very effective against salt-and-pepper (impulse) noise with much less blurring than a linear mean filter of the same size.\n- Max filter: $\\max\\{g\\}$ finds the brightest points and removes pepper noise.\n- Min filter: $\\min\\{g\\}$ finds the darkest points and removes salt noise.\n- Midpoint filter: $\\tfrac12[\\max\\{g\\}+\\min\\{g\\}]$, good for randomly distributed noise such as Gaussian or uniform noise.\n- Alpha-trimmed mean: delete the $d/2$ lowest and $d/2$ highest values, average the remaining $mn-d$; handles a mix of Gaussian and impulse noise.\n\nExample: window values $\\{10,12,200,11,13,0,12,11,10\\}$ sorted are $0,10,10,11,11,12,12,13,200$, so the median is 11, which removes the outliers 0 and 200.\n\n**Adaptive filters** change their behaviour depending on the local statistics of the window (local mean $m_L$ and local variance $\\sigma_L^2$) instead of using fixed weights.\n\n1. Adaptive local noise reduction filter, with noise variance $\\sigma_\\eta^2$:\n$$\\hat f(x,y)=g(x,y)-\\frac{\\sigma_\\eta^2}{\\sigma_L^2}\\,[g(x,y)-m_L]$$\n- If $\\sigma_\\eta^2=0$, the filter returns $g(x,y)$ (no change).\n- If $\\sigma_L^2\\gg\\sigma_\\eta^2$ (edges), the output is close to $g$, which preserves edges.\n- If $\\sigma_L^2\\approx\\sigma_\\eta^2$ (flat region), the output is the local mean $m_L$.\n\n2. Adaptive median filter: the window size grows up to $S_{max}$. With $z_{min},z_{med},z_{max}$ in the window:\n- Level A: if $z_{min}<z_{med}<z_{max}$, go to level B; otherwise increase the window, and if $S_{xy}\\le S_{max}$ repeat A, else output $z_{med}$.\n- Level B: if $z_{min}<z_{xy}<z_{max}$, output $z_{xy}$ (unchanged), else output $z_{med}$.\n\nAdvantages: it removes impulse noise with probability higher than 0.2 (where a normal median fails), smooths non-impulse noise and preserves detail. The price is higher computation.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "23. a.",
+      "question_text": "Derive a Weiner filter for image restoration and specify its advantages over inverse filter.",
+      "marks": 8,
+      "answer": "**Degradation model:** $g(x,y)=h(x,y)*f(x,y)+\\eta(x,y)$, i.e. in the frequency domain $G(u,v)=H(u,v)F(u,v)+N(u,v)$.\n\nThe Wiener (minimum mean square error) filter finds an estimate $\\hat f$ that minimizes\n$$e^2=E\\{(f-\\hat f)^2\\}.$$\n\n**Derivation.** Take a linear restoration filter $W(u,v)$ such that $\\hat F=WG$. Assume $f$ and $\\eta$ are uncorrelated and at least one has zero mean. With power spectra $S_f=E|F|^2$ and $S_\\eta=E|N|^2$:\n\n$$J=E|F-WG|^2=E|(1-WH)F-WN|^2=|1-WH|^2S_f+|W|^2S_\\eta .$$\n\nSetting $\\partial J/\\partial W^*=0$:\n$$-H^*(1-WH)S_f+W\\,S_\\eta=0\\;\\Rightarrow\\;W\\,(|H|^2S_f+S_\\eta)=H^*S_f .$$\n\n$$W(u,v)=\\frac{H^*(u,v)\\,S_f(u,v)}{|H(u,v)|^2S_f(u,v)+S_\\eta(u,v)}=\\frac{1}{H(u,v)}\\cdot\\frac{|H(u,v)|^2}{|H(u,v)|^2+S_\\eta(u,v)/S_f(u,v)}$$\n\nThe restored image is $\\hat f(x,y)=\\mathcal F^{-1}\\{W(u,v)G(u,v)\\}$. When $S_f$ and $S_\\eta$ are unknown, the ratio is replaced by a constant $K$:\n$$\\hat F(u,v)=\\left[\\frac{1}{H}\\frac{|H|^2}{|H|^2+K}\\right]G(u,v).$$\n\n**Advantages over the inverse filter** ($\\hat F=G/H=F+N/H$):\n1. The inverse filter divides by $H$, so where $H(u,v)$ is zero or very small the term $N/H$ becomes huge and the noise is amplified. In the Wiener filter, the denominator contains $S_\\eta/S_f$ so it never blows up and the gain is bounded.\n2. The Wiener filter takes noise into account (it trades off deblurring against noise smoothing), giving the minimum mean square error.\n3. If there is no noise ($S_\\eta=0$) it reduces to the inverse filter; at high-SNR frequencies it acts like the inverse filter and at low-SNR frequencies it attenuates.\n4. It gives visibly better and more stable results for noisy, blurred images.\nLimitation: the power spectra of the image and noise (or $K$) must be known or estimated.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "23. b.",
+      "question_text": "Discuss Gaussian noise and salt and pepper noise with neat graphs and mathematical equations.",
+      "marks": 8,
+      "answer": "**Gaussian noise**\n\nIts amplitude follows the Gaussian (normal) probability density function:\n$$p(z)=\\frac{1}{\\sqrt{2\\pi}\\,\\sigma}\\,e^{-(z-\\mu)^2/2\\sigma^2}$$\nwhere $z$ is the gray level, $\\mu$ the mean and $\\sigma$ the standard deviation ($\\sigma^2$ the variance).\n\nGraph: a symmetric bell-shaped curve centred at $\\mu$, with maximum value $\\approx0.4/\\sigma$ at $z=\\mu$.\n```\n p(z)\n  |        ___\n  |      /     \\\n  |    /         \\\n  |__/_____|_______\\____ z\n          mu\n```\nAbout 68% of the values lie in $[\\mu-\\sigma,\\mu+\\sigma]$ and about 95% in $[\\mu-2\\sigma,\\mu+2\\sigma]$.\nCauses: electronic circuit noise, sensor noise due to poor illumination or high temperature. Every pixel is affected slightly. It is reduced with mean (averaging) or Gaussian smoothing filters, and adaptive/Wiener filters.\n\n**Salt-and-pepper (impulse, bipolar) noise**\n\n$$p(z)=\\begin{cases}P_a, & z=a \\text{ (pepper, black)}\\\\ P_b, & z=b \\text{ (salt, white)}\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nGraph: two vertical spikes (impulses) of heights $P_a$ at $z=a$ (the lowest gray level) and $P_b$ at $z=b$ (the highest gray level), and zero elsewhere.\n```\n p(z)\n  |  |                   |\n  |  |Pa                 |Pb\n  |__|___________________|__ z\n     a (0)               b (L-1)\n```\nIf either $P_a$ or $P_b$ is zero, the noise is unipolar. For an 8-bit image, $a=0$ (black pepper) and $b=255$ (white salt). Only a fraction $P_a+P_b$ of the pixels is corrupted, and the rest are unchanged, so the image looks sprinkled with black and white dots.\nCauses: faulty memory locations or sensor elements, dead/stuck pixels, timing errors in analog-to-digital conversion, transmission errors.\nRemoval: median filter (best), adaptive median filter, min/max or contraharmonic filter ($Q>0$ removes pepper, $Q<0$ removes salt).\n\nComparison: Gaussian noise changes all pixels by small random amounts, while salt-and-pepper noise changes a few pixels completely to extreme values.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Image Restoration Techniques"
+    },
+    {
+      "question_number": "24. a.",
+      "question_text": "What is run length coding? Give one example.",
+      "marks": 8,
+      "answer": "**Run-length coding (RLC)** is a lossless, error-free compression technique that reduces **interpixel (spatial) redundancy**. Instead of storing every pixel, each run of consecutive identical gray levels is replaced by a pair (gray value, run length). It is effective when the image has long runs of the same value, such as binary documents, fax (CCITT), line drawings and icons; it is applied row by row (1-D) or along other scan orders (2-D).\n\nFor a binary image only the run lengths need to be stored, alternating between white and black, starting with a fixed colour. The run lengths are often further compressed with Huffman codes.\n\n**Example.** The row of 8-bit gray values\n`5 5 5 5 5 9 9 9 0 0 0 0 0 0 2 2`\n(16 pixels) becomes\n$(5,5)\\,(9,3)\\,(0,6)\\,(2,2)$\nwhich is 8 numbers in place of 16, so the compression ratio is $16/8=2$.\n\nBinary example: `0000011100000110` (16 bits) is coded as runs starting with 0: $5,3,5,2,1$ (5 zeros, 3 ones, 5 zeros, 2 ones, 1 zero), 5 numbers.\n\nDecoding is the reverse: each pair is expanded to its run. Drawback: for noisy images with few repeated pixels, RLC can expand the data instead of compressing it.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "24. b.",
+      "question_text": "Encode the following using Arithmetic coding.\nMessage: spent\nProbability of each element is given below:\n$$\\begin{array}{ccccc} s & e & p & n & t \\\\ 0.3 & 0.3 & 0.2 & 0.1 & 0.1 \\end{array}$$",
+      "marks": 8,
+      "answer": "Arrange the symbols in the given order and assign cumulative sub-intervals of $[0,1)$:\n\n| Symbol | Probability | Interval |\n|---|---|---|\n| s | 0.3 | [0.0, 0.3) |\n| e | 0.3 | [0.3, 0.6) |\n| p | 0.2 | [0.6, 0.8) |\n| n | 0.1 | [0.8, 0.9) |\n| t | 0.1 | [0.9, 1.0) |\n\nMessage: **s p e n t**. Starting with low $=0$, high $=1$; for each symbol: range $=$ high $-$ low, new high $=$ low $+$ range $\\times$ symbol-high, new low $=$ low $+$ range $\\times$ symbol-low.\n\n| Symbol | Range | New low | New high |\n|---|---|---|---|\n| s | 1 | 0 + 1(0.0) = 0.0 | 0 + 1(0.3) = 0.3 |\n| p | 0.3 | 0 + 0.3(0.6) = 0.18 | 0 + 0.3(0.8) = 0.24 |\n| e | 0.06 | 0.18 + 0.06(0.3) = 0.198 | 0.18 + 0.06(0.6) = 0.216 |\n| n | 0.018 | 0.198 + 0.018(0.8) = 0.2124 | 0.198 + 0.018(0.9) = 0.2142 |\n| t | 0.0018 | 0.2124 + 0.0018(0.9) = 0.21402 | 0.2124 + 0.0018(1.0) = 0.2142 |\n\nThe final interval is $[0.21402,\\,0.2142)$. Any number inside it identifies the message, for example the tag **0.2141** (or the midpoint 0.21411). The interval width $0.00018=0.3\\times0.2\\times0.3\\times0.1\\times0.1$ equals the product of the symbol probabilities, so about $\\lceil-\\log_2 0.00018\\rceil=13$ bits are needed.\n\n**Decoding check** for 0.2141: it lies in $[0,0.3)\\Rightarrow$ s; $(0.2141-0)/0.3=0.7137\\in[0.6,0.8)\\Rightarrow$ p; $(0.7137-0.6)/0.2=0.568\\in[0.3,0.6)\\Rightarrow$ e; $(0.568-0.3)/0.3=0.894\\in[0.8,0.9)\\Rightarrow$ n; $(0.894-0.8)/0.1=0.94\\in[0.9,1)\\Rightarrow$ t. The decoded message is \"spent\".",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "25. a.",
+      "question_text": "Explain the polygon approximation using minimum perimeter polygon, merging and splitting methods with neat sketches.",
+      "marks": 8,
+      "answer": "Polygonal approximation represents a boundary by a polygon whose vertices lie on or near the boundary, using as few segments as possible while keeping the shape; the goal is to capture the essence of the shape with the fewest vertices.\n\n**1. Minimum perimeter polygon (MPP)**\n- Enclose the boundary by a grid of cells (cellular complex) so that the boundary lies inside the region between the inner and outer walls of the cells.\n- Imagine a rubber band stretched inside this strip; when released it contracts to the polygon of minimum perimeter.\n- The vertices of the MPP are always at convex corners of the inner wall (white/W vertices) or concave corners of the outer wall (black/B vertices), found by tracing the boundary in the cell strip and testing the sign of the orientation determinant of three consecutive points.\n- The cell size controls accuracy: smaller cells give a closer polygon with more vertices.\n```\n  boundary in cell strip --> rubber band --> MPP vertices\n```\n\n**2. Merging technique** (follows the boundary)\n1. Choose a start point and add successive boundary points to a line segment (fitted by least squares).\n2. After each added point compute the fitting error (sum of squared perpendicular distances).\n3. If the error exceeds a preset threshold, stop; the last accepted point becomes a polygon vertex, and the process restarts from that vertex.\n4. Repeat until the boundary is closed.\nDisadvantage: the vertices do not always coincide with true corners of the shape.\n```\n o--o--o--o        error grows past T -> vertex\n              \\--o--o  new segment starts\n```\n\n**3. Splitting technique** (recursive subdivision)\n1. Join two boundary points (e.g. the two farthest-apart points) by a line, giving two initial segments.\n2. For each segment, find the boundary point with the maximum perpendicular distance $d_{max}$ from the line.\n3. If $d_{max}>T$ (threshold), that point becomes a new vertex and the segment is split into two.\n4. Repeat for each new segment until all distances are within $T$.\n```\n A ---------- B        A to B line, farthest point C\n    \\      /          if d(C) > T:  A-C and C-B\n      \\  /\n        C\n```\nSplitting finds the major corners well, while merging follows the boundary sequentially; both give polygons with vertices of controlled error.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "25. b.",
+      "question_text": "Write short notes on the following.\ni) Boundary segments\nii) Signatures",
+      "marks": 8,
+      "answer": "**i) Boundary segments**\n\nDecomposing a boundary into segments reduces its complexity and makes description easier, especially for boundaries with one or more concavities. A convex hull is used for this:\n- Let $S$ be the set of pixels of the region and $H$ its convex hull (the smallest convex set containing $S$). The set difference $D=H-S$ is called the convex deficiency.\n- Trace the boundary of $S$ and mark the points where the boundary enters or leaves a component of $D$. These points are the segment end points.\n- Each segment between the partition points can then be described by chain codes, polygons, or other descriptors.\n\nThe method is robust to small noisy irregularities if the boundary is first smoothed (e.g. by a polygon approximation) before finding the hull.\n\n**ii) Signatures**\n\nA signature is a 1-D functional representation of a boundary, which converts the 2-D boundary problem into a simpler 1-D one.\n- The most common signature plots the distance $r$ from the centroid to the boundary as a function of the angle $\\theta$, i.e. $r(\\theta)$.\n- Examples: a circle gives a constant $r(\\theta)=R$; a square gives four repeating humps with $r(\\theta)=\\frac{A}{2\\cos\\theta}$ for $0\\le\\theta\\le\\pi/4$ and symmetric in the others; an ellipse gives a smooth periodic curve.\n- It is invariant to translation. Rotation changes only the starting angle (a shift of the signature). Scale change alters the amplitude, which is removed by normalizing the maximum to 1 (or by scaling to a fixed range).\n- Other signatures: the tangent angle versus arc length, or the slope density function.\n- Uses: shape matching and classification of boundaries, extracting corners (peaks) and convexities; it is simple and compact.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    },
+    {
+      "question_number": "26",
+      "question_text": "Perform histogram equalization for the image below:\n$$\\begin{bmatrix}7 & 7 & 7 & 7 & 7 & 7 \\\\ 5 & 5 & 5 & 5 & 5 & 5 \\\\ 6 & 6 & 6 & 4 & 4 & 4 \\\\ 3 & 3 & 3 & 3 & 2 & 2 \\\\ 0 & 0 & 0 & 0 & 0 & 0 \\\\ 1 & 1 & 1 & 1 & 1 & 1\\end{bmatrix}$$",
+      "marks": 15,
+      "answer": "The image is $6\\times6$ with $MN=36$ pixels and 3-bit gray levels, so $L=8$ ($r=0,\\dots,7$). Equalization uses\n$$s_k=\\text{round}\\big[(L-1)\\,\\text{CDF}(r_k)\\big]=\\text{round}\\Big[7\\sum_{j=0}^{k}\\frac{n_j}{MN}\\Big].$$\n\n**Histogram and mapping**\n\n| $r_k$ | $n_k$ | PDF $n_k/36$ | CDF | $7\\times$CDF | $s_k$ (rounded) |\n|---|---|---|---|---|---|\n| 0 | 6 | 0.1667 | 0.1667 | 1.17 | 1 |\n| 1 | 6 | 0.1667 | 0.3333 | 2.33 | 2 |\n| 2 | 2 | 0.0556 | 0.3889 | 2.72 | 3 |\n| 3 | 4 | 0.1111 | 0.5000 | 3.50 | 4 |\n| 4 | 3 | 0.0833 | 0.5833 | 4.08 | 4 |\n| 5 | 6 | 0.1667 | 0.7500 | 5.25 | 5 |\n| 6 | 3 | 0.0833 | 0.8333 | 5.83 | 6 |\n| 7 | 6 | 0.1667 | 1.0000 | 7.00 | 7 |\n| Total | 36 | 1 | | | |\n\n(3.50 is rounded up to 4.)\n\nMapping: $0\\to1,\\;1\\to2,\\;2\\to3,\\;3\\to4,\\;4\\to4,\\;5\\to5,\\;6\\to6,\\;7\\to7$.\n\n**Equalized image**\n\n$$\\begin{bmatrix}7 & 7 & 7 & 7 & 7 & 7 \\\\ 5 & 5 & 5 & 5 & 5 & 5 \\\\ 6 & 6 & 6 & 4 & 4 & 4 \\\\ 4 & 4 & 4 & 4 & 3 & 3 \\\\ 1 & 1 & 1 & 1 & 1 & 1 \\\\ 2 & 2 & 2 & 2 & 2 & 2\\end{bmatrix}$$\n\n**New histogram:** level 1 has 6 pixels, level 2 has 6, level 3 has 2, level 4 has 7 (the 4 pixels of level 3 and 3 of level 4 merge into it), level 5 has 6, level 6 has 3 and level 7 has 6; the total is 36. Level 0 is now unused. The histogram is more spread out over 1-7, so the contrast improves. Perfect flatness is not obtained because the histogram is discrete (levels 3 and 4 merge).",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Image Enhancement (Spatial and Frequency Domain)"
+    },
+    {
+      "question_number": "27",
+      "question_text": "Construct the Huffman code for the set of given symbols.\n$$\\begin{array}{cccccc}\\text{Symbols} & a & b & c & d & e \\\\ \\text{Probability} & 0.4 & 0.1 & 0.1 & 0.1 & 0.3\\end{array}$$\ni) Compute the average length of the code and entropy\nii) Compute the compression ratio and efficiency",
+      "marks": 15,
+      "answer": "**Construction.** Sort the probabilities in descending order: $a=0.4,\\;e=0.3,\\;b=0.1,\\;c=0.1,\\;d=0.1$, and repeatedly merge the two smallest.\n\n| Step | Merge | New node |\n|---|---|---|\n| 1 | c (0.1) + d (0.1) | cd = 0.2 |\n| 2 | b (0.1) + cd (0.2) | bcd = 0.3 |\n| 3 | e (0.3) + bcd (0.3) | ebcd = 0.6 |\n| 4 | a (0.4) + ebcd (0.6) | root = 1.0 |\n\nAssign 0 to the upper branch and 1 to the lower branch at every merge (top-down from the root): a gets 0; ebcd gets 1; inside it e gets 0 and bcd gets 1; inside bcd, b gets 0 and cd gets 1; inside cd, c gets 0 and d gets 1.\n\n| Symbol | Probability | Code | Length |\n|---|---|---|---|\n| a | 0.4 | 0 | 1 |\n| e | 0.3 | 10 | 2 |\n| b | 0.1 | 110 | 3 |\n| c | 0.1 | 1110 | 4 |\n| d | 0.1 | 1111 | 4 |\n\n(Other tie-breaking choices give different code words but the same average length.)\n\n**i) Average length and entropy**\n\n$$L_{avg}=\\sum p_il_i=0.4(1)+0.3(2)+0.1(3)+0.1(4)+0.1(4)=0.4+0.6+0.3+0.4+0.4=2.1\\text{ bits/symbol}$$\n\n$$H=-\\sum p_i\\log_2p_i=-[0.4\\log_20.4+0.3\\log_20.3+3(0.1\\log_20.1)]$$\n$$=0.5288+0.5211+0.9966\\approx2.0464\\text{ bits/symbol}$$\n\n**ii) Compression ratio and efficiency**\n\nWith 5 symbols a fixed-length code needs $\\lceil\\log_25\\rceil=3$ bits/symbol.\n\n$$\\text{Compression ratio } C_R=\\frac{3}{2.1}\\approx1.43$$\n(i.e. data reduced to $2.1/3=70\\%$ of the original size, a saving of 30%).\n\n$$\\text{Efficiency }\\eta=\\frac{H}{L_{avg}}=\\frac{2.0464}{2.1}\\approx0.9745=97.45\\%$$\n\nRedundancy $=1-\\eta\\approx2.55\\%$. Since $H\\le L_{avg}<H+1$ holds ($2.046\\le2.1<3.046$), the code is near-optimal.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Concepts on Image Segmentation"
+    }
+  ]
+}

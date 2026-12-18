@@ -1,0 +1,403 @@
+{
+  "formal_filename": "2025-05_ET_QP.json",
+  "paper_title": "B.Tech. / M.Tech. (Integrated) DEGREE EXAMINATION, MAY 2025 - 21CSE255T - COMPUTER GRAPHICS AND ANIMATION",
+  "source": "2025-05 ET",
+  "questions": [
+    {
+      "question_number": "1",
+      "question_text": "The video device with reduced volume, power consumption, and weight is",
+      "options": [
+        "CRT",
+        "Flat-panel display",
+        "Portable display",
+        "Color CRT"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Flat-panel displays are thin, light and consume little power compared with bulky, power-hungry CRTs.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to Computer Graphics"
+    },
+    {
+      "question_number": "2",
+      "question_text": "________ is a technique that is used to approximate the halftones without the reduction of spatial resolution.",
+      "options": [
+        "Halftoning",
+        "Dithering",
+        "Error diffusion",
+        "Interpolation"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Dithering varies the pattern of pixels (e.g. with threshold matrices) to give the appearance of extra intensity levels while keeping the full pixel resolution; ordinary halftoning groups pixels and so reduces resolution.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Visible-Surface Detection Methods"
+    },
+    {
+      "question_number": "3",
+      "question_text": "________ is responsible for accessing the frame buffer to refresh the screen.",
+      "options": [
+        "Graphics package",
+        "CPU",
+        "Video controller",
+        "Monitor"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "The video (display) controller reads the frame buffer repeatedly and drives the monitor to refresh the screen.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to Computer Graphics"
+    },
+    {
+      "question_number": "4",
+      "question_text": "On a monochromatic monitor, the frame buffer is known as",
+      "options": [
+        "Display file",
+        "Pixmap",
+        "Bitmap",
+        "Refresh buffer"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "With one bit per pixel (on/off) the frame buffer is a bitmap; with multiple bits per pixel it is called a pixmap.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to Computer Graphics"
+    },
+    {
+      "question_number": "5",
+      "question_text": "We rotate a point P $(2,5)$ by 60° about a pivot point $(1,2)$. The new transformed point P' would be:",
+      "options": [
+        "$(-4,1)$",
+        "$(1,-4)$",
+        "$(-1,4)$",
+        "$(1,4)$"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Using $x'=x_r+(x-x_r)\\cos\\theta-(y-y_r)\\sin\\theta$ and $y'=y_r+(x-x_r)\\sin\\theta+(y-y_r)\\cos\\theta$ with $(x-x_r,y-y_r)=(1,3)$: $x'=1+0.5-2.598\\approx-1.10$, $y'=2+0.866+1.5\\approx4.37$. This is closest to $(-1,4)$.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: 2D Transformations"
+    },
+    {
+      "question_number": "6",
+      "question_text": "What will be the new position points after 2D translation is performed for the points $(15,18)$ with the translation distance $(7,8)$",
+      "options": [
+        "$(25,26)$",
+        "$(22,26)$",
+        "$(22,28)$",
+        "$(26,26)$"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "$(x',y')=(15+7,\\,18+8)=(22,26)$.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: 2D Transformations"
+    },
+    {
+      "question_number": "7",
+      "question_text": "Which of the following statements about reflection transformations is true?",
+      "options": [
+        "Reflection preserves angles but not distances.",
+        "Reflection does not change the orientation of an object.",
+        "Reflection can only be performed about the x -axis or y -axis.",
+        "Reflection results in a change of the object's area."
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "None of the options is strictly correct: a reflection is a rigid transformation, so it preserves both angles and distances (hence area), reverses orientation (handedness), and can be done about any line. Option A is the closest because it correctly states that angles are preserved.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: 2D Transformations"
+    },
+    {
+      "question_number": "8",
+      "question_text": "When the line is parallel to the boundaries then what is the value of $p_k$ ?",
+      "options": [
+        "$p_k<0$",
+        "$p_k>0$",
+        "$p_k=0$",
+        "$p_k=1$"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "In Liang-Barsky clipping $p_k=0$ means the line is parallel to the k-th clipping boundary; if also $q_k<0$ the line lies outside and is rejected.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: 2D Transformations"
+    },
+    {
+      "question_number": "9",
+      "question_text": "In 3D viewing we have",
+      "options": [
+        "3D window and 3D viewport",
+        "3D window and 2D viewport",
+        "2D window and 2D viewport",
+        "2D window and 3D viewport"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "In 3D viewing a 3D view volume (window) is projected and mapped onto a 2D viewport on the display device.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: 3D Transformations"
+    },
+    {
+      "question_number": "10",
+      "question_text": "Which rendering method traces the path of light rays from the eye to determine visibility and lighting?",
+      "options": [
+        "Back-Face Detection",
+        "Scan-Line Method",
+        "Ray-Tracing Method",
+        "Octree Method"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Ray tracing follows rays from the viewpoint through each pixel into the scene, finding the nearest intersection and then computing shading, reflection and refraction.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Visible-Surface Detection Methods"
+    },
+    {
+      "question_number": "11",
+      "question_text": "________ is a characteristic of a perspective projection.",
+      "options": [
+        "Parallel lines remain parallel",
+        "Objects farther from the viewer appear smaller",
+        "The projection plane is parallel to the view plane",
+        "It preserves the object dimensions accurately"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "In perspective projection the projectors converge at the centre of projection, so distant objects appear smaller (perspective foreshortening) and parallel lines converge at vanishing points.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: 3D Transformations"
+    },
+    {
+      "question_number": "12",
+      "question_text": "In 3D viewing, the function of the viewport transformation is ________.",
+      "options": [
+        "To map the clipping window to the viewport",
+        "To perform perspective division",
+        "To clip objects outside the view volume",
+        "To normalize the coordinates"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "The viewport transformation maps the (normalized) clipping window/projection coordinates onto the viewport area of the display device.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: 3D Transformations"
+    },
+    {
+      "question_number": "13",
+      "question_text": "In the scan-line rendering method, which value is used to determine the visibility of a surface?",
+      "options": [
+        "The normal vector of the surface",
+        "The depth value of the surface at each pixel",
+        "The reflectance property of the material",
+        "The texture mapping coordinates"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "The scan-line method compares the depth (z) values of the overlapping polygon spans along each scan line; the surface with the smallest depth is visible.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Visible-Surface Detection Methods"
+    },
+    {
+      "question_number": "14",
+      "question_text": "The visible-surface detection algorithm that works by recursively subdividing a scene until each area corresponds to a single visible surface is ________.",
+      "options": [
+        "Depth-buffer method",
+        "Scan-line method",
+        "Area-subdivision method",
+        "Ray-casting method"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Warnock's area-subdivision method splits the view area into smaller squares until each region is simple enough (one surface or empty) to be resolved directly.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Visible-Surface Detection Methods"
+    },
+    {
+      "question_number": "15",
+      "question_text": "The technique often used to improve the visual quality of low-resolution images by displaying light intensities is ________.",
+      "options": [
+        "BSP-Tree Method",
+        "Depth-Sorting Method",
+        "Dithering Techniques",
+        "Curved Surface Approximation"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Dithering (with halftone patterns) simulates intermediate intensities on devices with few intensity levels, improving apparent quality.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Visible-Surface Detection Methods"
+    },
+    {
+      "question_number": "16",
+      "question_text": "The image format known for supporting transparency and lossless compression, making it ideal for graphics with sharp edges, is ________.",
+      "options": [
+        "JPEG",
+        "PNG",
+        "GIF",
+        "BMP"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "PNG uses lossless compression and supports full alpha transparency. GIF has only 1-bit transparency and 256 colours; JPEG is lossy; BMP has no transparency in its basic form and is usually uncompressed.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Computer Animation and Color Models"
+    },
+    {
+      "question_number": "17",
+      "question_text": "The main purpose of converting between different color models is ________.",
+      "options": [
+        "To enhance image resolution",
+        "To adjust contrast and brightness",
+        "To adapt colors for different devices",
+        "To change an image's shape"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Different devices use different models (RGB for displays, CMY/CMYK for printers, YIQ for TV), so colours are converted to be reproduced correctly on each device.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Computer Animation and Color Models"
+    },
+    {
+      "question_number": "18",
+      "question_text": "The technique is commonly used to improve the contrast of an image by redistributing pixel intensity values",
+      "options": [
+        "Morphological Filtering.",
+        "Image Compression",
+        "Edge detection",
+        "Histogram Equalization"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "Histogram equalization remaps grey levels using the cumulative distribution so that intensities spread more uniformly over the available range, increasing contrast.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Computer Animation and Color Models"
+    },
+    {
+      "question_number": "19",
+      "question_text": "An example of a contrast stretching transformation function is ________.",
+      "options": [
+        "Median filtering",
+        "Discrete Fourier Transform",
+        "Linear transformation",
+        "Huffman encoding"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Contrast stretching uses a (piecewise) linear mapping such as $s=\\frac{(r-r_{min})}{(r_{max}-r_{min})}(L-1)$.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Computer Animation and Color Models"
+    },
+    {
+      "question_number": "20",
+      "question_text": "In contrast stretching, what happens to pixel values in a low-contrast image?",
+      "options": [
+        "They are compressed into a narrow range",
+        "They are replaced with random values",
+        "They are stretched over the entire intensity range",
+        "They remain unchanged"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Contrast stretching linearly expands the narrow range of input intensities to span the full output range (e.g. 0-255).",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Computer Animation and Color Models"
+    },
+    {
+      "question_number": "21. a.",
+      "question_text": "Explain the operational mechanism behind the Direct View storage tube and how it functions to display images with precision and reliability.",
+      "marks": 8,
+      "answer": "**Direct View Storage Tube (DVST)** is a CRT that stores the picture information as a charge distribution just behind the phosphor-coated screen, so the picture does not need to be refreshed.\n\n**Construction**\n- **Primary (writing) gun**: a focused, high-speed electron gun that draws the picture (line or character) as a stored charge pattern.\n- **Storage grid**: a fine wire mesh coated with a dielectric (insulating) material, placed just behind the phosphor screen.\n- **Flood guns** (secondary guns): low-speed guns that continuously spray a broad, uniform electron beam over the whole screen.\n- **Collector**: a collimating electrode that slows the flood electrons and makes them move perpendicular to the screen.\n- Phosphor-coated screen in front of the storage grid.\n\n**Working**\n1. The primary gun's beam, controlled by the deflection plates, strikes the dielectric on the storage grid along the picture path. The high-energy electrons knock out secondary electrons, leaving a **positively charged** pattern on the grid that matches the picture.\n2. The flood guns emit low-speed electrons that are collimated by the collector and move toward the grid.\n3. Where the grid is positively charged, the flood electrons pass through the mesh, are accelerated and strike the phosphor, which glows. Where the grid is uncharged, the flood electrons are repelled and the screen stays dark.\n4. Because the flood electrons continuously re-illuminate the charged areas, the picture stays visible (for an hour or more) with no refresh.\n\n```\nPrimary gun --> [deflection] --> storage grid (charge pattern)\nFlood guns --> collector --> pass through charged areas --> phosphor glows\n```\n\n**Advantages (precision and reliability)**\n- Very high resolution, with no flicker because there is no refresh cycle.\n- Complex pictures with a huge number of lines can be displayed without any refresh memory.\n- Simple, low-cost, reliable hardware.\n\n**Disadvantages**\n- Typically monochrome (no colour).\n- Individual parts of the picture cannot be selectively erased; erasing means wiping the entire screen and redrawing (the screen flashes).\n- Poor for animation or interactive modification, and the picture is slightly dimmer.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to Computer Graphics"
+    },
+    {
+      "question_number": "21. b.",
+      "question_text": "Explain the concept of pixel addressing and discuss different filled-area primitives with suitable algorithms.",
+      "marks": 8,
+      "answer": "**Pixel addressing**\n- The screen is a grid of pixels addressed by integer coordinates $(x,y)$, with the origin at a corner (usually top-left) and the scan lines numbered along $y$.\n- A coordinate position can be treated as the **centre of a pixel** (the convention used by most algorithms such as Bresenham) or as a **grid intersection**. Pixel addressing determines which pixels are lit for a primitive.\n- *Object geometry problem*: if coordinates refer to pixel centres, a rectangle with corners $(2,2)$ and $(6,5)$ has width $6-2=4$ but the plotted outline covers $4+1=5$ pixels. To display a shape with true dimensions, the end pixels are excluded (width $=\\Delta x$, height $=\\Delta y$ pixels), so the rectangle is plotted from $x=2..5$, $y=2..4$.\n- The same idea fixes a line of width $w$ and the area of filled polygons: pixels on the right/top boundary are not filled so that adjacent polygons do not overlap.\n\n**Filled-area primitives**\nA filled area is usually a polygon (or a region) whose interior is set to a colour or pattern.\n\n1. **Scan-line polygon fill**\n   - For each scan line $y$ between $y_{min}$ and $y_{max}$: (i) find intersections with all polygon edges, (ii) sort the intersections by $x$, (iii) fill pixels between pairs of intersections (1st-2nd, 3rd-4th, ...).\n   - Edge intersections are updated incrementally: $x_{k+1}=x_k+1/m$. An edge table / active edge table is maintained.\n   - A vertex shared by two edges must count once or twice depending on whether the edges are on opposite sides (count once) or the same side (count twice) of the scan line.\n   - Inside-outside tests (odd-even rule, nonzero winding number) decide which regions are interior for self-intersecting polygons.\n\n2. **Boundary-fill algorithm** (region defined by a boundary colour)\n```\nboundaryFill(x, y, fill, boundary):\n    c = getPixel(x, y)\n    if c != boundary and c != fill:\n        setPixel(x, y, fill)\n        boundaryFill(x+1, y, fill, boundary)\n        boundaryFill(x-1, y, fill, boundary)\n        boundaryFill(x, y+1, fill, boundary)\n        boundaryFill(x, y-1, fill, boundary)\n```\n   Starts from an interior seed and spreads through 4-connected (or 8-connected) neighbours until the boundary colour is met. Use 8-connectivity for 4-connected boundaries.\n\n3. **Flood-fill algorithm** (region of one interior colour)\n```\nfloodFill(x, y, fill, old):\n    if getPixel(x, y) == old:\n        setPixel(x, y, fill)\n        floodFill(x+1, y, fill, old); floodFill(x-1, y, fill, old)\n        floodFill(x, y+1, fill, old); floodFill(x, y-1, fill, old)\n```\n   It replaces all connected pixels of the old interior colour; useful when the region has no single boundary colour.\n\nBoundary/flood fill are simple but recursive (stack heavy); span-based (scan-line seed) versions are more efficient. Scan-line fill is best for polygons given by vertices.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to Computer Graphics"
+    },
+    {
+      "question_number": "22. a.",
+      "question_text": "A company wants to develop a graphics application where users can zoom in and out on a 2D image. Explain how scaling transformation can be applied to achieve this effect. Provide the necessary transformation matrix and an example calculation.",
+      "marks": 8,
+      "answer": "**Scaling** changes the size of an object by multiplying its coordinates by scale factors $s_x, s_y$:\n$$x'=x\\cdot s_x,\\qquad y'=y\\cdot s_y$$\n- $s>1$ enlarges the image (**zoom in**), $0<s<1$ shrinks it (**zoom out**), and $s_x=s_y$ gives uniform scaling (keeps the aspect ratio, as needed for zooming).\n\n**Matrix (homogeneous coordinates)**\n$$\\begin{bmatrix}x'\\\\y'\\\\1\\end{bmatrix}=\\begin{bmatrix}s_x&0&0\\\\0&s_y&0\\\\0&0&1\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\1\\end{bmatrix}$$\n\n**Zoom about a fixed point $(x_f,y_f)$** (e.g. the cursor or the centre of the view), so that this point does not move: translate $(x_f,y_f)$ to the origin, scale, and translate back:\n$$M=T(x_f,y_f)\\,S(s,s)\\,T(-x_f,-y_f)=\\begin{bmatrix}s&0&x_f(1-s)\\\\0&s&y_f(1-s)\\\\0&0&1\\end{bmatrix}$$\n\n**Example.** Zoom in by a factor $s=2$ about the fixed point $(2,2)$ on the triangle $A(2,2)$, $B(4,2)$, $C(3,5)$:\n$$M=\\begin{bmatrix}2&0&-2\\\\0&2&-2\\\\0&0&1\\end{bmatrix}$$\n- $A'=(2\\cdot2-2,\\;2\\cdot2-2)=(2,2)$ (fixed point does not move)\n- $B'=(2\\cdot4-2,\\;2\\cdot2-2)=(6,2)$\n- $C'=(2\\cdot3-2,\\;2\\cdot5-2)=(4,8)$\n\nThe triangle's side lengths are doubled, i.e. the image is magnified 2x. Zoom out with $s=0.5$: $B'=(0.5\\cdot4+1,\\;0.5\\cdot2+1)=(3,2)$, so the object halves in size. In the application, each mouse-wheel step multiplies the current scale by a constant factor (e.g. 1.1 or 1/1.1) and the matrix is applied to all points, followed by clipping to the window.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: 2D Transformations"
+    },
+    {
+      "question_number": "22. b.",
+      "question_text": "A CAD software allows users to reflect a shape across a specified axis. Given a triangle with vertices A(2,3), B(5,6), and C(7,2), apply reflection across the X-axis and determine the new coordinates.",
+      "marks": 8,
+      "answer": "**Reflection about the x-axis** produces the mirror image about the x-axis: $x'=x$, $y'=-y$ (the $y$ coordinate changes sign, orientation is reversed).\n\n**Matrix**\n$$\\begin{bmatrix}x'\\\\y'\\\\1\\end{bmatrix}=\\begin{bmatrix}1&0&0\\\\0&-1&0\\\\0&0&1\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\1\\end{bmatrix}$$\n\n**Applying to the triangle** (all three vertices at once):\n$$\\begin{bmatrix}1&0&0\\\\0&-1&0\\\\0&0&1\\end{bmatrix}\\begin{bmatrix}2&5&7\\\\3&6&2\\\\1&1&1\\end{bmatrix}=\\begin{bmatrix}2&5&7\\\\-3&-6&-2\\\\1&1&1\\end{bmatrix}$$\n\n- $A(2,3)\\rightarrow A'(2,-3)$\n- $B(5,6)\\rightarrow B'(5,-6)$\n- $C(7,2)\\rightarrow C'(7,-2)$\n\nThe new triangle $A'(2,-3)$, $B'(5,-6)$, $C'(7,-2)$ lies below the x-axis, at the same distance from the axis as the original, with the same size and shape (rigid transformation) but with the vertex order reversed (orientation flipped).",
+      "answer_source": "generated",
+      "chapter": "Unit 2: 2D Transformations"
+    },
+    {
+      "question_number": "23. a.",
+      "question_text": "As a game developer designing a 3D world for a 2D screen, you need to use projection techniques to represent depth and perspective accurately. What is projection, what are its different types, and how does Cavalier projection work with an example?",
+      "marks": 8,
+      "answer": "**Projection** is the transformation that maps 3D points of an object onto a 2D projection (view) plane. Each point is mapped by a straight line, called a **projector**, from the point to the plane. The intersection of the projector with the plane is the projected point.\n\n**Types**\n1. **Parallel projection**: projectors are parallel (centre of projection at infinity); parallel lines stay parallel and relative dimensions are preserved.\n   - *Orthographic*: projectors perpendicular to the plane (top, front, side views; axonometric: isometric, dimetric, trimetric).\n   - *Oblique*: projectors make an oblique angle with the plane. Types: **Cavalier** and **Cabinet**.\n2. **Perspective projection**: projectors converge at a centre of projection; objects farther away appear smaller and parallel lines converge at vanishing points (one-, two- and three-point perspective). It gives realistic depth but does not preserve dimensions.\n\n**Cavalier projection**\n- An oblique parallel projection in which the projectors make an angle $\\alpha=45^\\circ$ with the projection plane, so $\\tan\\alpha=1$.\n- Lines perpendicular to the plane (depth axis) are drawn at their **true length** (scale factor 1). Faces parallel to the plane are drawn with true shape and size.\n- The depth axis is drawn at an angle $\\phi$ (commonly $30^\\circ$ or $45^\\circ$) to the horizontal.\n\nWith $L_1=1/\\tan\\alpha=1$, the projection equations are\n$$x_p=x+z\\,L_1\\cos\\phi,\\qquad y_p=y+z\\,L_1\\sin\\phi$$\n$$M_{cav}=\\begin{bmatrix}1&0&L_1\\cos\\phi&0\\\\0&1&L_1\\sin\\phi&0\\\\0&0&0&0\\\\0&0&0&1\\end{bmatrix}$$\n\n**Example.** Project the point $P(2,3,4)$ with $\\phi=45^\\circ$, $L_1=1$:\n- $x_p=2+4\\cos45^\\circ=2+2.83=4.83$\n- $y_p=3+4\\sin45^\\circ=3+2.83=5.83$\n\nSo $P\\rightarrow(4.83,\\,5.83)$. For a unit cube, the front face is drawn as a true square and the back face is a congruent square shifted by $(0.707,0.707)$; the depth edges have length 1 (same as the others), which makes the cube look somewhat elongated in depth. (Cabinet projection reduces the depth to half, $\\tan\\alpha=2$, to remove this distortion.)",
+      "answer_source": "generated",
+      "chapter": "Unit 3: 3D Transformations"
+    },
+    {
+      "question_number": "23. b.",
+      "question_text": "Imagine you are an architect designing a realistic 3D model of a building and need to create perspective drawings to represent depth accurately. How does the concept of a vanishing point help in achieving this, and how does it function in different types of perspective projections?",
+      "marks": 8,
+      "answer": "**Vanishing point.** In a perspective projection, the projections of parallel lines that are **not parallel to the view plane** converge to a single point on the view plane, called the vanishing point. It is the projection of the point at infinity in the direction of those lines, i.e. where the line through the centre of projection parallel to the set of lines meets the view plane.\n\n**How it helps.** The architect draws all edges that run in one direction so that they converge to the same vanishing point. This makes distant parts of the building smaller (**perspective foreshortening**), conveys depth, and keeps the drawing geometrically consistent and realistic. Lines parallel to the view plane do not converge and stay parallel.\n\n**Principal vanishing points** correspond to the coordinate axes. The number of principal vanishing points equals the number of axes the view plane cuts, which gives the types:\n\n1. **One-point perspective** (view plane cuts only the z-axis, i.e. is parallel to the xy-plane):\n   - One vanishing point (on the horizon, directly in front of the viewer).\n   - Lines along $x$ and $y$ remain parallel; the front face is true shape, and depth lines converge. Used for interiors, corridors and streets viewed head-on.\n2. **Two-point perspective** (view plane cuts two axes; the building is viewed at a corner with vertical edges parallel to the plane):\n   - Two vanishing points on the horizon line. Vertical lines remain vertical and parallel. The most common architectural view.\n3. **Three-point perspective** (view plane cuts all three axes):\n   - Three vanishing points; vertical lines also converge (up or down). Used for very tall buildings seen from high or low viewpoints, giving a dramatic view.\n\nFor the projection with the centre of projection at distance $d$ from the view plane $z=0$, a point $(x,y,z)$ maps to\n$$x_p=\\frac{x\\,d}{d+z},\\qquad y_p=\\frac{y\\,d}{d+z}$$\nAs $z\\rightarrow\\infty$, $x_p\\rightarrow0$ and $y_p\\rightarrow0$ for lines along the z-axis, so the vanishing point of the z-axis is the centre of the view (for $d>0$, the origin of the plane). Other directions have their vanishing points at finite offset on the view plane.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: 3D Transformations"
+    },
+    {
+      "question_number": "24. a.",
+      "question_text": "How does an illumination model calculate light intensity for ambient and diffuse reflection components on different surfaces within a scene?",
+      "marks": 8,
+      "answer": "An **illumination (lighting) model** computes the intensity at a surface point as the sum of contributions from ambient light and from each light source (diffuse, and specular if needed):\n$$I=I_{ambient}+I_{diffuse}(+I_{specular})$$\n\n**Ambient reflection**\n- Models the uniform, non-directional background light due to multiple reflections in the scene.\n- $$I_{amb}=k_a\\,I_a$$ where $I_a$ is the ambient light intensity (same everywhere) and $k_a\\in[0,1]$ is the surface's ambient-reflection coefficient (material dependent). It gives a flat, uniform brightness even to surfaces not facing a light.\n\n**Diffuse reflection (Lambert's cosine law)**\n- Rough (matte) surfaces scatter light equally in all directions, so the brightness does not depend on the viewer's position but on the angle $\\theta$ between the surface normal $\\mathbf N$ and the direction to the light $\\mathbf L$:\n$$I_{diff}=k_d\\,I_l\\cos\\theta=k_d\\,I_l\\,(\\mathbf N\\cdot\\mathbf L),\\quad 0\\le\\theta\\le90^\\circ$$\n(negative values are clamped to 0).\n\n**Combined model (for one point light source)**\n$$I=k_a I_a+k_d I_l(\\mathbf N\\cdot\\mathbf L)$$\nFor several lights, add one diffuse term per light. Distance attenuation can be included: $I_{diff}=\\dfrac{k_d I_l(\\mathbf N\\cdot\\mathbf L)}{a_0+a_1d+a_2d^2}$. For coloured surfaces, the calculation is repeated for the R, G and B components with separate $k_a, k_d$.\n\n**Different surfaces** differ through their coefficients and normals: a dull surface has high $k_d$ and low specular; a surface turned towards the light ($\\theta=0$) gets full diffuse intensity, one at $90^\\circ$ gets only the ambient term, and different polygon orientations give different $\\mathbf N\\cdot\\mathbf L$, producing shading differences.\n\n**Example.** $k_a=0.2$, $I_a=0.5$, $k_d=0.6$, $I_l=1.0$, $\\theta=60^\\circ$:\n$$I=0.2(0.5)+0.6(1.0)\\cos60^\\circ=0.10+0.30=0.40$$\nFor $\\theta=0^\\circ$: $I=0.10+0.60=0.70$; for a back-facing surface ($\\theta\\ge90^\\circ$): $I=0.10$ (ambient only).",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Visible-Surface Detection Methods"
+    },
+    {
+      "question_number": "24. b.",
+      "question_text": "What role does dithering play in computer graphics, and how does it improve the visual quality of low-bit-depth images?",
+      "marks": 8,
+      "answer": "**Role of dithering.** Many displays and printers can show only a few intensity levels (e.g. bi-level, 1 bit per pixel) or a limited number of colours. **Dithering** is a technique that approximates a continuous-tone image (or extra intensity/colour levels) on such a device by controlling the arrangement of the available pixels, rather than by using more bits per pixel.\n\n**How it improves quality**\n- The eye integrates a small neighbourhood of pixels, so a pattern in which a fraction of pixels is \"on\" is perceived as an intermediate grey level (or colour).\n- It reduces **false contouring/banding** caused by quantizing smooth gradients to few levels, and keeps the full spatial resolution (unlike classical halftoning that groups pixels in cells).\n- It gives a better visual impression of photographs and shaded surfaces on low-bit-depth devices (e.g. 1-bit or 256-colour displays and printers).\n\n**Methods**\n1. **Ordered dithering (dither matrix).** Pixel intensity (scaled to the matrix range) is compared with a threshold from a matrix repeated over the image. For the $2\\times2$ matrix\n$$D_2=\\begin{bmatrix}0&2\\\\3&1\\end{bmatrix}$$\na pixel at $(x,y)$ with intensity level $I$ (0-4) is turned on if $I>D_2[x\\bmod2][y\\bmod2]$. This gives 5 levels. For example, $I=2$ turns on the pixels with thresholds 0 and 1 (2 of 4 pixels, 50% grey); $I=4$ turns on all four. An $n\\times n$ matrix gives $n^2+1$ levels, and larger matrices (e.g. $4\\times4$ with 17 levels) give smoother gradation at the cost of visible patterns.\n2. **Error diffusion (Floyd-Steinberg).** Each pixel is quantized and the quantization error is distributed to unprocessed neighbours: $7/16$ to the right, $3/16$ below-left, $5/16$ below, and $1/16$ below-right. This preserves the average intensity and gives more natural results with less regular patterns.\n3. **Random/noise dithering** adds noise before thresholding, avoiding patterns but giving a grainy result.\n\n**Trade-off:** dithering increases the apparent intensity depth at no loss of resolution, but may introduce visible textures or noise.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Visible-Surface Detection Methods"
+    },
+    {
+      "question_number": "25. a.",
+      "question_text": "How are motion specifications defined in computer graphics, and what methods are used to control movement within animations?",
+      "marks": 8,
+      "answer": "**Motion specification** describes how objects move in an animation: their positions, orientations and timing for each frame. Methods of specifying and controlling motion:\n\n1. **Direct motion specification**\n   - The animator gives explicit values: rotation angles, translation vectors, scale factors, for each object over time (e.g. $x(t)=x_0+vt$, or \"rotate by 90° about the y-axis in 2 seconds\").\n   - May use interpolating functions (linear, spline) or **keyframes**: key positions are specified and the in-between frames are interpolated, with ease-in/ease-out for acceleration.\n2. **Goal-directed systems**\n   - Motion is described in general terms (e.g. \"walk to the door\"); the system determines the detailed parameters needed (a high-level task description is translated into low-level motion).\n3. **Kinematic description**\n   - Specifies motion by positions, velocities and accelerations without regard to the forces causing it.\n   - *Forward kinematics*: give the joint angles/parameters and compute the end position. *Inverse kinematics*: give the target position of the end effector and solve for the joint angles (used for articulated figures such as robot arms or characters).\n4. **Dynamics (physically based) description**\n   - Motion is determined by applying forces and torques to objects with mass according to Newton's laws ($\\mathbf F=m\\mathbf a$), together with constraints and collision response. It gives realistic motion for cloth, fluids, rigid bodies etc.\n\n**Other control methods**\n- **Path/spline animation**: the object follows a curve (Bezier/B-spline) with speed controlled by a time-parameter function.\n- **Procedural animation**: motion generated by algorithms or scripts (particle systems, flocking).\n- **Morphing and deformations**: shape change between key shapes.\n- **Motion capture**: the recorded motion of a real actor is applied to a model.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Computer Animation and Color Models"
+    },
+    {
+      "question_number": "25. b.",
+      "question_text": "Elaborate on how the RGB and CMY color models depict colors in digital images and graphics through a different perspective.",
+      "marks": 8,
+      "answer": "**RGB model (additive)**\n- Based on the three primary colours **Red, Green, Blue** of light. Colours are produced by *adding* light of these primaries on a dark background.\n- The colour space is the unit cube with black $(0,0,0)$ at the origin and white $(1,1,1)$ at the opposite corner; the grey axis is the diagonal $R=G=B$.\n- Mixtures: R+G = Yellow, G+B = Cyan, R+B = Magenta, R+G+B = White.\n- Used by emitting devices: monitors, TVs, cameras, scanners, projectors. In a digital image each pixel stores $(R,G,B)$, usually 8 bits each (24-bit, about 16.7 million colours).\n\n**CMY model (subtractive)**\n- Based on the secondary colours **Cyan, Magenta, Yellow**; colours result from *subtracting (absorbing)* wavelengths from white light reflected by the paper/ink.\n- Cyan absorbs red, magenta absorbs green, yellow absorbs blue. The origin is white $(0,0,0)$ (no ink on white paper) and all three at full strength give (nearly) black.\n- Used by printers and reflective media (CMYK adds a black ink K because real inks give a muddy dark brown and black text is cheaper).\n\n**Relation between the models**\n$$\\begin{bmatrix}C\\\\M\\\\Y\\end{bmatrix}=\\begin{bmatrix}1\\\\1\\\\1\\end{bmatrix}-\\begin{bmatrix}R\\\\G\\\\B\\end{bmatrix}$$\nCMY is the complement of RGB. Example: pure red $(1,0,0)$ in RGB is $(0,1,1)$ in CMY (magenta + yellow ink); white $(1,1,1)$ is $(0,0,0)$ in CMY; mid-grey $(0.5,0.5,0.5)$ is also $(0.5,0.5,0.5)$.\n\n**Comparison (the two perspectives)**\n\n| Feature | RGB | CMY |\n|---|---|---|\n| Mixing | Additive (light) | Subtractive (pigment) |\n| Primaries | R, G, B | C, M, Y |\n| All primaries | White | Black (dark) |\n| Used in | Display, scanner, camera | Printing, hard copy |\n\nSo the same colour is described by emitted light (RGB) or by the light removed by inks (CMY); converting between them is needed when an image on screen must be printed, and the gamut of the two differs.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Computer Animation and Color Models"
+    },
+    {
+      "question_number": "26",
+      "question_text": "Imagine you are developing a computer graphics application that requires rendering a circle. Given the center coordinates (4, -4) and a radius of 10, explain how you would generate and display all the points forming this circle across all quadrants using the Midpoint Circle Algorithm. Describe the algorithm's steps and how it ensures accurate representation in your application.",
+      "marks": 15,
+      "answer": "**Midpoint circle algorithm.** Circle: centre $(x_c,y_c)=(4,-4)$, radius $r=10$. The circle is generated about the origin for one octant ($x=0$ to $x=y$) and the other seven octants are obtained by symmetry, then each point is translated by $(x_c,y_c)$.\n\n**Decision parameter.** Take the circle function $f(x,y)=x^2+y^2-r^2$ (<0 inside, 0 on, >0 outside). At each step from $(x_k,y_k)$ the next pixel is $(x_k+1,y_k)$ or $(x_k+1,y_k-1)$; evaluate $f$ at the midpoint $(x_k+1,\\,y_k-\\tfrac12)$:\n$$p_k=f\\left(x_k+1,\\,y_k-\\tfrac12\\right)=(x_k+1)^2+\\left(y_k-\\tfrac12\\right)^2-r^2$$\n- If $p_k<0$: the midpoint is inside, so choose $y_{k+1}=y_k$ and $p_{k+1}=p_k+2x_{k+1}+1$.\n- If $p_k\\ge0$: choose $y_{k+1}=y_k-1$ and $p_{k+1}=p_k+2x_{k+1}+1-2y_{k+1}$.\n- Initial point $(0,r)=(0,10)$ and $p_0=\\tfrac54-r\\approx1-r=1-10=-9$ (integer form, since $r$ is an integer).\n\n**Algorithm steps**\n1. Input $r$ and centre $(x_c,y_c)$; set $x=0$, $y=r$, $p=1-r$.\n2. Plot the 8 symmetric points of $(x,y)$ about the centre.\n3. While $x<y$: increment $x$; if $p<0$, $p=p+2x+1$; else decrement $y$ and $p=p+2x+1-2y$; plot the 8 symmetric points.\n4. Stop when $x\\ge y$.\n\n**Calculation ($r=10$, $p_0=-9$)**\n\n| k | $p_k$ | $(x_{k+1},y_{k+1})$ |\n|---|---|---|\n| 0 | -9 | (1, 10) |\n| 1 | -6 | (2, 10) |\n| 2 | -1 | (3, 10) |\n| 3 | 6 | (4, 9) |\n| 4 | -3 | (5, 9) |\n| 5 | 8 | (6, 8) |\n| 6 | 5 | (7, 7) |\n\nOctant points (relative to the origin): (0,10), (1,10), (2,10), (3,10), (4,9), (5,9), (6,8), (7,7). The loop stops at $(7,7)$ where $x\\ge y$.\n\n**Plotting in all quadrants.** For each $(x,y)$ the 8 points $(x_c\\pm x,\\,y_c\\pm y)$ and $(x_c\\pm y,\\,y_c\\pm x)$ are plotted with $(x_c,y_c)=(4,-4)$:\n\n| (x, y) | Plotted points |\n|---|---|\n| (0, 10) | (4,6), (4,6), (4,-14), (4,-14), (14,-4), (-6,-4), (14,-4), (-6,-4) |\n| (1, 10) | (5,6), (3,6), (5,-14), (3,-14), (14,-3), (-6,-3), (14,-5), (-6,-5) |\n| (2, 10) | (6,6), (2,6), (6,-14), (2,-14), (14,-2), (-6,-2), (14,-6), (-6,-6) |\n| (3, 10) | (7,6), (1,6), (7,-14), (1,-14), (14,-1), (-6,-1), (14,-7), (-6,-7) |\n| (4, 9) | (8,5), (0,5), (8,-13), (0,-13), (13,0), (-5,0), (13,-8), (-5,-8) |\n| (5, 9) | (9,5), (-1,5), (9,-13), (-1,-13), (13,1), (-5,1), (13,-9), (-5,-9) |\n| (6, 8) | (10,4), (-2,4), (10,-12), (-2,-12), (12,2), (-4,2), (12,-10), (-4,-10) |\n| (7, 7) | (11,3), (-3,3), (11,-11), (-3,-11), (11,3), (-3,3), (11,-11), (-3,-11) |\n\nFor example, the topmost point is $(4,6)$, the bottom $(4,-14)$, the rightmost $(14,-4)$ and the leftmost $(-6,-4)$. The 8-way symmetry gives all points in all four quadrants around the centre (the circle spans the quadrants of the screen as the centre is at $(4,-4)$).\n\n**Accuracy.** The algorithm uses only integer additions and subtractions (no square roots or floating point), the decision parameter tests which pixel is closer to the true circle at each step, so the error is at most half a pixel; and the symmetry makes it about 8x faster than evaluating the whole circle. The result is a connected, uniform circle with no gaps.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to Computer Graphics"
+    },
+    {
+      "question_number": "27",
+      "question_text": "In a navigation system for a drone flying over a defined region, you need to ensure the drone stays within a rectangular window. The drone's path is represented by a line segment with endpoints P1(10,30) and P2(80,90), while the window boundaries are defined by the points $A(20,20), B(90,20), C(90,70)$, and $D(20,70)$. Your task is to develop an algorithm to clip the drone's path against the window boundaries using the Cohen-Sutherland line clipping algorithm. This ensures that the drone remains within the specified region. Can you guide us through the steps of the algorithm, determining which portions of the path lie inside or outside the window, and adjusting the endpoints accordingly?",
+      "marks": 15,
+      "answer": "**Window:** $x_{min}=20,\\ x_{max}=90,\\ y_{min}=20,\\ y_{max}=70$. **Line:** $P_1(10,30)$ to $P_2(80,90)$.\n\n**Cohen-Sutherland algorithm**\n1. Assign a 4-bit region code (Top, Bottom, Right, Left) to each endpoint: bit set if $y>y_{max}$, $y<y_{min}$, $x>x_{max}$, $x<x_{min}$ respectively.\n2. If both codes are 0000: trivially accept. If the bitwise AND of the codes is non-zero: trivially reject (both ends on the outside side of the same boundary).\n3. Otherwise, pick an endpoint outside the window, find the intersection of the line with a boundary indicated by a set bit, replace the endpoint by the intersection, recompute its code and repeat from step 2.\n\nIntersections use the slope $m=\\dfrac{y_2-y_1}{x_2-x_1}$: with a vertical boundary $x=X$, $y=y_1+m(X-x_1)$; with a horizontal boundary $y=Y$, $x=x_1+\\dfrac{Y-y_1}{m}$.\n\n**Step 1: Region codes (TBRL)**\n- $P_1(10,30)$: $x=10<20$ so Left = 1; $y=30$ is within 20..70. Code = **0001**.\n- $P_2(80,90)$: $y=90>70$ so Top = 1; $x=80$ is within 20..90. Code = **1000**.\n\n**Step 2: Tests.** Neither code is 0000 (not trivially accepted). AND = 0001 AND 1000 = 0000, so the line is not trivially rejected; clipping is required.\n\n**Step 3: Slope.** $m=\\dfrac{90-30}{80-10}=\\dfrac{60}{70}=\\dfrac67\\approx0.857$.\n\n**Step 4: Clip $P_1$ against the left boundary $x=20$.**\n$$y=30+m(20-10)=30+\\tfrac67(10)=38.57$$\nNew $P_1'=(20,\\,38.57)$, code 0000 (inside).\n\n**Step 5: Clip $P_2$ against the top boundary $y=70$.**\n$$x=10+\\frac{70-30}{m}=10+40\\cdot\\tfrac76=10+46.67=56.67$$\nNew $P_2'=(56.67,\\,70)$, code 0000 (inside).\n\n**Step 6:** Both codes are 0000, so the clipped segment is accepted.\n\n**Result**\n- Visible (inside) portion: from $(20,\\,38.57)$ to $(56.67,\\,70)$.\n- Outside portions (discarded): $(10,30)$ to $(20,38.57)$ (to the left of the window) and $(56.67,70)$ to $(80,90)$ (above the window).\n\nCheck: the clipped end points lie on the original line (slope $\\frac{70-38.57}{56.67-20}=\\frac{31.43}{36.67}=0.857$). The drone path is therefore limited to the part inside the rectangle $A$-$B$-$C$-$D$; the rest of the path is outside the permitted region.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: 2D Transformations"
+    }
+  ]
+}

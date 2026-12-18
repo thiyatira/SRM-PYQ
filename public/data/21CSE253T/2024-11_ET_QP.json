@@ -1,0 +1,403 @@
+{
+  "formal_filename": "2024-11_ET_QP.json",
+  "paper_title": "B.Tech. / M.Tech. (Integrated) DEGREE EXAMINATION, NOVEMBER 2024 - 21CSE253T - INTERNET OF THINGS",
+  "source": "2024-11 ET",
+  "questions": [
+    {
+      "question_number": "1",
+      "question_text": "The LoRaWAN protocol is developed and maintained by the",
+      "options": [
+        "ISO/OSI",
+        "Telecommunication department",
+        "LoRa Alliance",
+        "ARPANET"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "LoRaWAN is the MAC/network-layer specification published and maintained by the LoRa Alliance, an open non-profit association.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "2",
+      "question_text": "In which type of topology, the LoRaWAN networks are deployed?",
+      "options": [
+        "Ring topology",
+        "Star topology",
+        "Star-of-Stars topology",
+        "Hybrid topology"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "End devices talk to gateways (first star) and gateways relay to a central network server (second star), giving a star-of-stars topology.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "3",
+      "question_text": "The piece of software running on a server that processes join-request messages sent by end devices. What is the name of that server?",
+      "options": [
+        "Network server",
+        "Application server",
+        "Gateway server",
+        "Join server"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "The join server handles over-the-air activation: it processes join-request messages and derives/delivers the session keys.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "4",
+      "question_text": "The indoor gateways of LoRaWAN are also referred as,",
+      "options": [
+        "macrocell",
+        "picocell",
+        "cluster head",
+        "access point"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Indoor LoRaWAN gateways are small, short-range units called picocells, whereas outdoor high-power gateways are macrocells.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "5",
+      "question_text": "What modulation scheme is followed by the standard IEEE 802.15.4g?",
+      "options": [
+        "OFDM",
+        "CSMA/CA",
+        "CSMA/CD",
+        "TDMA"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "IEEE 802.15.4g (smart utility networks) defines MR-FSK, MR-OFDM and MR-O-QPSK PHYs; of the options only OFDM is a modulation scheme (the others are access methods).",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "6",
+      "question_text": "Which standard falls under the IEEE 802.11 family of wireless communication standards, specifically designed for Low Power, Wide Area (LPWA) networks, and it is often associated with IoT (Internet of Things) applications?",
+      "options": [
+        "IEEE 802.10ah",
+        "IEEE 802.11ah",
+        "IEEE 802.11e",
+        "IEEE 802.10e"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "IEEE 802.11ah (Wi-Fi HaLow) operates in sub-1 GHz bands for long-range, low-power IoT connectivity.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "7",
+      "question_text": "The protocol that is adapted for constrained networks, providing lightweight, publish-subscribe communication is the,",
+      "options": [
+        "MQTT protocol",
+        "LoRaWAN protocol",
+        "CoAP protocol",
+        "IPv4 protocol"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "MQTT is a lightweight publish/subscribe messaging protocol over TCP designed for constrained devices and low-bandwidth links.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "8",
+      "question_text": "IoT devices with resource limitations, such as low processing power, limited memory, energy constraints, and often restricted communication capabilities are called as",
+      "options": [
+        "Constrained networks",
+        "Constrained nodes",
+        "Relay nodes",
+        "Gateway nodes"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Resource-limited devices are constrained nodes; the links they use are constrained networks.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "9",
+      "question_text": "Select the IoT model specification that defines the physical entities, virtual entities, devices, resources and services in the system.",
+      "options": [
+        "Domain model specification",
+        "Process model specification",
+        "Service specification",
+        "Functional view model specification"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "The domain model describes the main concepts and entities (physical entities, virtual entities, devices, resources, services) and their relationships.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "10",
+      "question_text": "Pick the digital sensor (only) category form the given options.",
+      "options": [
+        "Piezoelectric sensor",
+        "Color sensor",
+        "Smoke sensor",
+        "Alcohol sensor"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Piezoelectric, smoke and alcohol (MQ-type) sensors give analog output proportional to the measured quantity, while a colour sensor (e.g. TCS3200/TCS34725) delivers digital output (frequency or I2C data). Closest match: Color sensor.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "11",
+      "question_text": "What is the operating input voltage of Arduino board?",
+      "options": [
+        "3.3 V",
+        "13 V",
+        "10 V",
+        "12 V"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "The Arduino Uno's recommended external input voltage range is 7-12 V (limit 6-20 V); 12 V is the only option inside the recommended range. The board itself operates at 5 V logic.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "12",
+      "question_text": "Which version of RaspberryPi includes GPIO connector and the header pins are not soldered?",
+      "options": [
+        "Raspberry Pi 1",
+        "Raspberry Pi 2",
+        "Pi Zero",
+        "Raspberry Pi 3"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "The Pi Zero ships with an unpopulated 40-pin GPIO footprint, so the header must be soldered by the user; the full-size Pi models have the header fitted.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "13",
+      "question_text": "A powerful network management protocol that provides a standardized way to configure, manage, and monitor network devices is,",
+      "options": [
+        "NETCONF",
+        "YANG",
+        "Django",
+        "Xively"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "NETCONF is the protocol (RPC over SSH/XML) for configuring and monitoring devices; YANG is only the data-modelling language it uses.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "14",
+      "question_text": "In order for the businesses to accelerate their IoT initiatives, reduce development and operational costs, and unlock new revenue streams through innovative connected products and services, you need to leverage __________.",
+      "options": [
+        "Xively cloud",
+        "Power supply",
+        "Resources",
+        "Data Center"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Xively is a cloud platform-as-a-service for IoT that speeds up development of connected products and services.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "15",
+      "question_text": "Pick up the feature not supported by Edge Streaming Analysis and Network Analytics.",
+      "options": [
+        "Real-Time Monitoring",
+        "Distributed Intelligence",
+        "Insight Generation",
+        "Central Intelligence"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "Edge streaming analytics pushes processing to the network edge (distributed intelligence), not to a single central location.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "16",
+      "question_text": "Which among the following is the lightning-fast, open-source, and unified analytics engine for large-scale data processing?",
+      "options": [
+        "Apache Kafka",
+        "Apache Spark",
+        "Hadoop ecosystem",
+        "R programming"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Apache Spark is the unified, in-memory analytics engine for large-scale batch, streaming, SQL and ML processing; Kafka is a messaging/streaming platform.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "17",
+      "question_text": "Which platform supports MQTT and REST protocols for applications, devices, gateways, and administrative tasks?.",
+      "options": [
+        "Python platform",
+        "R programming platform",
+        "Gateway platform",
+        "IBM Watson IoT platform"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "IBM Watson IoT Platform exposes MQTT and HTTP REST APIs for devices, gateways, applications and administration.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "18",
+      "question_text": "The next phase of collaboration which represents continuing IACS-to-business convergence is,",
+      "options": [
+        "CpWE",
+        "CoWE",
+        "VoIP",
+        "IaaS"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Converged Plantwide Ethernet (CPwE) is the Cisco/Rockwell architecture that converges industrial automation and control systems (IACS) with enterprise IT networks. Closest option.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "19",
+      "question_text": "The __________ approach allows Cisco services to help build the architecture on a project-by-project basis as utilities implement smart grid.",
+      "options": [
+        "MQTT",
+        "modular Gridblock",
+        "CpWE",
+        "CoWE"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "The GridBlocks reference model is a modular approach in which blocks of the grid architecture are built incrementally, project by project.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "20",
+      "question_text": "In which architecture layer, the different services are defined and provided to different users?",
+      "options": [
+        "Application layer",
+        "Middleware layer",
+        "Networking layer",
+        "Sensing layer"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "The application layer defines the services/applications and delivers them to end users (smart home, health, etc.).",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "21. a.",
+      "question_text": "Explain about the Fog, Edge and Cloud in IoT.",
+      "marks": 8,
+      "answer": "**Why the three tiers exist:** Billions of smart objects produce huge data volumes. Sending everything to the cloud causes latency, bandwidth cost and security problems, so processing is spread across three tiers.\n\n**1. Cloud computing**\n- Centralised data centres with virtually unlimited compute and storage (IaaS/PaaS/SaaS).\n- Used for big-data analytics, machine-learning training, long-term storage, dashboards and global management.\n- Drawbacks: high and variable latency, needs a reliable WAN link, bandwidth cost, privacy concerns.\n\n**2. Edge computing**\n- Processing happens on or right next to the smart object (sensor, actuator, gateway, embedded controller).\n- Gives millisecond response, works when disconnected, filters/aggregates raw data and reduces upstream traffic.\n- Limited by the CPU, memory and power of the device.\n\n**3. Fog computing**\n- Term from Cisco: a distributed layer of fog nodes (routers, switches, gateways, ruggedised servers) between the edge and the cloud, extending the cloud closer to things.\n- Fog nodes perform local analytics, protocol translation, security enforcement, and temporary storage over a geographically distributed area (location awareness).\n- Supports real-time, mobility and large-scale deployments (smart grid, connected vehicles, factories).\n\n**Comparison**\n\n| Aspect | Edge | Fog | Cloud |\n|---|---|---|---|\n| Location | On the device | Network/LAN (gateway, router) | Remote data centre |\n| Latency | Lowest | Low | Highest |\n| Scope | Single device | Local area / many devices | Global |\n| Compute/storage | Very limited | Moderate | Very large |\n| Typical task | Sensing, instant control | Local analytics, filtering, aggregation | Big-data analytics, ML training, archive |\n\n**Working together (hierarchy):** Things -> Edge -> Fog -> Cloud. Time-critical decisions are taken at the edge/fog; summarised data and long-term insights go to the cloud, and cloud-trained models/policies are pushed back down. Benefits: reduced latency, bandwidth saving, better security/privacy, resilience and scalability.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "21. b.",
+      "question_text": "Explain in detail about the functional blocks of IoT ecosystem.",
+      "marks": 8,
+      "answer": "An IoT system is built from cooperating functional blocks (as in the IoT reference model of Bahga and Madisetti):\n\n1. **Device** - sensors, actuators, tags and embedded controllers that sense the physical world and perform actuation. They provide monitoring and control, with local processing and wired/wireless connectivity.\n2. **Communication** - the protocols and stack that carry data between devices, gateways and servers: link layer (802.15.4, Wi-Fi, BLE, LoRaWAN), network layer (IPv4/IPv6, 6LoWPAN, RPL), transport layer (TCP/UDP) and application layer (CoAP, MQTT, HTTP/REST, WebSocket).\n3. **Services** - device modelling, device control, data publishing/analytics, and device discovery; typically exposed as REST or web services.\n4. **Management** - configuration, monitoring, fault handling, firmware updates, and policy control of devices and the system (e.g. NETCONF-YANG).\n5. **Security** - authentication, authorisation, message and content integrity, data security and privacy for devices and communication channels.\n6. **Application** - the user-facing interface (web/mobile app, dashboards) through which users view system status, analyse data and control devices; it builds on the services and provides business logic.\n\n**Data flow:** Sensors -> device/gateway -> communication network -> cloud services (storage, analytics) -> application -> user; commands return along the reverse path to actuators.\n\n**Diagram (text):** A stack of six boxes - Application on top, then Management and Security as vertical bars across the side, Services, Communication, and Device at the bottom - linking to the physical world through sensors/actuators.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "22. a.",
+      "question_text": "Describe the protocol IEEE 802.11ah with appropriate specifications.",
+      "marks": 8,
+      "answer": "**Overview:** IEEE 802.11ah (Wi-Fi HaLow) is a Wi-Fi amendment for long-range, low-power, low-rate IoT networks in sub-1 GHz licence-exempt bands. It was designed to fill the gap left by 802.15.4 (short range) and conventional 2.4/5 GHz Wi-Fi (high power).\n\n**Key specifications**\n- **Frequency:** sub-1 GHz ISM bands (e.g. 863-868 MHz Europe, 902-928 MHz US, 755-787 MHz China, 916.5-927.5 MHz Japan).\n- **Channel widths:** 1, 2, 4, 8 and 16 MHz (1 MHz and 2 MHz mandatory) using OFDM.\n- **Data rate:** about 150 kbps up to roughly 78 Mbps depending on channel width and MCS.\n- **Range:** up to about 1 km (outdoors), better wall penetration than 2.4 GHz.\n- **Scale:** supports up to 8192 stations per access point using hierarchical association IDs.\n- **Power saving:** Target Wake Time (TWT), Restricted Access Window (RAW), and very short frames for sleeping devices.\n- **Relay and sectorisation:** relay access points extend range; sectorised beams reduce contention.\n\n**MAC layer features**\n- Hierarchical AID structure, Null Data Packet (NDP) frames and short MAC headers to cut overhead.\n- RAW divides stations into groups that contend only in assigned slots, lowering collisions.\n- Traffic Indication Map (TIM)/segmentation and Bidirectional TXOP.\n- Based on CSMA/CA with enhanced distributed channel access (EDCA).\n\n**Topology:** star topology with an access point and its associated stations; optional two-hop relay.\n\n**Security:** WPA2/WPA3 (AES-CCMP, SAE), pre-shared key or 802.1X authentication.\n\n**Applications:** smart metering, agriculture, smart cities and industrial/outdoor sensor backhaul, and wearables.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "22. b.",
+      "question_text": "Explain in detail about the application transport methods.",
+      "marks": 8,
+      "answer": "Application transport methods describe how application data (especially from operational technology) is carried over IP networks. The syllabus focuses on SCADA and its adaptation to IP.\n\n**1. SCADA (Supervisory Control and Data Acquisition)**\n- Components: field devices (sensors/actuators), RTUs/PLCs, communication network, master station (SCADA server/HMI) and historian.\n- Used in utilities, oil and gas, manufacturing, and transportation to monitor and control remote assets.\n- Operating mode: the master polls remote terminal units (RTUs) cyclically; RTUs may also send unsolicited reports.\n\n**2. Legacy SCADA protocols (serial)**\n- **Modbus** (master/slave), **DNP3** (Distributed Network Protocol, used in power utilities, supports unsolicited responses and time-stamped events), **IEC 60870-5-101/104**.\n- Designed for slow serial links (RS-232/485) with simple framing and CRC.\n\n**3. Adaptation to IP**\n- *Encapsulation in TCP/UDP:* e.g. Modbus/TCP, DNP3 over IP, IEC 104 - the legacy frame is carried as the payload, keeping the original application layer.\n- *Protocol gateways/translators:* a gateway converts serial frames to IP at the field site so legacy RTUs can join IP networks.\n- *Issues:* TCP timers and retransmissions vs. SCADA polling timers, session handling, latency and security.\n\n**4. SCADA transport over modern/IoT networks**\n- Generic Application layer transport such as MQTT or CoAP can be used for IoT-style telemetry; to integrate with SCADA, a transport proxy maps SCADA objects to MQTT topics (e.g. Sparkplug) or REST.\n- Secure transport via TLS/VPN, firewalls and segmentation (Purdue model).\n\n**Benefits of IP transport:** common infrastructure, lower cost, scalability, remote access, interoperability. **Challenges:** security exposure, determinism and latency.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    },
+    {
+      "question_number": "23. a.",
+      "question_text": "Draw the architecture of Raspberry Pi and explain the utilization of all the pins in details. Also compare its features with Arduino board.",
+      "marks": 8,
+      "answer": "**Architecture (text diagram):** A Raspberry Pi is a single-board computer built around a Broadcom SoC (quad-core ARM Cortex-A53/A72 CPU + VideoCore GPU + RAM stacked on the chip). Around it: SD-card slot (OS and storage), USB 2.0/3.0 ports (via a hub/USB controller), Ethernet (RJ45), HDMI (and 3.5 mm audio/composite), CSI camera port, DSI display port, micro-USB/USB-C 5 V power input, Wi-Fi/Bluetooth module, and the 40-pin GPIO header connected to the SoC.\n\n**40-pin GPIO header (Pi 2/3/4)**\n- **Power pins:** 3.3 V (pins 1, 17), 5 V (pins 2, 4) - supply to external circuits.\n- **Ground pins:** 8 pins (6, 9, 14, 20, 25, 30, 34, 39).\n- **General-purpose I/O:** GPIO2-GPIO27 are 3.3 V digital input/output pins (not 5 V tolerant), usable for LEDs, switches, relays, etc.\n- **I2C:** GPIO2 (SDA1, pin 3) and GPIO3 (SCL1, pin 5) with built-in pull-ups; ID EEPROM pins GPIO0/GPIO1 (pins 27/28) for HATs.\n- **SPI:** GPIO10 (MOSI), GPIO9 (MISO), GPIO11 (SCLK), GPIO8 (CE0), GPIO7 (CE1).\n- **UART:** GPIO14 (TXD), GPIO15 (RXD) for serial communication.\n- **PWM:** GPIO12, GPIO13 (hardware PWM) and GPIO18/19 - used for servos, motor speed, LED dimming.\n- **PCM/I2S audio:** GPIO18, 19, 20, 21.\n- **GPCLK:** GPIO4 (general-purpose clock).\n\n**Comparison with Arduino**\n\n| Feature | Raspberry Pi | Arduino (Uno) |\n|---|---|---|\n| Type | Single-board computer (microprocessor) | Microcontroller board |\n| CPU | ARM Cortex, 1+ GHz, multi-core | ATmega328P, 16 MHz, 8-bit |\n| RAM / storage | 1-8 GB RAM, SD card | 2 KB SRAM, 32 KB flash |\n| OS | Linux (Raspberry Pi OS), multitasking | No OS, single program |\n| Languages | Python, C, Java, etc. | C/C++ (Arduino IDE) |\n| I/O voltage | 3.3 V | 5 V |\n| Analog input | None (needs ADC) | 6 built-in ADC pins |\n| Networking | Ethernet, Wi-Fi, Bluetooth built in | Needs shield/module |\n| Real-time | Not hard real-time | Excellent real-time control |\n| Power | 2.5-3 A at 5 V | ~50 mA, battery friendly |\n| Use | Gateways, vision, servers, analytics | Sensor reading, motor/actuator control |",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "23. b.",
+      "question_text": "Describe about the IoT system building blocks in detail.",
+      "marks": 8,
+      "answer": "An IoT system is built from the following hardware and software building blocks:\n\n1. **Sensors and actuators** - sensors (temperature, humidity, PIR, ultrasonic, LDR, gas, accelerometer) convert physical quantities to electrical signals; actuators (relays, motors, servos, LEDs, valves) act on the environment.\n2. **Embedded computing logic** - microcontrollers (e.g. Arduino/ATmega, ESP32) or SoC-based boards (Raspberry Pi, BeagleBone) run firmware, read sensors and make decisions. MCUs are low-power and real-time; SoCs run full operating systems.\n3. **Signal conditioning / ADC-DAC** - amplifiers, filters and analog-to-digital converters prepare sensor signals for the processor.\n4. **Connectivity/communication modules** - Wi-Fi, Bluetooth/BLE, ZigBee, LoRa, GSM/LTE, Ethernet; communication protocols (MQTT, CoAP, HTTP) carry data upward.\n5. **Gateway** - aggregates data from many nodes, translates protocols (e.g. 802.15.4 to IP), performs edge processing and security.\n6. **Power supply** - mains adapters, batteries, solar and energy harvesting, with power management and sleep modes.\n7. **Cloud/server platform** - storage, analytics, device management, rule engines and APIs (AWS IoT, Xively, Watson IoT).\n8. **Application/user interface** - web and mobile dashboards for visualisation and control.\n9. **Security elements** - secure boot, encryption, authentication and key storage across all layers.\n\n**Flow:** Physical world -> sensor -> MCU/SoC -> gateway -> network -> cloud analytics -> application -> user, with control commands returning to actuators.\n\n**Design considerations:** power budget, cost, processing needs, memory, range/bandwidth, and scalability.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Design and Development"
+    },
+    {
+      "question_number": "24. a.",
+      "question_text": "Discuss in detail about the Xively cloud for IoT.",
+      "marks": 8,
+      "answer": "**Introduction:** Xively (formerly Pachube/Cosm, now owned by Google Cloud/LogMeIn) is a commercial Platform-as-a-Service for IoT that lets businesses connect devices, manage them and use their data, speeding up development and lowering cost.\n\n**Architecture/Components**\n- **Xively Connected Product Management (CPM):** manages the device lifecycle - provisioning, identity, firmware, connectivity state.\n- **Device and data channels:** devices publish time-series data on channels (streams) over a secure **MQTT** broker (also HTTP REST, WebSocket); each device has a unique identity.\n- **Data services:** time-series storage of data, historical queries and triggers.\n- **Access control / identity:** role-based access, user and device authentication and authorisation (TLS, ACLs).\n- **Business integration:** REST APIs and connectors to CRM/ERP/analytics systems.\n- **Libraries:** client SDKs for embedded C, Python, Java, Arduino and Raspberry Pi.\n\n**Working:** A device registers with Xively, receives credentials, connects to the broker and publishes sensor readings on a topic/channel; applications subscribe to receive them or query via REST; triggers send alerts (e.g. HTTP callback) when a threshold is crossed.\n\n**Features:** scalability, security, interoperability, device management, real-time data, open APIs, developer tools.\n\n**Benefits:** faster time-to-market, lower development/operational costs, new revenue through connected products and services.\n\n**Use cases:** smart homes, connected appliances, healthcare monitoring, energy management.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "24. b.",
+      "question_text": "Discuss the need for Django in IoT environment.",
+      "marks": 8,
+      "answer": "**Django** is a high-level, open-source Python web framework that follows the Model-Template-View (MTV) pattern. IoT systems need a web back end to store, process and present device data, and Django suits this role.\n\n**Need / reasons**\n1. **Rapid development:** ready-made components (ORM, admin, authentication, forms, URL routing, templates) reduce development effort for IoT dashboards and APIs.\n2. **Python ecosystem:** the same language is used on devices (Raspberry Pi), in analytics (NumPy, pandas, scikit-learn) and on the server, simplifying integration.\n3. **Database abstraction (ORM):** device data and metadata are stored in SQLite, MySQL, PostgreSQL without writing raw SQL; models define devices, sensors and readings.\n4. **REST APIs:** with Django REST Framework, devices post readings (HTTP/JSON) and apps retrieve data.\n5. **Built-in security:** protection against CSRF, XSS, SQL injection, clickjacking; user authentication and permission control are essential for IoT.\n6. **Admin interface:** an automatically generated admin allows managing devices and viewing data.\n7. **Scalability and reusability:** modular apps, caching, middleware, deployment on cloud (AWS, Heroku).\n8. **Visualisation:** templates and chart libraries for real-time dashboards.\n\n**Typical flow:** sensor -> Raspberry Pi/gateway -> HTTP POST to a Django view -> model saved in the database -> template/REST API shows data -> user controls an actuator through a view that sends a command.\n\n**Example (model and view):**\n```python\nclass Reading(models.Model):\n    device = models.CharField(max_length=50)\n    value = models.FloatField()\n    ts = models.DateTimeField(auto_now_add=True)\n\ndef post_reading(request):\n    Reading.objects.create(device=request.POST['device'], value=request.POST['value'])\n    return JsonResponse({'status': 'ok'})\n```",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Data Analytics and Supporting Services"
+    },
+    {
+      "question_number": "25. a.",
+      "question_text": "With appropriate architecture explain the Gridblocks reference model.",
+      "marks": 8,
+      "answer": "**GridBlocks** is the Cisco reference model for building the smart-grid (power utility) communications architecture from reusable blocks, so utilities can deploy it modularly, project by project.\n\n**Layered architecture (top to bottom, text diagram)**\n1. **Applications layer:** utility applications - SCADA, distribution automation, advanced metering infrastructure (AMI), demand response, outage management, asset monitoring.\n2. **Communications/Network layer:** IP-based network providing secure transport over multiple technologies.\n3. **Field devices/Grid assets:** intelligent electronic devices (IEDs), meters, sensors and substation equipment.\n\nThe model is built from the following **network blocks** (Gridblocks):\n- **Utility Control Center block:** data centre with servers, applications, and security services.\n- **Wide Area Network (WAN) block:** core backbone (MPLS, Ethernet, cellular, fibre) linking control centres, substations and the field.\n- **Field Area Network (FAN) block:** connects meters, DA devices and sensors (RF mesh, 802.15.4g, PLC, cellular, Wi-Fi) with field network routers/gateways.\n- **Substation block:** switches, routers, and security for substation automation (IEC 61850, DNP3), with ruggedised equipment.\n- **Neighbourhood Area Network (NAN)/Home Area Network (HAN) blocks:** smart meter and customer premises connectivity.\n- **Distributed energy/Generation block, Data centre block, and Security/Management blocks.**\n\n**Cross-cutting pillars:** security (encryption, identity, firewalling), network management, QoS and high availability.\n\n**Advantages:** modular and scalable, vendor-neutral, standards-based (IP), phased deployment, simplified operations.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "25. b.",
+      "question_text": "Define CPwE. Explain its significance in IoT environment.",
+      "marks": 8,
+      "answer": "**Definition:** Converged Plantwide Ethernet (CPwE) is a joint Cisco and Rockwell Automation reference architecture that uses standard Ethernet/IP networking to converge industrial automation and control systems (IACS) with the enterprise IT network in manufacturing plants.\n\n**Architecture (Purdue-based zones)**\n- Level 0-2: Cell/Area zone - sensors, drives, PLCs, HMI on industrial Ethernet rings.\n- Level 3: Site operations (manufacturing zone) - servers, historians, MES.\n- Industrial Demilitarised Zone (IDMZ): firewall layer separating OT from IT.\n- Level 4-5: Enterprise zone - ERP, business systems and internet.\n\n**Key elements:** redundant topologies (ring/star), VLAN segmentation, QoS, security (firewalls, port security), wireless, and network management.\n\n**Significance in IoT**\n1. Enables IT/OT convergence and the Connected Enterprise: real-time plant data flows to business systems.\n2. Single standard network (EtherNet/IP/CIP) replaces proprietary fieldbus networks, lowering cost.\n3. Security through segmentation and the IDMZ protects control systems from cyber threats.\n4. Deterministic, high-availability performance for real-time control; resilience through redundancy.\n5. Supports analytics, remote monitoring, predictive maintenance and edge/fog computing.\n6. Validated designs reduce deployment risk and speed implementation; scalable for new devices.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: Case Studies/Industrial Applications"
+    },
+    {
+      "question_number": "26",
+      "question_text": "With necessary diagrams explain the IoT architectures in detail.",
+      "marks": 15,
+      "answer": "Several IoT architectures are in use; the main ones are described below.\n\n**1. oneM2M architecture**\nStandard for M2M/IoT service layer (by ETSI, TIA, etc.). Three layers:\n- **Applications layer:** application entities (AE) - the actual IoT applications.\n- **Common services layer:** common service functions (CSF) - registration, discovery, data management, security, group, subscription/notification, device management.\n- **Network services layer:** underlying networks that provide data transport and device management.\nNodes: Application Dedicated Node, Middle Node (gateway), Infrastructure Node (cloud) linked via Mca, Mcc, Mcn reference points.\n\n*Diagram (text):* AE <-Mca-> CSE (common services entity) <-Mcn-> NSE (network services entity); CSEs communicate through Mcc.\n\n**2. IoT World Forum (IoTWF) reference model - seven layers**\n- Level 1: Physical devices and controllers (the things).\n- Level 2: Connectivity (communication and processing units; reliable delivery, protocol translation, switching).\n- Level 3: Edge (fog) computing - data element analysis and transformation.\n- Level 4: Data accumulation (storage) - converts event-driven data to query-based data at rest.\n- Level 5: Data abstraction - combine and reconcile data, normalisation, indexing.\n- Level 6: Application - reporting, analytics, control.\n- Level 7: Collaboration and processes - people and business processes using the applications.\nLayers 1-3 are OT-oriented and layers 4-7 IT-oriented; data flows up and control flows down.\n\n**3. Simplified IoT architecture (Cisco)**\nTwo parallel stacks:\n- *Core IoT Functional Stack:* **Things** (sensors/actuators) -> **Communications network** (access, gateway, backhaul, network transport, IoT network management and security) -> **Applications and analytics** (analytics, control, and applications).\n- *Data management and applications:* *Edge/fog computing* -> *Data center/cloud*.\nAspects of a Network: Things layer, Communications layer (access network, gateways and backhaul, network transport, IoT network management, network security), and Applications/Analytics layer.\n\n**4. Alternative models**\n- **Three-layer:** Perception (sensing) -> Network (transmission) -> Application.\n- **Five-layer:** Perception, Transport/Network, Processing (middleware), Application, Business layer.\n- **Service-oriented/Middleware-based:** objects layer, object abstraction, service management, service composition, application layer.\n- **Cloud-centric / Fog-based:** cloud as central processing; fog layers add local processing.\n- **IoT-A / ITU-T Y.2060** models: device, network, service support and application support, management and security capabilities.\n\n**Comparison and use:** oneM2M focuses on interoperable service layer; IoTWF offers a detailed data-centric stack; the simplified stack is for network design; 3/5-layer models are for conceptual teaching.\n\n**Challenges addressed:** scalability, interoperability, security, latency, and data management across heterogeneous devices.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Fundamentals of IoT"
+    },
+    {
+      "question_number": "27",
+      "question_text": "Explain in detail about the application layer protocols CoAP and MQTT. Also compare their significance.",
+      "marks": 15,
+      "answer": "**1. CoAP (Constrained Application Protocol, RFC 7252)**\n- A RESTful web-transfer protocol for constrained nodes/networks; it is a compact HTTP-like protocol running over **UDP** (default port 5683; DTLS for security on 5684).\n- **Model:** client/server with request/response; methods GET, POST, PUT, DELETE; URIs identify resources; response codes similar to HTTP (2.05 Content, 4.04 Not Found).\n- **Message types:** CON (confirmable, needs ACK), NON (non-confirmable), ACK, RST. Reliability by retransmission with exponential back-off.\n- **Message format:** 4-byte header (Version, Type, Token length, Code, Message ID), then Token, Options, 0xFF payload marker, and payload.\n- **Features:** small header, asynchronous exchange, **Observe** option (subscription to resource changes), block-wise transfer, resource discovery (/.well-known/core), multicast support, HTTP proxying/mapping.\n- **Security:** DTLS (PSK, RPK, certificates).\n\n**2. MQTT (Message Queuing Telemetry Transport)**\n- Lightweight **publish/subscribe** protocol over **TCP** (port 1883; 8883 TLS).\n- **Entities:** publishers, subscribers and a **broker** that receives messages and routes them by hierarchical **topics** (e.g. home/livingroom/temp) with wildcards (+ and #).\n- **QoS levels:** 0 (at most once), 1 (at least once), 2 (exactly once).\n- **Features:** retained messages, Last Will and Testament, persistent sessions, keep-alive, 2-byte minimum fixed header, small footprint.\n- **Packet types:** CONNECT, CONNACK, PUBLISH, SUBSCRIBE, SUBACK, UNSUBSCRIBE, PINGREQ, DISCONNECT.\n- **Security:** TLS plus username/password or client certificates.\n\n**3. Comparison**\n\n| Feature | CoAP | MQTT |\n|---|---|---|\n| Architecture | Client/server (REST), also Observe | Publish/subscribe via broker |\n| Transport | UDP (DTLS) | TCP (TLS) |\n| Communication | 1-to-1 (and multicast) | Many-to-many |\n| Reliability | CON/ACK with retransmission | QoS 0/1/2 using TCP |\n| Header size | 4 bytes | 2 bytes minimum |\n| Resource discovery | Yes (/.well-known/core) | No (topic-based) |\n| Message queueing | No | Yes (broker) |\n| Typical use | Constrained sensors, 6LoWPAN, HTTP mapping | Telemetry to cloud, many devices, unreliable links |\n| Overhead | Very low, suits battery nodes | Higher due to TCP connection |\n\n**4. Significance**\n- CoAP brings REST-style interaction to very constrained devices and maps easily to HTTP, making it ideal for local sensor networks and resource-oriented designs.\n- MQTT decouples producers and consumers in space and time, scales to many clients, and is the de facto choice for cloud telemetry (AWS IoT, Watson IoT, Xively).\n- Choose CoAP when low overhead, UDP and resource discovery matter; choose MQTT when reliable many-to-many messaging through a broker is needed. Both are lightweight alternatives to HTTP for IoT.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: IoT Protocols"
+    }
+  ]
+}
