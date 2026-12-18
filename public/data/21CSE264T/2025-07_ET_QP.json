@@ -1,0 +1,403 @@
+{
+  "formal_filename": "2025-07_ET_QP.json",
+  "paper_title": "B.Tech. / M.Tech. (Integrated) DEGREE EXAMINATION, JULY 2025 - 21CSE264T - INTRODUCTION TO IOT: SENSORS, ACTUATORS AND MICROCONTROLLERS",
+  "source": "2025-07 ET",
+  "questions": [
+    {
+      "question_number": "1",
+      "question_text": "IoT devices can perform ______.",
+      "options": [
+        "Remote sensing, actuating, and monitoring",
+        "Only data storage",
+        "Only communication",
+        "Only data processing"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "IoT devices combine sensing, actuation, communication and monitoring; they are not limited to storage, communication or processing alone.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to IoT"
+    },
+    {
+      "question_number": "2",
+      "question_text": "Choose the purpose of IoT in smart parking systems from the following.",
+      "options": [
+        "To detect the number of empty parking slots",
+        "To park cars automatically",
+        "To charge electric vehicles",
+        "To provide parking tickets"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Smart parking uses sensors at each slot to detect occupancy and report the number of free slots to drivers through an app or display.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "3",
+      "question_text": "Abbreviate UART.",
+      "options": [
+        "Universal Asynchronous Receiver Transmitter",
+        "Universe Asynchronous Receiver Transmitter",
+        "Universal Asynchronous Receiver Transformer",
+        "Universal Asynchronous Receive Transmitter"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "UART stands for Universal Asynchronous Receiver/Transmitter, a serial interface used by microcontrollers.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Microcontrollers"
+    },
+    {
+      "question_number": "4",
+      "question_text": "______ IoT devices and systems may have the capability to dynamically adapt to the changing contexts and take actions based on their operating conditions, the user's context, or the sensed environment.",
+      "options": [
+        "Unique Identity",
+        "Inter Operable Communication Protocols",
+        "Dynamic Self Adapting",
+        "Integrated into Information Network"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Dynamic self-adapting is the IoT characteristic in which a device changes its behaviour with context, operating conditions or the sensed environment.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to IoT"
+    },
+    {
+      "question_number": "5",
+      "question_text": "Pick the sensor from below that detects a stimulus in reference to an absolute physical scale that is independent of the measurement conditions.",
+      "options": [
+        "Gas sensor",
+        "Absolute sensor",
+        "Humidity sensor",
+        "Optical sensor"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "An absolute sensor measures the stimulus against an absolute physical scale that does not depend on measurement conditions (a relative sensor measures against a condition-dependent reference).",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Sensors and Actuators"
+    },
+    {
+      "question_number": "6",
+      "question_text": "Select a characteristic from the list below that enables the experimental determination of the transfer function of a sensor or actuator.",
+      "options": [
+        "Tolerance",
+        "Calibration",
+        "Saturation",
+        "Nonlinearity"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "Calibration applies known inputs and records the outputs, which gives the transfer function experimentally.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Sensors and Actuators"
+    },
+    {
+      "question_number": "7",
+      "question_text": "Determine the type of actuators that provide mechanical motion, producing linear, rotary, or oscillatory motion.",
+      "options": [
+        "Thermal actuators",
+        "Pneumatic actuators",
+        "Electric actuators",
+        "Hydraulic actuators"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Closest option: electric actuators (motors, solenoids, stepper/servo drives) convert electrical energy into linear, rotary or oscillatory mechanical motion. Pneumatic and hydraulic actuators use fluid power. The stem is worded generically (mechanical actuators), so this is the best match among the options.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Classification of Sensors and Actuators"
+    },
+    {
+      "question_number": "8",
+      "question_text": "How is reliability typically measured in a device?",
+      "options": [
+        "In terms of weight",
+        "In number of colors",
+        "In hours or years of operation",
+        "In terms of size"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Reliability is expressed as operating life or time between failures, e.g. MTBF in hours or years.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Sensors and Actuators"
+    },
+    {
+      "question_number": "9",
+      "question_text": "______ are devices that utilize sound waves to perform various functions, including sensing, measurement, and actuation.",
+      "options": [
+        "MEMS Sensors and Actuators",
+        "Magnetic sensor",
+        "Chemical sensor and actuator",
+        "Acoustic sensors and actuators"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "Acoustic sensors and actuators work with sound waves (microphones, ultrasonic transducers, speakers).",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Classification of Sensors and Actuators"
+    },
+    {
+      "question_number": "10",
+      "question_text": "Choose the device from the below list that converts electrical audio signals into sound waves, allowing us to hear music, speech, and other audio content.",
+      "options": [
+        "Tablet",
+        "Pointer",
+        "Loud speaker",
+        "Plotter"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "A loudspeaker is an acoustic actuator that converts electrical audio signals into sound.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Classification of Sensors and Actuators"
+    },
+    {
+      "question_number": "11",
+      "question_text": "NTC stands for ______",
+      "options": [
+        "Negative Temp Coefficient",
+        "Negative Temperature Coordination",
+        "Negative Temperature Coefficient",
+        "Negative Transistor Coefficient"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "NTC = Negative Temperature Coefficient: the thermistor's resistance falls as temperature rises. (A is an abbreviated form of the same phrase; C is the full correct form.)",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Sensors and Actuators"
+    },
+    {
+      "question_number": "12",
+      "question_text": "From the list of sensors mentioned below, detect flammable (combustible) gases by measuring the heat produced during catalytic oxidation.",
+      "options": [
+        "Scintillation Sensors",
+        "Chemical Sensors",
+        "Radiation Sensors",
+        "Catalytic sensors"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "Catalytic (pellistor) gas sensors burn the combustible gas on a heated catalyst bead; the resulting temperature rise changes the resistance, which is measured.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Classification of Sensors and Actuators"
+    },
+    {
+      "question_number": "13",
+      "question_text": "Identify the essential factor to take into account when designing an active filter for high-frequency applications from below.",
+      "options": [
+        "The power voltage",
+        "Input resistor",
+        "Slew rate",
+        "Open loop gain"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "At high frequency the op-amp's slew rate (and gain-bandwidth) limits the output swing and distorts the signal, so it is the key design factor.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Microcontrollers"
+    },
+    {
+      "question_number": "14",
+      "question_text": "CMRR stands for ______",
+      "options": [
+        "complete-mode rejection ratio",
+        "common-mode rejection ratio",
+        "common-mobile rejection ratio",
+        "community-mode rejection ratio"
+      ],
+      "correct_option": "B",
+      "marks": 1,
+      "answer": "CMRR = common-mode rejection ratio, the ability of a differential amplifier to reject signals common to both inputs.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Microcontrollers"
+    },
+    {
+      "question_number": "15",
+      "question_text": "______ seen by the sensor when connected to the operational amplifier in open loop mode.",
+      "options": [
+        "Ration Output Impedance",
+        "Output Impedance",
+        "Slew rate Output Impedance",
+        "Input Impedance"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "The sensor sees the op-amp's input impedance (very high) as its load.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Microcontrollers"
+    },
+    {
+      "question_number": "16",
+      "question_text": "Amplifier's gain calculation, ______",
+      "options": [
+        "Av=Rf/RI",
+        "Av=Rk/RI",
+        "Am=Rf/RI",
+        "Av=Rf/Rt"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "Op-amp amplifier voltage gain is the ratio of feedback resistance to input resistance, Av = Rf/Ri (magnitude; the sign is negative for an inverting stage).",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Microcontrollers"
+    },
+    {
+      "question_number": "17",
+      "question_text": "______ is a main benefit of IoT in smart homes.",
+      "options": [
+        "Decreasing property values",
+        "Complicating home management",
+        "Enhancing home security and energy efficiency",
+        "Increasing energy consumption"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "Smart homes improve security (cameras, locks, alarms) and cut energy use (automated lighting and HVAC).",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "18",
+      "question_text": "______, provided by Internet of Things (IoT) systems, counts the number of parking spaces that are empty and transmits data to intelligent application backends via the internet.",
+      "options": [
+        "Smart roads",
+        "Smart home",
+        "Smart lightening",
+        "Smart parking"
+      ],
+      "correct_option": "D",
+      "marks": 1,
+      "answer": "This is the smart parking application.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "19",
+      "question_text": "______ gives utilities, their suppliers, and their customers forecasted data and suggestions on how to best manage power.",
+      "options": [
+        "Smart grid",
+        "Mobile communication",
+        "Renewable Energy Systems",
+        "Actuator"
+      ],
+      "correct_option": "A",
+      "marks": 1,
+      "answer": "A smart grid uses IoT sensing and analytics to forecast demand and advise utilities, suppliers and customers on power management.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "20",
+      "question_text": "______ uses GPS to triangulate a position, offering farmers very precise data on the spatial dynamics of their fields and assets.",
+      "options": [
+        "Soil sensor",
+        "Optical sensor",
+        "Location sensor",
+        "Biosensors"
+      ],
+      "correct_option": "C",
+      "marks": 1,
+      "answer": "A location sensor (GPS) fixes position, enabling precision agriculture.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "21. a.",
+      "question_text": "How different IoT enabling technologies are applied in real-world scenarios? Provide examples to illustrate their usage.",
+      "marks": 8,
+      "answer": "**IoT enabling technologies and where they are used**\n\n| Technology | Role | Real-world example |\n|---|---|---|\n| Sensors and actuators | Sense the physical world and act on it | Soil-moisture sensor and valve actuator in smart agriculture |\n| Connectivity (Wi-Fi, BLE, Zigbee, LoRa, cellular) | Carry data between devices and gateways | LoRaWAN smart meters; Zigbee smart-home bulbs |\n| Microcontrollers / SoCs (Arduino, ESP8266, Raspberry Pi) | Local processing and device control | NodeMCU weather station |\n| Cloud computing | Storage, analytics and dashboards | AWS IoT for fleet telemetry |\n| Big-data analytics and ML | Turn data into decisions | Predictive maintenance in factories |\n| Edge and fog computing | Low-latency local decisions | Traffic-signal control, patient alerts |\n| Protocols (MQTT, CoAP, HTTP) | Lightweight messaging | MQTT telemetry from a wearable |\n| RFID / NFC | Identification and tracking | Warehouse inventory, retail tags |\n\n**Scenarios:** smart home (sensors + Wi-Fi + cloud app for security and energy saving); healthcare (wearables + BLE + cloud analytics for remote monitoring); agriculture (soil sensors + LoRa + GPS for irrigation); logistics (RFID/GPS + cellular for fleet tracking); smart city (parking and lighting sensors + edge + cloud).",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to IoT"
+    },
+    {
+      "question_number": "21. b.",
+      "question_text": "Provide a neat sketch of the logical design of IoT. Illustrate its components and their interactions.",
+      "marks": 8,
+      "answer": "**Logical design of IoT** describes the abstract functional blocks, independent of hardware.\n\n```\n Devices --> Communication --> Gateway/Services --> Application\n   |             (protocols)        |   |                 |\n Sensors/      HTTP, MQTT,      Local/Web      Cloud, DB, Analytics\n Actuators     CoAP, UDP        services  --->  Dashboard / App\n```\n\n**Functional blocks:**\n1. **Device:** sensors and actuators that collect data and perform actions.\n2. **Communication:** links devices to the network using protocols such as MQTT, CoAP and HTTP.\n3. **Services:** device monitoring, control, data publishing and device discovery.\n4. **Management:** configuration, fault and performance management of devices.\n5. **Security:** authentication, authorization, privacy and data integrity.\n6. **Application:** the user interface (mobile or web app) to view data and control devices.\n\n**Interaction:** a sensor reading goes through the communication block to the services block. It is stored and analysed in the cloud and shown by the application, while commands from the application travel back to the actuator. Management and security span all blocks.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to IoT"
+    },
+    {
+      "question_number": "22. a.",
+      "question_text": "List the characteristics of an optical sensor. Demonstrate the working principle of an optical sensor with an example.",
+      "marks": 8,
+      "answer": "**Characteristics of an optical sensor**\n- Non-contact measurement, so no mechanical wear.\n- Fast response and high sensitivity.\n- Immune to electromagnetic interference.\n- Wide spectral range (UV, visible, IR).\n- Good linearity, resolution and accuracy within the rated range.\n- Affected by ambient light, dust and temperature.\n\n**Working principle:** an optical sensor converts incident light intensity into an electrical signal using the photoelectric effect. The emitter (LED or laser) sends light, which is reflected, interrupted or transmitted by the target. The detector (photodiode, phototransistor or LDR) turns the received light into current or voltage, and the signal is conditioned and amplified.\n\n**Example, an IR proximity / object counter:** an IR LED emits a beam and a photodiode receives the reflection. When an object comes close, the reflected light rises, the photodiode current rises, and a comparator switches the output. This is used in conveyor object counting and automatic taps. Another example is an LDR street light: in darkness its resistance increases, so the transistor turns the lamp on.",
+      "answer_source": "generated",
+      "chapter": "Unit 2: Sensors and Actuators"
+    },
+    {
+      "question_number": "22. b.",
+      "question_text": "Provide the classification of linear actuators. Determine their functions with suitable examples.",
+      "marks": 8,
+      "answer": "**Linear actuators** produce motion in a straight line. Classification by energy source:\n\n| Type | Function | Example |\n|---|---|---|\n| Mechanical | Converts rotary motion to linear using lead screw, rack and pinion or cam | Jack screw, CNC axis |\n| Electric | Motor with lead/ball screw, or solenoid | Solenoid door lock, linear stepper |\n| Hydraulic | Pressurised oil moves a piston; very large force | Excavator arm, press |\n| Pneumatic | Compressed air moves a piston; fast and clean | Pick-and-place robot, pneumatic gripper |\n| Piezoelectric | Voltage causes a tiny precise displacement | Nano-positioning, inkjet head |\n| Thermal / magnetic | Heat or magnetic force causes expansion or displacement | Bimetal valve, voice-coil in a speaker |\n\n**Selection criteria:** force, stroke length, speed, accuracy, power source, and environment.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Classification of Sensors and Actuators"
+    },
+    {
+      "question_number": "23. a.",
+      "question_text": "Using a clear and concise diagram, illustrate the construction and working principle of strain gauges in magnetic sensors.",
+      "marks": 8,
+      "answer": "**Strain gauge:** a resistive element (thin metal foil grid on a flexible backing) whose resistance changes when it is stretched or compressed.\n\n```\n   +---------------------------+   backing\n   |  ____    ____    ____     |\n   | |    |__|    |__|    |__  |   metal foil grid\n   | |____    ____    ____  |  |   -> leads\n   +---------------------------+\n   <--- force/strain along this axis --->\n```\n\n**Construction:** a thin foil or wire grid is bonded to an insulating polyimide backing, with solder tabs for the leads. The gauge is glued to the structure under test.\n\n**Working principle:** resistance R = rho*L/A. Under tension L increases and A decreases, so R increases. The gauge factor is GF = (dR/R)/strain, about 2 for metal foil.\n\n**Use with magnetic sensing:** a magnetic field acts on a magnetostrictive or magnet-loaded cantilever. The resulting force bends the beam, the bonded strain gauge changes resistance, and a Wheatstone bridge converts dR into a voltage that is amplified: Vout = Vex*(GF*strain)/4 for a quarter bridge.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Classification of Sensors and Actuators"
+    },
+    {
+      "question_number": "23. b.",
+      "question_text": "Sketch a piezoelectric infrared sensor and describe how it works in a microwave oven.",
+      "marks": 8,
+      "answer": "**Piezoelectric / pyroelectric infrared sensor**\n\n```\n IR radiation --> [Window/filter] --> [Pyroelectric crystal] --> [FET buffer] --> output\n                                      (electrodes on both faces)\n```\n\n**Construction:** a thin crystal (e.g. lithium tantalate or PZT ceramic) with electrodes on both faces sits behind an IR filter window, with a JFET impedance converter in a metal can.\n\n**Principle:** absorbed IR heat changes the crystal's temperature. This changes its polarisation, which produces a small charge or voltage across the electrodes. The sensor responds to changes in radiation, not a steady level.\n\n**In a microwave oven:** the sensor sits on the cavity wall and views the food. As the food heats, its IR emission changes, and the output voltage tracks the surface temperature. The controller compares the reading with a target. It adjusts power or stops cooking at the set temperature, which prevents overheating and gives automatic defrost and reheat modes.",
+      "answer_source": "generated",
+      "chapter": "Unit 3: Classification of Sensors and Actuators"
+    },
+    {
+      "question_number": "24. a.",
+      "question_text": "Identify the fundamental differences between a JK flip-flop and a D flip-flop and also compare the block diagram of a JK flip-flop and a D flip-flop.",
+      "marks": 8,
+      "answer": "| Feature | JK flip-flop | D flip-flop |\n|---|---|---|\n| Inputs | J, K and clock | D and clock |\n| Next state | Q+ = J*Q' + K'*Q | Q+ = D |\n| Modes | Hold, set, reset, toggle | Set or reset only (follows D) |\n| Invalid state | None (J=K=1 toggles) | None |\n| Gates | More gates, since it needs feedback from Q and Q' | Simpler |\n| Use | Counters, frequency dividers | Registers, data storage, shift registers |\n\n**JK truth table:** 00 gives hold, 01 gives reset, 10 gives set, 11 gives toggle.\n**D truth table:** D=0 gives Q=0 and D=1 gives Q=1 on the clock edge.\n\n**Block diagrams**\n```\n J --\\                          D ------[ D  FF ]-- Q\n      [ JK  FF ]-- Q            CLK ----[>     ]-- Q'\n K --/ [>     ]-- Q'\n CLK--/\n```\nA D flip-flop is a JK flip-flop with K = J' (an inverter between J and K).",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Microcontrollers"
+    },
+    {
+      "question_number": "24. b.",
+      "question_text": "List the advantages of four-wire transmission over two-wire transmission in data communication. Explain the transmission process using a diagram.",
+      "marks": 8,
+      "answer": "**Advantages of four-wire over two-wire (interpreted for sensor and data transmission lines)**\n- Separate pairs for excitation/power and signal, so the sensor signal does not share a path with the supply.\n- Lead-wire resistance error is removed (Kelvin sensing), giving higher accuracy.\n- Better noise immunity and less crosstalk.\n- Full-duplex operation is possible, so send and receive happen at once.\n- Higher power can be supplied to the sensor and amplifier.\n- Longer cable runs with less signal degradation.\n\n**Transmission process**\n```\n Sensor/Transmitter                         Receiver/Controller\n  Pair 1:  + Excitation / power  ---------->  Power source\n           - Return              <----------\n  Pair 2:  + Signal out          ---------->  Signal input\n           - Signal return       <----------\n```\nThe power pair feeds the transmitter. The sensor output is amplified and conditioned, then sent over the signal pair. The receiver senses the voltage or current with a high-impedance input, so the current in the sense leads is nearly zero and no lead drop is added. For a 4-20 mA loop, the four-wire version has separate supply and signal pairs.",
+      "answer_source": "generated",
+      "chapter": "Unit 4: Microcontrollers"
+    },
+    {
+      "question_number": "25. a.",
+      "question_text": "Illustrate the architecture and working of an IoT-based smart agriculture system with a neat diagram.",
+      "marks": 8,
+      "answer": "**Architecture (layered)**\n```\n Soil moisture, temp, humidity, pH, GPS sensors\n        | (Perception layer)\n Microcontroller (NodeMCU/Arduino) + LoRa/Wi-Fi gateway\n        | (Network layer)\n Cloud: storage, analytics, decision rules\n        | (Application layer)\n Farmer's mobile/web app  <--->  Actuators: pump, valves, sprinklers\n```\n**Working**\n1. Sensors measure soil moisture, temperature, humidity, light and rainfall.\n2. The microcontroller reads the data and sends it through a gateway (Wi-Fi, LoRa, GSM) to the cloud over MQTT/HTTP.\n3. The cloud stores and analyses the data, applying thresholds or ML models, for example moisture below 30% means irrigate.\n4. A command goes to the controller, which switches the pump or valve on through a relay.\n5. The farmer gets alerts and dashboards on the app and can override manually.\n\n**Benefits:** water and fertiliser savings, higher yield, remote monitoring, lower labour.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "25. b.",
+      "question_text": "Consider how IoT-based smart classrooms work. Include a list of IoT devices used and their functionalities.",
+      "marks": 8,
+      "answer": "**Working:** sensors and smart devices in the room send data through Wi-Fi or Zigbee to a central gateway/cloud. Rules and apps then automate the room and give teachers analytics.\n\n| IoT device | Functionality |\n|---|---|\n| RFID/biometric reader or face-recognition camera | Automatic attendance |\n| Occupancy (PIR) sensor | Switches lights and fans on or off when the room is in use |\n| Temperature/humidity and air-quality sensors | Control AC and ventilation for comfort |\n| LDR/light sensor | Adjusts lighting to the daylight level |\n| Smart board / projector | Digital teaching, content sharing, lecture recording |\n| Smart lights, fans, AC with relays | Remote and automatic control, energy saving |\n| Wearables / student response clickers | Real-time quizzes and feedback |\n| Security cameras and smart locks | Safety and access control |\n| Cloud LMS and analytics | Attendance, performance and usage reports |\n\n**Benefits:** energy saving, accurate attendance, personalised learning, safety.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "26",
+      "question_text": "Demonstrate the architecture and working of an IoT-based smart home system with a neat block diagram.",
+      "marks": 15,
+      "answer": "**Architecture**\n```\n Sensors: PIR, temperature, gas/smoke, door, light\n Actuators: lights, fan/AC relay, door lock, curtains, alarm\n        |                     ^\n        v                     |\n   Microcontroller / smart hub (NodeMCU, Raspberry Pi)\n        |  Wi-Fi / Zigbee / BLE\n        v\n   Home router / gateway --Internet--> Cloud (MQTT/HTTP, database, rules, analytics)\n                                          |\n                                          v\n                              Mobile / web app and voice assistant\n```\n**Layers:** perception (sensors and actuators), network (Wi-Fi, Zigbee, BLE, MQTT), processing/cloud (storage, rules, analytics), application (app, voice control).\n\n**Working**\n1. Sensors detect events: motion, temperature, gas or smoke, door opening, light level.\n2. The hub reads them and sends data to the cloud.\n3. The rule engine decides. Examples: motion at night turns on lights; temperature above a limit turns on the AC; gas leak raises an alarm and an SMS.\n4. Commands go back to the actuators through relays or smart plugs.\n5. The user monitors and controls everything from the app, schedules devices, or speaks to a voice assistant.\n\n**Features and benefits:** security (cameras, smart locks, intrusion alerts), energy efficiency (automatic switch-off, scheduling), comfort and convenience, remote access, safety (smoke and gas alerts). **Challenges:** security and privacy, interoperability, cost.",
+      "answer_source": "generated",
+      "chapter": "Unit 5: IoT Applications"
+    },
+    {
+      "question_number": "27",
+      "question_text": "With neat sketches, elaborate the working functions of IoT levels.",
+      "marks": 15,
+      "answer": "IoT deployment templates are classified into six levels by where data is stored, processed and analysed.\n\n**Level 1:** a single device with local storage, local analysis and a local app. It suits low-cost, low-data systems, e.g. a home automation device.\n```\n [Sensor/Actuator + Controller + Local DB + App]\n```\n**Level 2:** a single node, with data stored in the cloud and analysis done locally. Used when data is big but analysis is simple, e.g. smart irrigation.\n```\n [Node] ---> [Cloud DB] <--- [App]\n```\n**Level 3:** a single node, with both storage and analysis in the cloud. For compute-heavy analysis, e.g. a tracking system.\n```\n [Node] ---> [Cloud: DB + Analysis] <--- [App]\n```\n**Level 4:** multiple nodes that store data in the cloud, with local analysis at each node and an observer node. Used when the data is large and nodes can do their own analysis.\n```\n [Node1][Node2][Node3] --> [Cloud DB] <-- [App]\n```\n**Level 5:** multiple end nodes plus a coordinator node. Storage and analysis are in the cloud. Used for wireless sensor networks, e.g. forest-fire detection.\n```\n [N1][N2][N3] --> [Coordinator] --> [Cloud: DB + Analysis] <-- [App]\n```\n**Level 6:** multiple independent end nodes sending data to the cloud, with a centralised controller and analytics. Used for big-data analytics, e.g. weather-monitoring and factory systems.\n```\n [Node1][Node2][Node3] --> [Cloud: DB + Analysis + Controller] <-- [App]\n```\n**Summary:** as the level rises, scale, data volume and cloud involvement rise, and so does the processing capability.",
+      "answer_source": "generated",
+      "chapter": "Unit 1: Introduction to IoT"
+    }
+  ]
+}

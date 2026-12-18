@@ -167,6 +167,11 @@ const COURSES: SemesterMeta[] = [
         name: "Computer Graphics and Animation",
         title: "21CSE255T: Computer Graphics and Animation",
       },
+      {
+        code: "21CSE264T",
+        name: "Introduction to IoT: Sensors, Actuators and Microcontrollers",
+        title: "21CSE264T: Introduction to IoT: Sensors, Actuators and Microcontrollers",
+      },
     ],
   },
 ];
